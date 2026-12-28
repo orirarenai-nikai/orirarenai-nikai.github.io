@@ -824,9 +824,9 @@ function skirtGeo() {
 }
 /* ---- 見た目の種類 ---- */
 const LOOKS = {
-  girl_ceil: { hair: 'up', tint: '#b3bcbc', eyes: 'wide', look: 1 }, tall_rush: { top: '#e8e8de', pants: '#fff', lift: 1, tint: '#9aa3a2', eyes: 'white', jaw: .75, smile: .8, look: 1 }, crawl_rush: { tint: '#a4adad', eyes: 'black', jaw: .75, look: 1 }, hang_rush: { hair: 'up', tint: '#a8b2b4', eyes: 'white', jaw: .7, look: 1 },
+  girl_ceil: { hair: 'up', tint: '#b3bcbc', eyes: 'wide', look: 1 }, tall_rush: { top: '#e8e8de', pants: '#fff', lift: 1, tint: '#9aa3a2', eyes: 'white', jaw: .75, look: 1 }, crawl_rush: { tint: '#a4adad', eyes: 'black', jaw: .75, look: 1 }, hang_rush: { hair: 'up', tint: '#a8b2b4', eyes: 'white', jaw: .7, look: 1 },
   girl: {}, girl_back: {}, girl_stare: { eyes: 'wide', look: 1 }, girl_smile: { smile: 1, look: 1 }, girl_noface: { noface: 1 }, girl_wet: { tint: '#7d9cad', wet: 1 }, girl_hollow: { eyes: 'black', tint: '#a9b4b8', jaw: .12, look: 1 }, girl_tilt: { tilt: .95, look: 1 },
-  girl_run: { eyes: 'white', jaw: .55, tint: '#b9bfc0', smile: .5, look: 1 }, girl_reach: { eyes: 'white', jaw: .3, tint: '#b4bcbc', look: 1 },
+  girl_run: { eyes: 'white', jaw: .55, tint: '#b9bfc0', look: 1 }, girl_reach: { eyes: 'white', jaw: .3, tint: '#b4bcbc', look: 1 },
   girl_wall: { tint: '#c4c8c8' }, girl_crouch: { hair: 'curtain' }, crawl: { hair: 'curtain', tint: '#a4adad', eyes: 'white', jaw: .4 }, hang: { hair: 'up', tint: '#a8b2b4', eyes: 'white', jaw: .2, look: 1 },
   peek: { tint: '#93a0a2', eyes: 'wide', smile: .6, look: 1 }, tall: { hair: 'curtain', top: '#e8e8de', pants: '#fff', lift: 1, tint: '#9aa3a2', gown: 1, long: 1, eyes: 'white', jaw: .4 },
   kid: { top: '#fff3d6', pants: '#fff0d0', lift: 1, tint: '#c9ccc8', eyes: 'black', kid: 1, look: 1 }, ryobo_ghost: { top: '#a08468', pants: '#6a5a50', tint: '#aab0aa', bun: 1, eyes: 'white', look: 1, apron: 1 }, shadow_figure: { black: 1, hair: 'curtain' },
@@ -1008,7 +1008,7 @@ function touchable(x, z, r, kind) { const t = { x, z, r, kind, on: true }; W.tou
 const ANOM = [
   /* --- 照明 --- */
   { id: 'light_off', name: '蛍光灯がひとつ消えている', tier: 3, setup() { pick(W.lights.slice(2, -2)).set(0) } },
-  { id: 'flicker', name: '蛍光灯がちらついている', tier: 2, setup(S) { S.li = pick(W.lights.slice(2, -2)); S.t = 0 }, update(S, dt) { S.t -= dt; if (S.t <= 0) { const on = Math.random() < .55; S.li.set(on ? 1 : rnd(0, .15)); S.t = rnd(.04, .3); if (!on && AC) { const s = spatial(S.li.x, S.li.z); SFX.crackle(s.pan) } } } },
+  { id: 'flicker', name: '蛍光灯がちらついている', tier: 2, setup(S) { S.li = pick(W.lights.slice(2, -2)); S.t = 0 }, update(S, dt) { S.t -= dt; if (S.t <= 0) { const on = Math.random() < .55; S.li.set(on ? 1 : rnd(0, .15)); S.t = rnd(.17, .5); if (!on && AC) { const s = spatial(S.li.x, S.li.z); SFX.crackle(s.pan) } } } },
   { id: 'dim', name: '廊下の明かりが青白く暗い', tier: 1, setup() { W.lights.forEach(l => { l.color(0x6f8fff); l.base = 1.5; l.set(1) }) } },
   { id: 'light_red', name: '蛍光灯がひとつ赤い', tier: 2, setup() { const l = pick(W.lights.slice(2, -2)); l.color(0xff2a18); l.tube.material = l.tube2.material = new THREE.MeshBasicMaterial({ color: 0xff5040 }) } },
   { id: 'light_swing', name: '蛍光灯が揺れている', tier: 2, setup(S) { S.li = pick(W.lights.slice(2, -2)); S.t = 0; S.c = 0 }, update(S, dt) { S.t += dt; const a = Math.sin(S.t * 2.1) * .22; S.li.g.position.set(0, 0, 0); S.li.g.rotation.x = 0; const p = S.li; p.g.children.forEach(c => { if (c.userData.oy === undefined) { c.userData.oy = c.position.y; c.userData.oz = c.position.z } c.position.z = c.userData.oz + Math.sin(a) * (2.6 - c.userData.oy) * .6 }); S.c -= dt; if (S.c <= 0 && AC) { S.c = 1.5; const s = spatial(p.x, p.z); if (s.d < 8) SFX.creak(s.pan, .5) } } },
@@ -1246,7 +1246,7 @@ function updateDeath(dt) {
   const T0 = .7, k = clamp(t / T0, 0, 1), up = /hang/.test(DA.rk), low = /crawl/.test(DA.rk), hit = t > T0, dist = hit ? .56 - Math.min(.08, (t - T0) * .06) : lerp(4.6, .58, Math.pow(k, 1.5));
   const fx = -Math.sin(P.yaw), fz = -Math.cos(P.yaw), m = DA.rm, sc = m.scale.y; m.visible = true; m.rotation.set(0, P.yaw, up ? Math.PI : 0); m.position.set(P.x + fx * dist, up ? 3.17 : low ? lerp(-.75, 1.52 - 1.6 * sc, clamp((k - .45) / .5, 0, 1)) : 1.54 - 1.6 * sc, P.z + fz * dist); if (!hit && !low && !up) m.position.y = lerp(0, m.position.y, k * k);
   P3.x = P.x; P3.z = P.z; m.updateMatrixWorld(true); m.tick(dt, { move: hit ? 0 : 3.4, pose: up ? 'hang' : 'rush', look: 1, jaw: hit ? .75 + Math.sin(t * 46) * .1 : .3 }); if (hit) { const q = Math.sin(t * 61) * .16 + (Math.random() - .5) * .16; m.turn('Head', [0, 0, 1], q); m.turn('Head', [0, 1, 0], (Math.random() - .5) * .12); m.updateMatrixWorld(true); const hp = m.B['Head'].getWorldPosition(new THREE.Vector3()); m.position.x += P.x + fx * dist - hp.x; m.position.z += P.z + fz * dist - hp.z; m.position.y += 1.5 + (up ? .13 : 0) - hp.y }
-  W.lights.forEach(l => { if (Math.random() < .25) l.set(Math.random() < .5 ? 0 : .5) });
+  if ((DA.fl = (DA.fl || 0) - dt) <= 0) { DA.fl = .36; W.lights.forEach(l => l.set(Math.random() < .5 ? .12 : .5)) }
   shake = 1 - k * .2;
   if (t > .7 && !DA.hit) {
     DA.hit = 1; JS = { t: 0, msg: DA.msg }; if (AC) { SFX.scream(); SFX.sting(1); SFX.bang(.9) } try { navigator.vibrate && navigator.vibrate([90, 40, 200, 60, 400]) } catch (e) { }
@@ -1254,6 +1254,9 @@ function updateDeath(dt) {
     setTimeout(() => { JS.t = -1; fade = 1; fadeT = 1; if (DA) { world.remove(DA.rm); DA.rm.skel.dispose() } DA = null; shake = 0; G.state = 'over'; $('hud').classList.remove('show'); const by = G.an && SET.tell !== false ? `異変：${G.an.name}` : ''; if (G.endless) overScreen('つかまった', endlessMsg(by)); else overScreen('見回り、失敗', (G.count ? `午前${HRS[G.count]}時まで進んでいた` : 'カードは二十三時のまま') + (by ? `<br>${by}` : '')) }, 4200)
   }
 }
+/* 応援（投げ銭）ページ。URLを入れると、クリア画面とタイトルにボタンが出る */
+const SUPPORT_URL = '';
+for (const e of document.querySelectorAll('.sup')) { e.style.display = SUPPORT_URL ? '' : 'none'; e.onclick = () => window.open(SUPPORT_URL, '_blank', 'noopener') }
 const SHARE_URL = 'https://orirarenai-nikai.github.io/';
 const foundN = () => ANOM.filter(a => G.found.has(a.id)).length;
 /* 見回りの記録を「一晩ごと」に分ける：o=判 x=破られた */
@@ -1530,7 +1533,7 @@ function drawFX(t) {
 function drawScare(t, w, h) {
   const j = JS.t, now = performance.now(); JS.t += Math.min(.05, (now - (JS.l || now)) / 1000); JS.l = now;
   if (j < 1.6) {
-    if (j < .1 || (j * 30 | 0) % 9 === 0) { fc.globalCompositeOperation = 'difference'; fc.fillStyle = 'rgba(255,255,255,.85)'; fc.fillRect(0, 0, w, h); fc.globalCompositeOperation = 'source-over' }
+    if (j < .07) { /* 光るのは最初の一瞬だけ（点滅は光に敏感な人に危ない） */ fc.globalCompositeOperation = 'difference'; fc.fillStyle = 'rgba(255,255,255,.85)'; fc.fillRect(0, 0, w, h); fc.globalCompositeOperation = 'source-over' }
     const vg = fc.createRadialGradient(w / 2, h / 2, Math.min(w, h) * .2, w / 2, h / 2, Math.max(w, h) * .62); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(20,0,0,.95)'); fc.fillStyle = vg; fc.fillRect(0, 0, w, h);
     fc.fillStyle = `rgba(140,0,0,${.05 + Math.random() * .14})`; fc.fillRect(0, 0, w, h);
   } else {
