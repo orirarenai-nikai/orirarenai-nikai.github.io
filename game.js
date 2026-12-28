@@ -1,4 +1,4 @@
-const VER={"i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "57183445", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "e83ca774", "i_photo1_x.webp": "35d3e2d8", "i_poster1.webp": "c545ee20", "i_poster1_x.webp": "66a0183a", "i_poster2.webp": "c785969d", "i_poster2_x.webp": "27d59bfe", "i_poster3.webp": "f56026cc", "i_poster3_x.webp": "febd98e7", "i_story1.webp": "608f07ef", "i_story2.webp": "5b21596f", "i_story3.webp": "9899673e", "i_story4.webp": "38cef346", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "7c489f8a", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "girl3d.bin": "37a1e2b1", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2"};
+const VER={"i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "0c0ea063", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "a02be73d", "i_photo_back.webp": "86427080", "i_photo_dark.webp": "7160a122", "i_photo_empty.webp": "b55ecc7b", "i_photo_gone.webp": "4a6aedd2", "i_photo_two.webp": "a20918b0", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "5b21596f", "i_story3.webp": "9899673e", "i_story4.webp": "38cef346", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "7c489f8a", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "girl3d.bin": "37a1e2b1", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2"};
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
   ? await import(URL.createObjectURL(new Blob([window.THREE_SRC], { type: 'text/javascript' })))
@@ -14,8 +14,9 @@ const MINCHO = '"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif', GOTH 
 /* ================= 素材 ================= */
 const IM = {};
 const NEED = [];
-const LATE = ['story1', 'story2', 'story3', 'story4', 'end1', 'end2', 'end3', 'end4', 'end5'];
-const OPT = ['h_body', 'h_head', 'h_bodyn', 'h_headn', 'h_lash', 'doll', 'photo1', 'photo1_x', 'hand', 'win_face', 'tex_wall', 'tex_floor', 'tex_ceil', 'tex_door', 'poster1', 'poster2', 'poster3', 'poster1_x', 'poster2_x', 'poster3_x', 'title'];
+const PHV = ['photo_dark', 'photo_back', 'photo_gone', 'photo_two', 'photo_empty']; let PHP = null;
+const LATE = ['story1', 'story2', 'story3', 'story4', 'end1', 'end2', 'end3', 'end4', 'end5', 'end6'];
+const OPT = ['h_body', 'h_head', 'h_bodyn', 'h_headn', 'h_lash', 'doll', 'photo1', 'hand', 'win_face', 'tex_wall', 'tex_floor', 'tex_ceil', 'tex_door', 'poster1', 'poster2', 'poster3', 'poster1_x', 'poster2_x', 'poster3_x', 'title'];
 function loadImg(n) {
   return new Promise(r => {
     const src = IMGDATA ? IMGDATA[n] : ('i_' + n + '.webp?v=' + VER['i_' + n + '.webp']); if (!src) return r();
@@ -437,8 +438,8 @@ function makeLight(x, y, z, on = true, col = 0xdfe8f2) {
 }
 /* 自販機 */
 /* ---- 自販機：商品・ボタン・投入口まで立体 ---- */
-const DRINKS = [['天然水', '#5fa9c4', '#ffffff', 1], ['緑茶', '#1f6a3c', '#eef5df', 1], ['ほうじ茶', '#7b3f1d', '#fbe9d2', 1], ['むぎ茶', '#8a6a2f', '#fbf3dc', 1], ['みかん', '#cc5a14', '#fff2d8', 1], ['レモン', '#c9a21a', '#fffbe6', 1], ['白桃', '#d58a8f', '#fff4f2', 1], ['ぶどう', '#57246a', '#f0dcff', 1], ['ゆず', '#2a62a8', '#fff27a', 0], ['珈琲', '#6e1f16', '#e9d7ae', 0], ['ココア', '#4c2a1c', '#f3d9c2', 0], ['コーン', '#d3a21c', '#5c2f0a', 0]];
-/* 上段＝お茶と水 160円、中段＝果汁 150円、下段＝缶 130円（右の二種があたたかい） */
+const DRINKS = [['煎茶', '#1f6a3c', '#eef5df', 0], ['麦茶', '#8a6a2f', '#fbf3dc', 0], ['烏龍茶', '#7b3f1d', '#fbe9d2', 0], ['紅茶', '#a5301f', '#fff0d8', 0], ['みかん', '#cc5a14', '#fff2d8', 0], ['りんご', '#b3202a', '#fff4e0', 0], ['白桃', '#c97a84', '#fff4f2', 0], ['ぶどう', '#57246a', '#f0dcff', 0], ['ゆず', '#2a62a8', '#fff27a', 0], ['珈琲', '#6e1f16', '#e9d7ae', 0], ['ココア', '#4c2a1c', '#f3d9c2', 0], ['コーン', '#d3a21c', '#5c2f0a', 0]];
+/* 昭和六十一年なので、ぜんぶ缶で百円。上段＝お茶、中段＝果汁、下段＝右の二種があたたかい */
 const SHELF = [[0, 0, 1, 1, 2, 2, 3, 3], [4, 4, 5, 5, 6, 6, 7, 7], [8, 8, 9, 9, 10, 10, 11, 11]];
 const VG = {};
 function vendParts() {
@@ -483,7 +484,7 @@ function makeVending(x, z, state = 'on', o = {}) {
       /* ボタン */
       const hot = r === 2 && c > 3, sold = o.sold; const bc = !lit ? 0x15181a : sold ? 0xff2a18 : hot ? 0xe85a3c : 0x49a7e8; const bk = 'b' + bc; if (!V[bk]) V[bk] = new THREE.MeshBasicMaterial({ color: bc }); const b = add(new THREE.Mesh(V.btn, V[bk])); b.userData.shared = true; b.position.set(X, y - .0405, .752)
     }
-    const pk = 'p' + (o.price || '') + (o.sold ? 's' : '') + r; if (!TX[pk]) TX[pk] = ctex(1024, 80, (q, w, h) => { q.fillStyle = '#24292c'; q.fillRect(0, 0, w, h); for (let c = 0; c < 8; c++) { const X = (.42 - .348 + c * .0995) / .84 * w; q.fillStyle = '#f1efe6'; q.fillRect(X - 46, 6, 92, 34); q.fillStyle = '#15181a'; q.font = `800 27px ${GOTH}`; q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillText('¥' + (o.price || [160, 150, 130][r]), X, 24); if (o.sold) { q.fillStyle = '#e02a18'; q.font = `800 22px ${GOTH}`; q.fillText('売切', X, 60) } } });
+    const pk = 'p' + (o.price || '') + (o.sold ? 's' : '') + r; if (!TX[pk]) TX[pk] = ctex(1024, 80, (q, w, h) => { q.fillStyle = '#24292c'; q.fillRect(0, 0, w, h); for (let c = 0; c < 8; c++) { const X = (.42 - .348 + c * .0995) / .84 * w; q.fillStyle = '#f1efe6'; q.fillRect(X - 46, 6, 92, 34); q.fillStyle = '#15181a'; q.font = `800 27px ${GOTH}`; q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillText('¥' + (o.price || 100), X, 24); if (o.sold) { q.fillStyle = '#e02a18'; q.font = `800 22px ${GOTH}`; q.fillText('売切', X, 60) } } });
     const ps = add(plane(.815, .062, new THREE.MeshStandardMaterial({ map: TX[pk], emissive: 0xffffff, emissiveMap: TX[pk], emissiveIntensity: lit ? .42 : 0, roughness: .6 }), 0, y - .032, .744))
   });
   /* 天井灯とガラス */
@@ -510,7 +511,7 @@ function makeVending(x, z, state = 'on', o = {}) {
   const bin = new THREE.Group(); bin.position.set(.74, 0, .24); g.add(bin);
   const bb = new THREE.Mesh(V.bin || (V.bin = new THREE.ExtrudeGeometry(V.rr(.36, .8, .03), { depth: .36, bevelEnabled: true, bevelThickness: .01, bevelSize: .01, bevelSegments: 2 })), MAT.vBin || (MAT.vBin = new THREE.MeshStandardMaterial({ color: 0x59656b, roughness: .6, metalness: .15 }))); bb.position.set(0, .01, -.18); bb.userData.shared = true; bin.add(bb); bin.add(box(.4, .09, .4, MAT.vLid || (MAT.vLid = new THREE.MeshStandardMaterial({ color: 0x1f4f7c, roughness: .5 })), 0, .86, 0));
   for (const X of [-.085, .085]) { const r = new THREE.Mesh(new THREE.TorusGeometry(.052, .011, 8, 22), MAT.vDark); r.position.set(X, .69, .192); bin.add(r); const c = new THREE.Mesh(new THREE.CircleGeometry(.05, 22), MAT.black); c.position.set(X, .69, .1915); bin.add(c) }
-  if (!TX.binLab) TX.binLab = ctex(256, 128, (q, w, h) => { q.fillStyle = '#e8e6de'; q.fillRect(0, 0, w, h); q.fillStyle = '#1f4a94'; q.font = `800 40px ${GOTH}`; q.textAlign = 'center'; q.fillText('カン・ビン', w / 2, 54); q.font = `600 24px ${GOTH}`; q.fillText('ペットボトル', w / 2, 100); grime(q, w, h, 20, .12) }); bin.add(plane(.25, .125, new THREE.MeshStandardMaterial({ map: TX.binLab, roughness: .8 }), 0, .46, .1925));
+  if (!TX.binLab) TX.binLab = ctex(256, 128, (q, w, h) => { q.fillStyle = '#e8e6de'; q.fillRect(0, 0, w, h); q.fillStyle = '#1f4a94'; q.font = `800 40px ${GOTH}`; q.textAlign = 'center'; q.fillText('カン・ビン', w / 2, 54); q.font = `600 24px ${GOTH}`; q.fillText('分けて入れてください', w / 2, 100); grime(q, w, h, 20, .12) }); bin.add(plane(.25, .125, new THREE.MeshStandardMaterial({ map: TX.binLab, roughness: .8 }), 0, .46, .1925));
   for (const k in V) if (V[k] && V[k].isMaterial) V[k].userData.keep = 1;
   return { g, L, pool, bin, flap: fp, sign: hd }
 }
@@ -700,7 +701,10 @@ function buildWorld(cfg) {
   const tc = new THREE.Mesh(new THREE.CylinderGeometry(.17, .14, .52, 16, 1, true), MAT.binGray); tc.position.y = .26; W.trash.add(tc); const tb = new THREE.Mesh(new THREE.CircleGeometry(.14, 16), MAT.dark); tb.rotation.x = -Math.PI / 2; tb.position.y = .01; W.trash.add(tb);
   W.trash.add(shadowBlob(0, 0, .5, .5, .5));
   if (cfg.trashTipped) { W.trash.rotation.z = Math.PI / 2; W.trash.position.set(1.3, .17, -13.8); for (let i = 0; i < 9; i++) w.add(box(rnd(.05, .12), .03, rnd(.05, .1), pick([MAT.white, MAT.dark, MAT.binBlue]), rnd(.4, 1.2), .015, -13.8 + rnd(-.5, .5))) }
-  if (IM.photo1 && L > 20) { const pg = new THREE.Group(); pg.position.set(HW, 0, -18.6); pg.rotation.y = -Math.PI / 2; pg.add(box(.66, .48, .03, MAT.wood, 0, 1.55, .015)); const pt = new THREE.Texture(cfg.photoX && IM.photo1_x ? IM.photo1_x : IM.photo1); pt.colorSpace = THREE.SRGBColorSpace; pt.needsUpdate = true; pg.add(plane(.58, .4, new THREE.MeshLambertMaterial({ map: pt, ...DECAL }), 0, 1.55, .032)); pg.add(plane(.3, .05, new THREE.MeshLambertMaterial({ map: textTex(256, 40, (g, ww, hh) => { g.fillStyle = '#d8d2c0'; g.fillRect(0, 0, ww, hh); g.fillStyle = '#333'; g.font = `500 22px ${MINCHO}`; g.textAlign = 'center'; g.fillText('2016年度 寮生一同', ww / 2, 28) }), ...DECAL }), 0, 1.27, .03)); w.add(pg) }
+  if (IM.photo1 && L > 20) { /* 集合写真：前列の真ん中が、さきと小夜 */
+    const pg = W.photo = new THREE.Group(); pg.position.set(HW, 0, -18.6); pg.rotation.y = -Math.PI / 2; pg.add(box(.84, .59, .03, MAT.wood, 0, 1.56, .015)); const pt = new THREE.Texture(cfg.photo && IM['photo_' + cfg.photo] || IM.photo1); pt.colorSpace = THREE.SRGBColorSpace; pt.anisotropy = 8; pt.needsUpdate = true; pg.add(plane(.75, .5, new THREE.MeshLambertMaterial({ map: pt, ...DECAL }), 0, 1.56, .032));
+    pg.add(plane(.42, .062, new THREE.MeshLambertMaterial({ map: textTex(840, 124, (g, ww, hh) => { g.fillStyle = '#d8d0b8'; g.fillRect(0, 0, ww, hh); g.fillStyle = '#17130e'; g.font = `900 62px ${MINCHO}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText((cfg.photoYear || '昭和六十一年度') + '　寮生一同', ww / 2, hh / 2 + 2) }), ...DECAL }), 0, 1.2, .03)); w.add(pg)
+  }
   W.slip = new THREE.Group(); w.add(W.slip);
   const d205 = W.doors.find(d => d.num === 205) || W.doors.filter(d => d.side < 0).pop(); /* 短い廊下では、残っている部屋の前に置く */
   const putSlip = (x, z, rot) => { const p = new THREE.Group(); p.position.set(x, .012, z); p.rotation.y = rot;[-.065, .065].forEach(o => { p.add(box(.095, .022, .26, MAT.slip, o, 0, 0)); p.add(box(.1, .045, .07, MAT.slipBand, o, .02, -.085)) }); p.add(shadowBlob(0, 0, .3, .34, .5)); W.slip.add(p); return p };
@@ -772,7 +776,7 @@ function hairTex() {
   if (HU.tex.hair) return HU.tex.hair;
   const t = ctex(256, 512, (g, w, h) => {
     g.fillStyle = 'rgba(26,21,19,.012)'; g.fillRect(0, 0, w, h);
-    for (let i = 0; i < 520; i++) { const x = rnd(4, w - 4), l = h * rnd(.72, 1), v = (rnd(0, 1) < .16 ? rnd(70, 105) : rnd(20, 52)) | 0; g.strokeStyle = `rgb(${v + 7},${v + 2},${v})`; g.lineWidth = rnd(.7, 2.4); g.beginPath(); g.moveTo(x, 0); g.bezierCurveTo(x + rnd(-6, 6), l * .35, x + rnd(-9, 9), l * .7, clamp(x + rnd(-14, 14), 3, w - 3), l); g.stroke() }
+    for (let i = 0; i < 520; i++) { const x = rnd(4, w - 4), l = h * rnd(.72, 1), v = (rnd(0, 1) < .18 ? rnd(58, 84) : rnd(24, 52)) | 0; g.strokeStyle = `rgb(${v + 7},${v + 2},${v})`; g.lineWidth = rnd(.7, 2.4); g.beginPath(); g.moveTo(x, 0); g.bezierCurveTo(x + rnd(-6, 6), l * .35, x + rnd(-9, 9), l * .7, clamp(x + rnd(-14, 14), 3, w - 3), l); g.stroke() }
   }); t.anisotropy = 4; return HU.tex.hair = t
 }
 function hairGeo(style) {
@@ -810,6 +814,11 @@ function hairGeo(style) {
   }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P_, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N_, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U_, 2)); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J_, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(W_, 4)); g.setIndex(I_); return HU.hair[style] = g
 }
+function skirtGeo() {
+  if (HU.skirt) return HU.skirt; const pts = [[.1, 1.0], [.128, .95], [.156, .89], [.18, .81], [.2, .68], [.222, .54], [.246, .4], [.25, .385], [.243, .386]].map(p => new THREE.Vector2(...p)), g = new THREE.LatheGeometry(pts, 96), p = g.attributes.position, J = [], Wt = [], P_ = HU.bi['Pelvis'], A = HU.bi['L Thigh'], B = HU.bi['R Thigh'];
+  for (let i = 0; i < p.count; i++) { const y = p.getY(i), t = clamp((1.0 - y) / .6, 0, 1), a = Math.atan2(p.getX(i), p.getZ(i)), k = 1 + (Math.abs(((a * 24 / 6.2832) % 1 + 1) % 1 - .5) * 2 - .5) * .085 * t; p.setXYZ(i, p.getX(i) * k * 1.12, y, p.getZ(i) * k * .92 - .012); const l = smooth(-.09, .09, p.getX(i)), w = t * .72; J.push(P_, A, B, 0); Wt.push(1 - w, w * l, w * (1 - l), 0) }
+  g.computeVertexNormals(); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(Wt, 4)); return HU.skirt = g
+}
 /* ---- 見た目の種類 ---- */
 const LOOKS = {
   girl_ceil: { hair: 'up', tint: '#b3bcbc', eyes: 'wide', look: 1 }, tall_rush: { top: '#e8e8de', pants: '#fff', lift: 1, tint: '#9aa3a2', eyes: 'white', jaw: .75, smile: .8, look: 1 }, crawl_rush: { tint: '#a4adad', eyes: 'black', jaw: .75, look: 1 }, hang_rush: { hair: 'up', tint: '#a8b2b4', eyes: 'white', jaw: .7, look: 1 },
@@ -825,18 +834,18 @@ function humanTex(v) {
   const mul = (g, col, x, y, w, h, op = 'multiply') => { g.globalCompositeOperation = op; g.fillStyle = col; g.fillRect(x, y, w, h); g.globalCompositeOperation = 'source-over' };
   const pale = (g, x, y, w, h, a) => { g.globalAlpha = a; mul(g, '#808080', x, y, w, h, 'saturation'); mul(g, '#8f9698', x, y, w, h, 'soft-light'); g.globalAlpha = 1 };
   const body = texFrom('h_body', (g, w, h) => {
+    { /* 編み目と、裾・袖口のリブ */
+      const reg = [[0, h * .235, w, h * .287], [w * .335, 0, w * .33, h * .235], [w * .345, h * .522, w * .31, h * .27]]; for (const [x, y, a, b] of reg) { g.save(); g.beginPath(); g.rect(x, y, a, b); g.clip(); g.globalAlpha = .84; g.fillStyle = '#96999e'; g.fillRect(x, y, a, b); g.globalAlpha = 1; for (let q = y; q < y + b; q += 4) { g.fillStyle = 'rgba(20,24,30,.05)'; g.fillRect(x, q, a, 1.3); g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x, q + 2, a, 1) } for (let q = x; q < x + a; q += 5) { g.fillStyle = 'rgba(20,24,30,.035)'; g.fillRect(q, y, 1.2, b) } g.restore() }
+    }
     if (L.lift) mul(g, '#8d8d8d', 0, h * .52, w * .325, h * .48, 'screen'), mul(g, '#8d8d8d', w * .675, h * .52, w * .325, h * .48, 'screen'), mul(g, '#666', 0, h * .232, w, h * .293, 'screen'), mul(g, '#666', w * .33, 0, w * .34, h * .232, 'screen'), mul(g, '#666', w * .31, h * .525, w * .38, h * .32, 'screen');
     if (L.top) mul(g, L.top, 0, h * .232, w, h * .293), mul(g, L.top, w * .33, 0, w * .34, h * .232), mul(g, L.top, w * .325, h * .525, w * .35, h * .32);
     if (L.pants) mul(g, L.pants, 0, h * .525, w * .325, h * .475), mul(g, L.pants, w * .675, h * .525, w * .325, h * .475);
-    { /* 編み目と、裾・袖口のリブ */
-      const reg = [[0, h * .235, w, h * .287], [w * .335, 0, w * .33, h * .235], [w * .345, h * .522, w * .31, h * .27]]; for (const [x, y, a, b] of reg) { g.save(); g.beginPath(); g.rect(x, y, a, b); g.clip(); g.globalAlpha = .62; g.fillStyle = '#9a9c9e'; g.fillRect(x, y, a, b); g.globalAlpha = 1; for (let q = y; q < y + b; q += 4) { g.fillStyle = 'rgba(20,24,30,.13)'; g.fillRect(x, q, a, 1.3); g.fillStyle = 'rgba(255,255,255,.07)'; g.fillRect(x, q + 2, a, 1) } for (let q = x; q < x + a; q += 5) { g.fillStyle = 'rgba(20,24,30,.08)'; g.fillRect(q, y, 1.2, b) } g.restore() }
-    }
     if (L.tint) pale(g, 0, 0, w * .24, h * .23, .75), pale(g, w * .76, 0, w * .24, h * .23, .75), mul(g, L.tint, 0, 0, w, h); if (L.wet) { mul(g, 'rgba(20,34,46,.45)', 0, 0, w, h) }
   });
   const head = texFrom('h_head', (g, w, h) => {
     const X = x => x * w, Y = y => y * h, eye = [[.433, .283], [.567, .283]];
     g.save();
-    { const col = L.bun ? '#5d5248' : L.top ? '#b9b2a2' : '#93969c', yy = x => .665 - Math.abs(x - .5) * .16; g.fillStyle = col; g.beginPath(); g.moveTo(0, Y(yy(0))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(w, Y(yy(1))); g.lineTo(w, Y(.6)); g.lineTo(X(1), Y(.84)); g.lineTo(X(.17), Y(.84)); g.lineTo(X(.17), Y(.615)); g.lineTo(0, Y(.615)); g.fill(); g.strokeStyle = 'rgba(40,42,48,.55)'; g.lineWidth = X(.006); g.beginPath(); g.moveTo(X(.17), Y(yy(.17) + .02)); g.lineTo(X(.5), Y(yy(.5) + .02)); g.lineTo(X(.86), Y(yy(.86) + .02)); g.stroke(); g.strokeStyle = 'rgba(0,0,0,.4)'; g.lineWidth = X(.008); g.beginPath(); g.moveTo(X(.17), Y(yy(.17))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(X(.86), Y(yy(.86))); g.stroke() }
+    { const col = L.bun ? '#5d5248' : L.top ? '#b9b2a2' : '#96999e', yy = x => .665 - Math.abs(x - .5) * .16; g.fillStyle = col; g.beginPath(); g.moveTo(0, Y(yy(0))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(w, Y(yy(1))); g.lineTo(w, Y(.6)); g.lineTo(X(1), Y(.84)); g.lineTo(X(.17), Y(.84)); g.lineTo(X(.17), Y(.615)); g.lineTo(0, Y(.615)); g.fill(); g.strokeStyle = 'rgba(40,42,48,.55)'; g.lineWidth = X(.006); g.beginPath(); g.moveTo(X(.17), Y(yy(.17) + .02)); g.lineTo(X(.5), Y(yy(.5) + .02)); g.lineTo(X(.86), Y(yy(.86) + .02)); g.stroke(); g.strokeStyle = 'rgba(0,0,0,.4)'; g.lineWidth = X(.008); g.beginPath(); g.moveTo(X(.17), Y(yy(.17))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(X(.86), Y(yy(.86))); g.stroke() }
     if (L.noface) { for (const [cx, cy, rx, ry] of [[.5, .285, .2, .07], [.5, .35, .1, .07], [.5, .41, .13, .05]]) for (let i = 16; i > 0; i--) { g.fillStyle = 'rgba(207,160,128,.22)'; g.beginPath(); g.ellipse(X(cx), Y(cy), X(rx) * i / 16, Y(ry) * i / 16, 0, 0, 7); g.fill() } }
     if (!L.bun) { /* 若い肌：明るく、頬と唇にわずかな血色、黒目を大きく */
       const soft = (x, y, rx, ry, c, a, op) => { g.save(); g.globalCompositeOperation = op; g.translate(X(x), Y(y)); g.scale(1, Y(ry) / X(rx)); const r = g.createRadialGradient(0, 0, 0, 0, 0, X(rx)); r.addColorStop(0, `rgba(${c},${a})`); r.addColorStop(.6, `rgba(${c},${a * .55})`); r.addColorStop(1, `rgba(${c},0)`); g.fillStyle = r; g.fillRect(-X(rx), -X(rx), X(rx) * 2, X(rx) * 2); g.restore() };
@@ -873,7 +882,7 @@ class Human extends THREE.Group {
   }
   setLook(v) {
     if (this.v === v) return; this.v = v; const L = this.L = LOOKS[v] || {}; if (this.mats) Object.values(this.mats).forEach(m => m.dispose()); this.mats = humanMats(v); for (const k in this.parts) this.parts[k].material = this.mats[k];
-    this.parts.hair.geometry = hairGeo(L.hair || 'normal'); this.parts.hair.visible = !L.bun; this.parts.lash.visible = !L.noface;
+    this.parts.hair.geometry = hairGeo(L.hair || 'normal'); this.parts.hair.visible = !L.bun; this.parts.lash.visible = !L.noface; const sk = !(L.top || L.black || L.gown || L.apron); if (sk && !this.skirt) { const m = this.skirt = new THREE.SkinnedMesh(skirtGeo(), MAT.skirt || (MAT.skirt = new THREE.MeshStandardMaterial({ color: 0x1c2748, roughness: .95, side: THREE.DoubleSide, emissive: 0x0a0e1c, emissiveIntensity: .35 }))); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m) } if (this.skirt) this.skirt.visible = sk;
     if (this.gown) { this.remove(this.gown); this.gown = null }
     if (L.gown || L.apron) { const pts = (L.apron ? [[.19, 1.0], [.215, .85], [.235, .6], [.255, .36]] : [[.15, 1.2], [.175, 1.08], [.215, .95], [.235, .7], [.27, .4], [.3, .1]]).map(p => new THREE.Vector2(...p)); const g = new THREE.LatheGeometry(pts, 60); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const a = Math.atan2(p.getX(i), p.getZ(i)), k = 1 + Math.sin(a * 9) * .05 * (1.15 - p.getY(i)); p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k * .9 - .01) } g.computeVertexNormals(); this.gown = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: L.apron ? 0x4a3f38 : 0x8f938c, roughness: .95, side: THREE.DoubleSide })); this.add(this.gown) }
     for (const s of ['L', 'R']) this.B[s + 'Eye'].scale.setScalar(L.noface ? .01 : 1)
@@ -916,8 +925,8 @@ class Human extends THREE.Group {
   }
   makePhone() {
     const hd = this.B['R Hand'], a = hd.getWorldPosition(new THREE.Vector3()), b = this.B['R Finger2'].getWorldPosition(new THREE.Vector3()), e = this.B['Head'].getWorldPosition(new THREE.Vector3());
-    const m = this.ph3 = new THREE.Mesh(new THREE.BoxGeometry(.07, .145, .009), new THREE.MeshLambertMaterial({ color: 0x15161a })); const sc = new THREE.Mesh(new THREE.PlaneGeometry(.062, .132), new THREE.MeshBasicMaterial({ color: 0xaecbff })); sc.position.z = .0052; m.add(sc);
-    m.position.copy(b).lerp(a, .1); const dir = e.clone().sub(m.position).normalize(); m.position.addScaledVector(dir, .028); m.lookAt(e); const s = this.getWorldScale(new THREE.Vector3()).x; m.scale.setScalar(s); m.updateMatrixWorld(true); hd.attach(m)
+    const V = vendParts(), m = this.ph3 = new THREE.Group(), cn = new THREE.Mesh(V.can, new THREE.MeshStandardMaterial({ map: V.lab(10), roughness: .35, metalness: .3, emissive: 0xffffff, emissiveMap: V.lab(10), emissiveIntensity: .05 })); cn.userData.shared = true; cn.position.y = -.066; cn.rotation.y = Math.PI / 2; cn.scale.set(1.22, 1.08, 1.22); m.add(cn);
+    m.position.copy(b).lerp(a, .1); const dir = e.clone().sub(m.position).normalize(); m.position.addScaledVector(dir, .04); m.rotation.set(.16, 0, -.1); const s = this.getWorldScale(new THREE.Vector3()).x; m.scale.setScalar(s); m.updateMatrixWorld(true); hd.attach(m)
   }
   claw(k, a) { for (let f = 1; f < 5; f++) { const b = this.B[`${k} Finger${f}`]; if (b) { this.B[`${k} Finger${f}1`].rotateZ(-a); this.B[`${k} Finger${f}2`].rotateZ(-a) } } }
   lookTo(p, max) { if (!p) return; this.updateMatrixWorld(true); _v.set(p.x, p.y ?? 1.56, p.z); const h = this.B['Head'].getWorldPosition(new THREE.Vector3()); const d = _v.sub(h); this.getWorldQuaternion(_q2); d.applyQuaternion(_q2.invert()); const yaw = clamp(Math.atan2(d.x, d.z), -max, max), pit = clamp(-Math.atan2(d.y, Math.hypot(d.x, d.z)), -.6, .7); this.turn('Neck', [0, 1, 0], yaw * .4); this.turn('Head', [0, 1, 0], yaw * .6); const ax = [Math.cos(yaw), 0, -Math.sin(yaw)]; this.turn('Head', ax, pit) }
@@ -977,7 +986,7 @@ const DEATH = {
   foot: ['scare', '足音は、すぐ目の前で止まった。'], knock: ['mado_face', 'ドアは、内側から開いた。'], dark: ['tenjo_face', '暗闇に、追いつかれた。'],
   hair: ['tenjo_face', '上を、見ていなかった。'], girl: ['girl_scare', '208号室の子に、触れてしまった。'], ceiling: ['long_face', '彼女は、ずっと頭の上にいた。'], hand: ['nozoki', 'すき間から、腕が伸びてきた。'],
   stain: ['long_face', 'その染みを、踏んではいけなかった。'], puddle: ['girl_scare', '黒い水の中から、何かが足をつかんだ。'], box: ['nozoki', '箱の中に、誰かがいた。'], shadow: ['tenjo_face', '影は、すぐ後ろに立っていた。'],
-  door: ['mado_face', '開いたドアに、近づきすぎた。'], ryobo: ['ryobo_face', '寮母は、十年前に亡くなっていた。'], doll: ['girl_scare', '人形は、すぐ足元にいた。'], kid: ['girl_scare', '「あそぼ」と、小さな手がつかんだ。'], peek: ['girl_scare', '角の向こうに、ずっといた。'], crawl: ['crawl_face', '目をそらしては、いけなかった。'], tall: ['tall_face', '見上げると、目が合った。'], hang: ['girl_scare', '真上から、手が伸びてきた。'], follow: ['girl_scare', '振り返ると、彼女がいた。'], can: ['scare', '缶を拾おうとした手を、つかまれた。']
+  door: ['mado_face', '開いたドアに、近づきすぎた。'], ryobo: ['ryobo_face', 'この寮に、寮母はもういない。'], doll: ['girl_scare', '人形は、すぐ足元にいた。'], kid: ['girl_scare', '「あそぼ」と、小さな手がつかんだ。'], peek: ['girl_scare', '角の向こうに、ずっといた。'], crawl: ['crawl_face', '目をそらしては、いけなかった。'], tall: ['tall_face', '見上げると、目が合った。'], hang: ['girl_scare', '真上から、手が伸びてきた。'], follow: ['girl_scare', '振り返ると、彼女がいた。'], can: ['scare', '缶を拾おうとした手を、つかまれた。']
 };
 function randDoor(f) { const l = W.doors.filter(f || (() => true)); return pick(l) }
 /* 触れたらアウトになる物を登録 */
@@ -1017,7 +1026,7 @@ const ANOM = [
   { id: 'room208', name: '空き部屋208から明かりが漏れている', tier: 3, cfg(C) { C.doorOpt = { 208: { lit: true } } }, setup(S) { S.t = 1 }, update(S, dt) { S.t -= dt; if (S.t <= 0) { S.t = 3; const d = W.doors.find(d => d.num === 208); if (d && AC) { const s = spatial(d.x, d.z); if (s.d < 9) SFX.static_(s.pan, 1.5) } } } },
   { id: 'breath208', name: '208号室から息づかいが聞こえる', tier: 2, setup(S) { S.t = 0 }, update(S, dt) { S.t -= dt; const d = W.doors.find(d => d.num === 208); if (d && S.t <= 0 && AC) { const s = spatial(d.x, d.z); if (s.d < 7) { SFX.breath(s.pan, s.vol * 1.3); S.t = 3.2 } } } },
   { id: 'knock', name: 'ドアが内側から叩かれる', tier: 1, danger: 'knock', setup(S) { S.d = randDoor(d => d.z < -6); S.t = 1.5; S.k = 0; S.sh = 0 }, update(S, dt) { S.t -= dt; S.sh = Math.max(0, S.sh - dt * 5); S.d.leaf.position.x = .43 + (Math.random() - .5) * S.sh * .02; if (S.t <= 0) { S.k++; S.t = S.k > 5 ? 1.0 : 1.9; const n = S.k > 5 ? 3 : 2; for (let i = 0; i < n; i++)setTimeout(() => { if (G.an && G.an.id === 'knock' && G.state === 'play' && AC) { const s = spatial(S.d.x, S.d.z); SFX.knock(Math.min(1.2, s.vol * (1 + S.k * .08)), s.pan); S.sh = 1 } }, i * 190) } if (S.k >= 2 && Math.abs(P.z - S.d.z) < 1.5) die('knock') } },
-  { id: 'phone', name: 'ドアの向こうで電話が鳴っている', tier: 2, setup(S) { S.d = randDoor(d => d.z < -4); S.t = 1 }, update(S, dt) { S.t -= dt; if (S.t <= 0 && AC) { S.t = 3; const s = spatial(S.d.x, S.d.z); const t = AC.currentTime; for (let i = 0; i < 2; i++) { tone(t + i * .45, .35, { f: 1250, vol: .05 * s.vol, pan: s.pan, wet: .4 }); tone(t + i * .45, .35, { f: 1550, vol: .04 * s.vol, pan: s.pan, wet: .4 }) } } } },
+  { id: 'phone', name: 'ドアの向こうで黒電話が鳴っている', tier: 2, setup(S) { S.d = randDoor(d => d.z < -4); S.t = 1 }, update(S, dt) { S.t -= dt; if (S.t <= 0 && AC) { S.t = 3; const s = spatial(S.d.x, S.d.z); const t = AC.currentTime; for (let i = 0; i < 18; i++) { tone(t + i * .056, .09, { f: i % 2 ? 1080 : 1330, vol: .075 * s.vol, pan: s.pan, wet: .4 }); tone(t + i * .056, .05, { f: i % 2 ? 2710 : 3340, vol: .02 * s.vol, pan: s.pan, wet: .4 }) } } } },
   { id: 'extra_door', name: '壁に知らないドアがある', tier: 2, setup() { const d = makeDoor('', -1, -9.6, { name: '', plate: '　' }); d.leaf.material = MAT.dark; world.add(d.g) } },
   /* --- 物 --- */
   { id: 'poster_x', name: '貼り紙の文字が違う', tier: 2, cfg(C) { C.posterX = pick([1, 2, 3]) } },
@@ -1087,7 +1096,13 @@ const ANOM = [
   { id: 'doll_move', name: '目を離すと人形が近づいている', tier: 1, danger: 'doll', need: 'doll', setup(S) { S.z = -W.L + 2; S.x = .2; S.m = spriteMesh('doll', .55); S.m.position.set(S.x, .275, S.z); world.add(S.m); S.tt = touchable(S.x, S.z, .3, 'doll'); S.seen = true }, update(S) { if (!P.entered) return; const dx = S.x - P.x, dz = S.z - P.z; const fx = -Math.sin(P.yaw), fz = -Math.cos(P.yaw); const look = (dx * fx + dz * fz) / (Math.hypot(dx, dz) || 1) > .7; if (!look && S.seen) { S.z = Math.min(P.z - .35, S.z + rnd(2.6, 4.4)); S.x = rnd(-.4, .4); if (AC) SFX.click(spatial(S.x, S.z).pan) } S.seen = look; S.m.position.set(S.x, .275, S.z); S.m.rotation.y = Math.atan2(P.x - S.x, P.z - S.z); S.tt.x = S.x; S.tt.z = S.z } },
   { id: 'kid', name: '女子寮に小さな子どもがいる', tier: 1, danger: 'kid', setup(S) { S.z = -W.L + 3; S.x = .3; S.m = person('kid', .66); world.add(S.m); S.sh = shadowBlob(S.x, S.z, .4, .3, .6); world.add(S.sh); S.tt = touchable(S.x, S.z, .35, 'kid') }, update(S, dt) { if (lunge(S, dt, { r: 3, v: 4.4, wind: .35, kind: 'kid' })) return; const dx = S.x - P.x, dz = S.z - P.z; const fx = -Math.sin(P.yaw), fz = -Math.cos(P.yaw); const go = P.entered && !((dx * fx + dz * fz) / (Math.hypot(dx, dz) || 1) > .75); if (go) { S.z += dt * 4; if (AC && Math.random() < dt * 3) SFX.slipper(.4, spatial(S.x, S.z).pan) } S.m.position.set(S.x, 0, S.z); S.m.rotation.y = Math.atan2(P.x - S.x, P.z - S.z); S.m.updateMatrixWorld(true); S.m.tick(dt, { move: go ? 4 : 0 }); S.sh.position.z = S.z; S.tt.z = S.z } },
   { id: 'g_wall', name: '208号室の子が壁に額をつけて立っている', tier: 1, danger: 'girl', girl: { absent: true }, setup(S) { S.z = rnd(-9.6, -10.4); S.x = -1.02 - DX; S.m = person('girl_wall'); S.m.position.set(S.x, 0, S.z); S.m.rotation.y = -Math.PI / 2; world.add(S.m); S.sh = shadowBlob(S.x, S.z, .5, .4, .55); world.add(S.sh); S.k = 0 }, update(S, dt) { if (lunge(S, dt, { r: 2.9, v: 4.3, wind: .55, kind: 'girl', look: 'girl_run' })) return; S.m.updateMatrixWorld(true); S.m.tick(dt, { pose: 'wall' }); const b = Math.sin(S.m.t * 1.7); if (S.k > .9 && b <= .9 && AC) { const s = spatial(S.x, S.z); if (s.d < 9) SFX.knock(s.vol * .5, s.pan) } S.k = b; if (AC && Math.random() < dt * .4) { const s = spatial(S.x, S.z); if (s.d < 6) playVoice('v10', { pan: s.pan, wet: .3, vol: s.vol * .6 }) } } },
-  { id: 'photo_x', name: '集合写真の顔が黒く塗りつぶされている', tier: 2, need: 'photo1_x', cfg(C) { C.photoX = true } },
+  { id: 'photo_x', name: '集合写真の顔が黒く塗りつぶされている', tier: 2, need: 'photo_dark', cfg(C) { C.photo = 'dark' } },
+  { id: 'photo_back', name: '集合写真の全員が、うしろを向いている', tier: 2, need: 'photo_back', fav: 1.4, cfg(C) { C.photo = 'back' } },
+  { id: 'photo_gone', name: '集合写真から、208号室の子が消えている', tier: 3, need: 'photo_gone', fav: 1.4, cfg(C) { C.photo = 'gone' } },
+  { id: 'photo_two', name: '集合写真に、二人しか写っていない', tier: 2, need: 'photo_two', fav: 1.4, cfg(C) { C.photo = 'two' } },
+  { id: 'photo_empty', name: '集合写真に、足あとしか写っていない', tier: 1, need: 'photo_empty', fav: 1.4, cfg(C) { C.photo = 'empty' } },
+  { id: 'photo_year', name: '集合写真の年が「令和八年度」になっている', tier: 3, cfg(C) { C.photoYear = '令和八年度' } },
+  { id: 'g_nocan', name: '208号室の子が、缶を持っていない', tier: 3, girl: { nocan: true } },
   { id: 'g_crouch', name: '208号室の子が廊下にうずくまっている', tier: 1, danger: 'girl', girl: { absent: true }, setup(S) { S.z = rnd(-8, -15); S.x = rnd(-.7, .7); S.m = person('girl_crouch'); S.m.position.set(S.x, 0, S.z); S.m.rotation.y = rnd(-.5, .5); world.add(S.m); S.sh = shadowBlob(S.x, S.z, .8, .7, .6); world.add(S.sh); S.tt = touchable(S.x, S.z, .45, 'girl') }, update(S, dt) { if (lunge(S, dt, { r: 3.4, v: 4.4, wind: .6, kind: 'girl', look: 'girl_hollow' })) return; S.m.updateMatrixWorld(true); S.m.tick(dt, S.up ? { limp: 1 } : { pose: 'crouch' }); if (AC && Math.random() < dt * .5) { const s = spatial(S.x, S.z); if (s.d < 8 && VO.v06) playVoice('v06', { pan: s.pan, wet: .3, vol: s.vol * .7, rate: 1.1 }) } } },
   { id: 'ryobo', name: 'いないはずの寮母が立っている', tier: 1, danger: 'ryobo', setup(S) { S.z = rnd(-10, -17); S.x = .8; S.m = person('ryobo_ghost', .95); S.m.position.set(S.x, 0, S.z); world.add(S.m); S.sh = shadowBlob(S.x, S.z, .6, .5, .5); world.add(S.sh); S.tt = touchable(S.x, S.z, .45, 'ryobo'); S.t = 0 }, update(S, dt) { if (lunge(S, dt, { r: 4, v: 4.4, wind: .5, kind: 'ryobo' })) return; S.t += dt; S.m.rotation.y = 0; S.m.updateMatrixWorld(true); S.m.tick(dt, {}); if (AC) { S.mb = (S.mb || 0) - dt; if (S.mb <= 0) { S.mb = .55; const s = spatial(S.x, S.z); if (s.d < 10) { const n = [76, 72, 74, 67, 69, 72, 71, 64][(S.t * 2 | 0) % 8]; tone(AC.currentTime, 1.2, { f: 440 * Math.pow(2, (n - 69) / 12), vol: .05 * s.vol, pan: s.pan, wet: .7 }) } } } } },
   { id: 'g_reach', name: '208号室の子が腕を伸ばして歩いてくる', tier: 1, danger: 'girl', girl: { v: 'girl_reach', nododge: true, speed: .7 } },
@@ -1208,11 +1223,49 @@ function updateDeath(dt) {
   }
 }
 const SHARE_URL = 'https://orirarenai-nikai.github.io/';
+const foundN = () => ANOM.filter(a => G.found.has(a.id)).length;
+/* 見回りの記録を「一晩ごと」に分ける：o=判 x=破られた */
+function nights() { const R = ['']; for (const c of G.marks) { R[R.length - 1] += c; if (c === 'x') R.push('') } return R }
 function resultText(clear) {
-  const L = ANOM, n = L.filter(a => G.found.has(a.id)).length, g = G.marks.replace(/o/g, '🟩').replace(/x/g, '🟥').slice(-28), hd = G.daily ? `『降りられない二階』今夜の二階 ${G.daily.slice(5).replace('-', '/')}` : '『降りられない二階』';
-  return `${hd}\n${clear ? `${G.perfect ? '一度も間違えずに、' : ''}朝まで ${fmtT(G.time)}` : G.count ? `午前${HRS[G.count]}時で、つかまった` : '最初の廊下で、つかまった'}\n${g ? g + '\n' : ''}見つけた異変 ${n}/${ANOM.length}\n#降りられない二階 #異変探し\n${SHARE_URL}`
+  const N = nights().filter((q, i, a) => q || i < a.length - 1), rows = N.slice(-3).map(q => q.replace(/o/g, '🟩').replace(/x/g, '🟥')).join('\n');
+  return `${G.daily ? `『降りられない二階』今夜の二階 ${G.daily.slice(5).replace('-', '/')}` : '『降りられない二階』'}\n${clear ? `${G.perfect ? '一度も戻されずに、' : N.length > 1 ? `${N.length}度目の夜に、` : ''}朝を迎えた。\n⏱ ${fmtT(G.time)}` : `${G.count ? `午前${HRS[G.count]}時` : '二十三時'}の廊下で、つかまった。`}\n${rows ? rows + '\n' : ''}🔎 異変 ${foundN()}/${ANOM.length}（${rankOf(foundN(), ANOM.length)}）\n#降りられない二階 #異変探し\n${SHARE_URL}`
 }
-async function share(clear) { const text = resultText(clear); if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({ text }); return } catch (e) { if (e.name === 'AbortError') return } } const w = window.open('https://x.com/intent/post?text=' + encodeURIComponent(text), '_blank'); if (!w) { const b = $(clear ? 'bShare' : 'bOverShare'); try { await navigator.clipboard.writeText(text); b.textContent = '結果をコピーしました' } catch (e) { b.textContent = 'シェアを開けませんでした' } setTimeout(() => b.textContent = '結果をシェア', 2500) } }
+async function shareCard(clear) {
+  const w = 1200, h = 1200, c = document.createElement('canvas'); c.width = w; c.height = h; const g = c.getContext('2d'), rn = i => { const v = Math.sin(i * 127.1 + 3.7) * 43758.5; return v - Math.floor(v) };
+  const bg = clear && G.perfect && IM.end5 || clear && IM.end4 || IM.title || IM.story1; g.fillStyle = '#050706'; g.fillRect(0, 0, w, h);
+  if (bg) { const H = 760, k = Math.max(w / bg.width, H / bg.height); g.save(); g.beginPath(); g.rect(0, 0, w, H); g.clip(); g.filter = clear ? 'brightness(1.05)' : 'brightness(.8)'; g.drawImage(bg, (w - bg.width * k) / 2, (H - bg.height * k) / 2, bg.width * k, bg.height * k); g.restore(); g.filter = 'none' }
+  let q = g.createLinearGradient(0, 0, 0, 760); q.addColorStop(0, 'rgba(0,0,0,.72)'); q.addColorStop(.38, 'rgba(0,0,0,.28)'); q.addColorStop(1, '#050706'); g.fillStyle = q; g.fillRect(0, 0, w, 762);
+  const T = (s, x, y, f, col, al = 'left', mw) => { let m = /(\d+)px/.exec(f), z = +m[1]; g.font = f; while (mw && g.measureText(s).width > mw && z > 12) { z -= 2; g.font = f.replace(m[0], z + 'px') } g.textAlign = al; g.textBaseline = 'middle'; g.fillStyle = col; g.fillText(s, x, y) }, sh = (b, c2 = '#000') => { g.shadowBlur = b; g.shadowColor = c2 };
+  sh(24); T('降りられない二階', w / 2, 112, `900 104px ${MINCHO}`, '#f2ede2', 'center', 1080); T(G.daily ? `今夜の二階　${+G.daily.slice(5, 7)}月${+G.daily.slice(8)}日` : '霜見坂女子学生寮　夜間当番', w / 2, 200, `700 34px ${MINCHO}`, G.daily ? '#ff9a86' : '#c9c1ac', 'center');
+  const N = nights().filter((r, i, a) => r || i < a.length - 1), n = N.length;
+  if (clear) { T(G.perfect ? '一度も戻されずに、朝を迎えた。' : n > 1 ? `${n}度目の夜に、朝を迎えた。` : '朝を迎えた。', w / 2, 318, `700 46px ${MINCHO}`, '#fff', 'center', 1080); T(fmtT(G.time), w / 2, 432, `900 148px ${GOTH}`, G.perfect ? '#ffe2a0' : '#fff', 'center', 1080) }
+  else { T(`${G.count ? `午前${HRS[G.count]}時` : '二十三時'}の廊下で`, w / 2, 326, `700 50px ${MINCHO}`, '#fff', 'center'); T('つかまった', w / 2, 432, `900 136px ${MINCHO}`, '#e2392b', 'center') } sh(0);
+  /* 巡回カード */
+  g.save(); g.translate(w / 2, 752); g.rotate(-.022); const cw = 1040, ch = 420; sh(46, 'rgba(0,0,0,.95)'); g.fillStyle = '#d9cda9'; g.fillRect(-cw / 2, -ch / 2, cw, ch); sh(0); g.save(); g.beginPath(); g.rect(-cw / 2, -ch / 2, cw, ch); g.clip();
+  for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${i % 2 ? '90,66,30' : '255,250,230'},${rn(i) * .1})`; g.fillRect((rn(i + 90) - .5) * cw, (rn(i + 190) - .5) * ch, 1 + rn(i) * 26, 2) } q = g.createRadialGradient(0, 0, 200, 0, 0, 640); q.addColorStop(0, 'rgba(90,50,15,0)'); q.addColorStop(1, 'rgba(90,50,15,.42)'); g.fillStyle = q; g.fillRect(-cw / 2, -ch / 2, cw, ch); g.restore();
+  const ink = '#14202c', X0 = -cw / 2 + 34, Y0 = -ch / 2; T('夜間巡回カード', X0, Y0 + 48, `900 42px ${GOTH}`, ink); T('当番　本城さき', cw / 2 - 34, Y0 + 50, `900 32px ${GOTH}`, ink, 'right'); g.fillStyle = ink; g.fillRect(X0, Y0 + 80, cw - 68, 4);
+  const lab = 150, gw = (cw - 68 - lab) / 7, show = N.slice(-3), more = n - show.length, rh = 86; for (let i = 0; i < 7; i++) T(HRS[i + 1] + '時', X0 + lab + gw * (i + .5), Y0 + 108, `900 28px ${GOTH}`, ink, 'center');
+  g.strokeStyle = ink; g.lineWidth = 2.5; for (let k = 0; k < 3; k++) { const y = Y0 + 132 + k * rh, r = show[k]; g.strokeRect(X0, y, cw - 68, rh); for (let i = 0; i < 7; i++) { g.beginPath(); g.moveTo(X0 + lab + gw * i, y); g.lineTo(X0 + lab + gw * i, y + rh); g.stroke() } if (r === undefined) continue; T(`${more + k + 1}夜目`, X0 + lab / 2, y + rh / 2, `900 32px ${GOTH}`, ink, 'center', lab - 14);
+    [...r].forEach((m, i) => { if (i > 6) return; const x = X0 + lab + gw * (i + .5), cy = y + rh / 2; g.save(); g.translate(x + (rn(i + k * 9) - .5) * 8, cy + (rn(i + k * 9 + 5) - .5) * 6); g.rotate((rn(i + k * 9 + 3) - .5) * .5); if (m === 'o') { g.strokeStyle = g.fillStyle = '#4a2596'; g.lineWidth = 5; g.beginPath(); g.arc(0, 0, 34, 0, 7); g.stroke(); g.lineWidth = 2; g.beginPath(); g.arc(0, 0, 27, 0, 7); g.stroke(); T('済', 0, 2, `900 34px ${MINCHO}`, '#4a2596', 'center') } else { g.strokeStyle = '#a3130b'; g.lineWidth = 10; g.lineCap = 'round'; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(-26, -24 * s); g.quadraticCurveTo(4, 4, 27, 25 * s); g.stroke() } } g.restore() });
+    if (r.endsWith('x') && r.length < 7) { const x = X0 + lab + gw * r.length; g.save(); g.translate(x + 16, y + rh / 2); g.rotate(-.03); T('はじめから', 0, 2, `900 38px ${MINCHO}`, 'rgba(140,12,6,.92)', 'left', gw * (7 - r.length) - 22); g.restore() } }
+  g.restore();
+  /* 称号の印 */
+  const rk = clear && G.perfect ? '皆勤' : rankOf(foundN(), ANOM.length); g.save(); g.translate(1086, 452); g.rotate(.16); g.scale(.92, .92); g.globalAlpha = .95; g.fillStyle = 'rgba(217,205,169,.96)'; g.beginPath(); g.arc(0, 0, 92, 0, 7); g.fill(); g.strokeStyle = '#b3190f'; g.lineWidth = 9; g.beginPath(); g.arc(0, 0, 86, 0, 7); g.stroke(); g.lineWidth = 3; g.beginPath(); g.arc(0, 0, 74, 0, 7); g.stroke(); T(rk, 0, 4, `900 ${rk.length > 3 ? 40 : 58}px ${MINCHO}`, '#b3190f', 'center', 132); g.restore();
+  [['見つけた異変', `${foundN()}`, ` / ${ANOM.length}`], ['戻された', `${G.fails}`, ' 回'], ['襲われた', `${G.deaths}`, ' 回']].forEach(([a, b, d], i) => { const x = 210 + i * 390; T(a, x, 1012, `700 28px ${GOTH}`, '#a79f8b', 'center'); g.font = `900 66px ${GOTH}`; const m = g.measureText(b).width; g.font = `700 32px ${GOTH}`; const m2 = g.measureText(d).width, x0 = x - (m + m2) / 2; T(b, x0, 1068, `900 66px ${GOTH}`, '#fff'); T(d, x0 + m, 1078, `700 32px ${GOTH}`, '#c9c1ac') });
+  g.fillStyle = '#4a1712'; g.fillRect(0, 1128, w, 72); T('異変を見つけたら、引き返せ。', 40, 1165, `700 32px ${MINCHO}`, '#f3dcd2'); T('orirarenai-nikai.github.io', w - 40, 1165, `700 32px ${GOTH}`, '#fff', 'right');
+  return new Promise(ok => c.toBlob(ok, 'image/png'))
+}
+let shr = null;
+async function share(clear) {
+  const back = clear ? 'end' : 'over'; $('shrImg').removeAttribute('src'); $('shrMsg').textContent = '画像を作っています……'; $('shr').classList.add('show'); await new Promise(r => setTimeout(r, 30));
+  const blob = await shareCard(clear), file = new File([blob], 'orirarenai-nikai.png', { type: 'image/png' }), text = resultText(clear); if (shr) URL.revokeObjectURL(shr.url); shr = { blob, file, text, url: URL.createObjectURL(blob), back };
+  const can = !!(navigator.canShare && navigator.canShare({ files: [file] })) && matchMedia('(pointer:coarse)').matches; $('shrImg').src = shr.url; $('shrMsg').textContent = ''; $('shrGo').style.display = can ? '' : 'none'; $('shrX').textContent = can ? 'Xに文だけ投稿' : 'Xに投稿'; $('shrX').classList.toggle('dim', can)
+}
+const shrNote = t => { $('shrMsg').textContent = t };
+$('shrGo').onclick = async () => { try { await navigator.share({ files: [shr.file], text: shr.text }) } catch (e) { if (e.name !== 'AbortError') shrNote('シェアを開けませんでした。画像を保存して投稿してください。') } };
+$('shrX').onclick = () => { let cp = null; const fine = !matchMedia('(pointer:coarse)').matches; if (fine) try { cp = navigator.clipboard.write([new ClipboardItem({ 'image/png': shr.blob })]) } catch (e) { } const w = window.open('https://x.com/intent/post?text=' + encodeURIComponent(shr.text), '_blank'); if (cp) cp.then(() => shrNote('画像をコピーしました。投稿画面で貼り付け（Ctrl＋V）できます。'), () => { }); if (!w) navigator.clipboard && navigator.clipboard.writeText(shr.text).then(() => shrNote('文をコピーしました。'), () => shrNote('投稿画面を開けませんでした。')) };
+$('shrSave').onclick = () => { const a = document.createElement('a'); a.href = shr.url; a.download = 'orirarenai-nikai.png'; document.body.append(a); a.click(); a.remove(); shrNote('保存できないときは、上の画像を長押ししてください。') };
+$('shrClose').onclick = () => $('shr').classList.remove('show');
 function rankOf(n, all) { return n >= all ? '二階の主' : n >= 80 ? '寮監' : n >= 45 ? '主任当番' : n >= 15 ? '夜間当番' : '見習い当番' }
 function ending() {
   G.state = 'ending'; ambOn(false); fadeCol = '255,248,236'; fadeT = 1; $('hud').classList.remove('show'); G.perfect = G.fails + G.deaths === G.f0;
@@ -1229,17 +1282,19 @@ function ending() {
     show('end'); $('end').classList.remove('dim'); $('endTxt').textContent = '';
     if (G.perfect) return storyRun('end', [
       ['end1', ['七つめの判を押して、階段を降りた。', 'カードには、ひとつの乱れもない。']],
-      ['end2', ['引き出しには、十年分の巡回カード。どれも、わたしの名前。', 'その上に、今夜の一枚をかさねる。', '――余白に、知らない字で書いてあった。『まちがい、なし』']],
-      ['end5', ['玄関の戸が、あいていた。', '十年ぶりの、雪の朝。', '背中のすぐうしろで、あの子が言った。']]], () => {
+      ['end2', ['引き出しには、四十年分の巡回カード。どれも、わたしの名前。', 'その上に、今夜の一枚をかさねる。', '――余白に、知っている丸い字。『まちがい、なし』']],
+      ['end6', ['束の下に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の、小夜。', '裏に、おなじ丸い字。『さきへ。当番おつかれさま。ココア、持っていくね』']],
+      ['end5', ['玄関の戸が、あいていた。', '四十年ぶりの、雪の朝。', '手の中の缶が、まだ、あたたかい。', '背中のすぐうしろで、小夜が言った。']]], () => {
         say('「おつかれさま。……もう、帰ろう」', 'color:#ffe9c4'); const d = VO.v15 ? playVoice('v15', { wet: .12, vol: 1.3 }) || 3 : 2.6;
         setTimeout(() => { $('endTxt').textContent = ''; say('新しい雪の上に、足あとが、ふたりぶん。'); if (AC) SFX.bird() }, (d + 1.8) * 1000); setTimeout(() => say('二階の明かりが、消えた。'), (d + 4.6) * 1000); setTimeout(() => finish('真・結末「降りられた二階」'), (d + 7.4) * 1000)
       }, true);
     storyRun('end', [
       ['end1', ['七つめの判を押して、階段を降りた。', '踊り場の窓の外は、もう朝だった。']],
-      ['end3', ['当番室には、誰もいなかった。', '机も、椅子も、真っ白にほこりをかぶっている。', 'カレンダーは、十年前の十二月のまま。']],
-      ['end2', ['引き出しの中に、巡回カードの束があった。', 'どのカードも、当番は「本城さき」。', '一晩も欠けることなく、十年分。']],
-      ['end2', ['いちばん下に、黄ばんだ新聞の切り抜き。', '『学生寮の廊下で女子学生死亡　七時間、気づかれず』', '『居眠りの当番、知らせに走り　階段で転落死』']],
-      ['end4', ['――ああ、そうか。', 'わたしはまだ、この階段を、降りきれていない。', '背中のすぐうしろで、あの子が言った。']]], () => {
+      ['end3', ['当番室には、誰もいなかった。', '机も、椅子も、真っ白にほこりをかぶっている。', '壁に、一枚の貼り紙。『旧・霜見坂寮　解体のお知らせ　令和八年』', '……令和って、なに？']],
+      ['end2', ['引き出しの中に、巡回カードの束があった。', 'どのカードも、当番は「本城さき」。', '昭和六十一年の冬から、一晩も欠けることなく、四十年分。']],
+      ['end6', ['いちばん下に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の、小夜。', '裏に、丸い字。『さきへ。当番おつかれさま。ココア、持っていくね』']],
+      ['end6', ['写真の下に、黄ばんだ新聞の切り抜き。', '『女子学生、寮の廊下で死亡　七時間、気づかれず』', '『居眠りの当番、知らせに走り　階段で転落死』']],
+      ['end4', ['――ああ、そうか。', 'あの夜、わたしは眠ってしまった。七回の見回りを、一度もしないまま。', 'だから毎晩、小夜は二階を歩いている。冷めないココアを持って。', '背中のすぐうしろで、小夜が言った。']]], () => {
         say('「ありがとう。……今夜も、おねがいね」', 'color:#e9d9c0'); const d = VO.v14 ? playVoice('v14', { wet: .12, vol: 1.3 }) || 3 : 2.4;
         setTimeout(() => { if (AC) SFX.chime(); $('endTxt').textContent = ''; say('二十三時。', 'font-size:1.5em;letter-spacing:.3em;color:#c33') }, (d + 1.6) * 1000);
         setTimeout(() => { playVoice('v09', { wet: .25 }); finish('降りられない二階　おわり') }, (d + 4.6) * 1000)
@@ -1282,8 +1337,14 @@ const runUp = e => { IN.run = performance.now() - runT < 230 ? !IN.was : false; 
 const doTurn = () => { if (G.state === 'play' && turnAnim <= 0) { turnAnim = 1; IN.ty = 0 } };
 turnB.addEventListener('pointerdown', e => { e.preventDefault(); initAudio(); turnB.setPointerCapture(e.pointerId); doTurn(); if (!IN.look) IN.look = { id: e.pointerId, x: e.clientX, y: e.clientY } }); turnB.addEventListener('pointermove', drag); turnB.addEventListener('pointerup', lift); turnB.addEventListener('pointercancel', lift);
 addEventListener('keydown', e => { if (/^(Arrow|Space)/.test(e.code)) e.preventDefault(); IN.keys[e.code] = true; initAudio(); if (e.code === 'KeyQ' && !e.repeat) doTurn(); if ((e.code === 'KeyP' || e.code === 'Escape') && G.state === 'play') openSet() });
-addEventListener('keyup', e => { IN.keys[e.code] = false }); const clr = () => { IN.keys = {}; IN.look = null; IN.joyId = null; IN.jx = IN.jy = 0; IN.push = IN.run = false }; addEventListener('blur', clr);
-document.addEventListener('gesturestart', e => e.preventDefault()); document.addEventListener('dblclick', e => e.preventDefault()); document.addEventListener('contextmenu', e => e.preventDefault());
+addEventListener('keyup', e => { IN.keys[e.code] = false }); 
+const padUI = kb => { if (document.body.classList.contains('kb') !== kb) document.body.classList.toggle('kb', kb) }; padUI(matchMedia('(hover:hover) and (pointer:fine)').matches);
+addEventListener('pointerdown', e => padUI(e.pointerType === 'mouse'), true); addEventListener('keydown', e => { if (/^(Key[WASDQ]|Arrow|Shift)/.test(e.code)) padUI(true) }, true);
+let WL = null; const awake = async () => { try { if (navigator.wakeLock && !document.hidden) WL = await navigator.wakeLock.request('screen') } catch (e) { } }; document.addEventListener('visibilitychange', () => { if (WL && !document.hidden) awake() });
+const FS = document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen, fsOn = () => document.fullscreenElement || document.webkitFullscreenElement; $('bFull').style.display = FS ? '' : 'none'; $('bFull').onclick = () => { try { const q = fsOn() ? (document.exitFullscreen || document.webkitExitFullscreen).call(document) : FS.call(document.documentElement); q && q.catch && q.catch(() => { }) } catch (e) { } };
+function ctlHint() { const e = $('ctl'); e.innerHTML = document.body.classList.contains('kb') ? '画面をクリックして開始<br><b>W A S D</b> 歩く　<b>マウス</b> 見回す　<b>Shift</b> 走る　<b>Q</b> 振り返る　<b>P</b> 設定' : SET.left ? '<span><b>右側</b>をなぞる＝歩く</span>　<span><b>左側</b>をなぞる＝見回す</span>' : '<span><b>左側</b>をなぞる＝歩く</span>　<span><b>右側</b>をなぞる＝見回す</span>'; e.classList.add('on'); clearTimeout(ctlHint.t); ctlHint.t = setTimeout(() => e.classList.remove('on'), 9000) }
+const clr = () => { IN.keys = {}; IN.look = null; IN.joyId = null; IN.jx = IN.jy = 0; IN.push = IN.run = false }; addEventListener('blur', clr);
+document.addEventListener('gesturestart', e => e.preventDefault()); document.addEventListener('dblclick', e => e.preventDefault()); document.addEventListener('contextmenu', e => { if (e.target.id !== 'shrImg') e.preventDefault() });
 /* ゲームパッド */
 let padB = 0; function pollPad(dt) { IN.px = IN.py = 0; IN.prun = false; const p = navigator.getGamepads && [...navigator.getGamepads()].find(p => p && p.connected); if (!p) return; const d = v => Math.abs(v) < .14 ? 0 : v; IN.px = d(p.axes[0] || 0); IN.py = -d(p.axes[1] || 0); IN.ty -= d(p.axes[2] || 0) * dt * 3 * SET.sens; IN.tp -= d(p.axes[3] || 0) * dt * 2 * SET.sens * (SET.inv ? -1 : 1); IN.prun = !!(p.buttons[7] && p.buttons[7].pressed || p.buttons[0] && p.buttons[0].pressed); const b = !!(p.buttons[1] && p.buttons[1].pressed); if (b && !padB) doTurn(); padB = b }
 /* 設定 */
@@ -1296,7 +1357,7 @@ document.addEventListener('visibilitychange', () => { if (document.hidden && G.s
 /* ================= 毎フレーム ================= */
 let last = 0;
 /* 重いときは描画の細かさを自動で下げる */
-const PRS = [Math.min(window.devicePixelRatio || 1, 1.75), 1.35, 1.1, .85].filter((v, i, a) => !i || v < a[0]); let prI = 0, ema = 16, slowT = 0;
+const PRS = [Math.min(window.devicePixelRatio || 1, 1.75), 1.35, 1.1, .85, .68].filter((v, i, a) => !i || v < a[0]); let prI = 0, ema = 16, slowT = 0;
 function tune(ms) { if (ms > 250 || G.state !== 'play') return; ema += (ms - ema) * .05; if (ema > 27) { slowT += ms; if (slowT > 2500 && prI < PRS.length - 1) { renderer.setPixelRatio(PRS[++prI]); resize(); slowT = 0; ema = 18 } } else slowT = 0 }
 function frame(now) { requestAnimationFrame(frame); if (last) { tune(now - last); if (G.state === 'play' || G.state === 'trans') G.time += Math.min(1000, now - last) / 1000 } const dt = Math.min(.05, (now - (last || now)) / 1000); last = now; update(dt, now / 1000); render(now / 1000) }
 function update(dt, t) {
@@ -1405,7 +1466,7 @@ function updateGirl(dt, t) {
   let jx = 0, tw = 0; if (girlAnomalous(gc) && !gc.fromDoor && !gc.nododge || gc.v) { GIRL.tw = (GIRL.tw ?? rnd(1, 3)) - dt; if (GIRL.tw < 0) { jx = rnd(-.03, .03); tw = rnd(-.7, .7); if (GIRL.tw < -.22) { GIRL.tw = rnd(1.4, 3.6); if (AC && dist < 9) SFX.crackle(spatial(GIRL.x, GIRL.z).pan) } } }
   const up = gc.ceiling; if (up && GIRL.mesh.v !== 'girl_ceil') setGirl('girl_ceil', GIRL.h); if (GIRL.state === 'stalk' && !gc.v && m.v !== 'girl_stare') m.setLook('girl_stare');
   m.rotation.order = 'YXZ'; m.position.set(GIRL.x + jx, up ? W.H : stairY(GIRL.x), GIRL.z); m.rotation.set(0, GIRL.yaw, up ? Math.PI : 0); m.updateMatrixWorld(true); m.lookAtP = P3;
-  const pose = GIRL.state === 'rush' ? 'rush' : gc.v === 'girl_reach' ? 'reach' : GIRL.state === 'stalk' || up || gc.v === 'girl_run' ? null : gc.v && gc.v !== 'girl_wet' ? null : 'phone';
+  const pose = GIRL.state === 'rush' ? 'rush' : gc.v === 'girl_reach' ? 'reach' : GIRL.state === 'stalk' || up || gc.v === 'girl_run' ? null : gc.nocan ? null : gc.v && gc.v !== 'girl_wet' ? null : 'phone';
   m.tick(dt, { move: walking ? GIRL.speed : 0, rev: gc.backward, pose, limp: gc.v === 'girl_hollow' || gc.v === 'girl_reach', look: GIRL.state === 'stalk' || up && dist < 7 || GIRL.state === 'still' && dist < 4 }); if (tw) m.turn('Head', [0, 0, 1], tw);
   GIRL.shadow.visible = !up; GIRL.shadow.position.set(GIRL.x, .009, GIRL.z); GIRL.shadow.scale.setScalar(GIRL.h / 1.6);
   if (GIRL.mesh2) { const n = GIRL.mesh2; n.visible = m.visible; n.position.set(-GIRL.x * .9, 0, GIRL.z - 1.4); n.rotation.y = GIRL.yaw; n.phase = m.phase + .5; n.updateMatrixWorld(true); n.tick(dt, { move: .0001 + GIRL.speed * .0001, pose: 'phone' }); if (Math.hypot(P.x + GIRL.x * .9, P.z - GIRL.z + 1.4) < .45) die('girl') }
@@ -1455,13 +1516,13 @@ const dayOpen = () => G.clears > 0 || STORE.get('nk_best', 0) > 0;
 $('bStart').onclick = () => {
   initAudio(); titleMusic(false); show('story'); G.state = 'story'; storyRun('story', [
     ['story1', ['雪の降る坂の上の学生寮、霜見坂寮。', '雪の夜。二階の廊下だけ、明かりがついている。']],
-    ['story2', ['夜間当番のアルバイト、本城さき。', '仕事は、一時間ごとの見回り。', '二十三時から、朝の六時まで。']],
+    ['story2', ['夜間当番のアルバイト、本城さき。', '仕事は、一時間ごとの見回り。', '二十三時から、朝の六時まで。', '――今夜は、ひどく眠い。']],
     ['story3', ['二十三時の見回りを終えて、階段へ向かった。', '――角を曲がると、さっきと同じ廊下だった。', '引き返しても、同じ廊下。', '何度見ても、時刻は二十三時のまま。']],
     ['story4', ['廊下の壁に、夜間巡回カード。当番の欄には、わたしの名前。', 'その裏に、古いメモが一枚、はさまっていた。']]], () => { show('memo'); if (AC) SFX.pen() })
 };
-function startRun(daily) { show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5) }
+function startRun(daily) { show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5) }
 $('bGo').onclick = () => startRun();
-$('bDaily').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bDaily'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); const t = $('bDaily').firstChild, o = t.textContent; t.textContent = '準備中……'; try { await VP } catch (e) { } t.textContent = o; startRun(jst()) };
+$('bDaily').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bDaily'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); const t = $('bDaily').firstChild, o = t.textContent; t.textContent = '準備中……'; try { await Promise.all([VP, PHP]) } catch (e) { } t.textContent = o; startRun(jst()) };
 $('bSkip').onclick = () => { storyRun.stop && storyRun.stop(); show('memo') };
 $('bHow').onclick = () => { initAudio(); show('how') }; $('bHowClose').onclick = () => show('title');
 $('bShare').onclick = () => share(true); $('bOverShare').onclick = () => share(false);
@@ -1475,7 +1536,7 @@ $('bEnd').onclick = () => { $('endBtns').style.display = 'none'; $('endStat').te
 const nImg = OPT.length; let nDone = 0; await Promise.all(NEED.concat(OPT).map(n => loadImg(n).then(() => { $('load').textContent = `読み込み中　${++nDone / nImg * 100 | 0}%` })));
 makeTextures(); useAITextures(); makeMats(); await loadHuman(); GIRL.mesh = person('girl');
 if (IM.title) $('title').style.backgroundImage = `url(${IM.title.src})`;
-$('load').style.display = 'none'; toTitle(); requestAnimationFrame(frame); (async () => { for (const n of LATE.slice(0, 4)) await loadImg(n) })();
+$('load').style.display = 'none'; toTitle(); requestAnimationFrame(frame); (async () => { for (const n of LATE.slice(0, 4)) await loadImg(n) })(); PHP = Promise.all(PHV.map(loadImg));
 let endReq = false; function loadEnd() { if (endReq) return; endReq = true; LATE.slice(4).forEach(loadImg) }
 cv.addEventListener('webglcontextlost', e => { e.preventDefault(); $('load').innerHTML = '画面の表示が止まりました。<br>ページを開き直してください。'; $('load').style.display = 'flex' });
 

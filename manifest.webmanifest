@@ -1,0 +1,1 @@
+{"name": "降りられない二階", "short_name": "降りられない二階", "start_url": "./", "scope": "./", "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "orientation": "any", "background_color": "#000000", "theme_color": "#000000", "lang": "ja", "icons": [{"src": "icon.png", "sizes": "256x256", "type": "image/png"}]}
