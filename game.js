@@ -1,4 +1,4 @@
-const VER={"i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "a58fef79", "i_end3.webp": "57183445", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "e83ca774", "i_photo1_x.webp": "35d3e2d8", "i_poster1.webp": "c545ee20", "i_poster1_x.webp": "66a0183a", "i_poster2.webp": "c785969d", "i_poster2_x.webp": "27d59bfe", "i_poster3.webp": "f56026cc", "i_poster3_x.webp": "febd98e7", "i_story1.webp": "608f07ef", "i_story2.webp": "e12a3b91", "i_story3.webp": "9899673e", "i_story4.webp": "25770755", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "7c489f8a", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "girl3d.bin": "37a1e2b1", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2"};
+const VER={"i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "57183445", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "e83ca774", "i_photo1_x.webp": "35d3e2d8", "i_poster1.webp": "c545ee20", "i_poster1_x.webp": "66a0183a", "i_poster2.webp": "c785969d", "i_poster2_x.webp": "27d59bfe", "i_poster3.webp": "f56026cc", "i_poster3_x.webp": "febd98e7", "i_story1.webp": "608f07ef", "i_story2.webp": "5b21596f", "i_story3.webp": "9899673e", "i_story4.webp": "38cef346", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "7c489f8a", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "girl3d.bin": "37a1e2b1", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2"};
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
   ? await import(URL.createObjectURL(new Blob([window.THREE_SRC], { type: 'text/javascript' })))
@@ -82,7 +82,7 @@ function startAmb() {
 }
 function ambOn(on, hum = 1) { if (!AC) return; const t = AC.currentTime; ambG.gain.setTargetAtTime(on ? 1 : 0, t, .4); humG.gain.setTargetAtTime(on ? hum : 0, t, .2); if (!on) droneG.gain.setTargetAtTime(0, t, .3) }
 const SFX = {
-  /* ひおりの足音：室内用スリッパでビニル床を歩く音 */
+  /* さきの足音：室内用スリッパでビニル床を歩く音 */
   step(vol = 1, pan = 0) {
     const t = AC.currentTime, p = rnd(.92, 1.08);
     noise(t, .05, { f: 900 * p, q: .7, type: 'lowpass', vol: .32 * vol, pan, wet: .18 });
@@ -298,10 +298,11 @@ const NAMES = { 201: '佐藤', 202: '高橋', 203: '鈴木', 204: '田中', 205:
 const LIT_ROOMS = [201, 204, 207];
 let world = null, W = null;
 function plateTex(num, name, wrong) {
-  return textTex(128, 96, (g, w, h) => {
-    g.fillStyle = '#dcd8cc'; g.fillRect(0, 0, w, 56); g.fillStyle = wrong ? '#7a1111' : '#26231f'; g.font = `700 40px ${GOTH}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(num), w / 2, 30);
-    g.fillStyle = '#f2efe6'; g.fillRect(8, 62, w - 16, 32); g.fillStyle = '#333'; g.font = `500 22px ${MINCHO}`; g.fillText(name || '', w / 2, 79)
-  })
+  const t = textTex(768, 576, (g, w, h) => {
+    const fit = (f, s, px, mw) => { g.font = `900 ${px}px ${f}`; const m = g.measureText(s).width; if (m > mw) g.font = `900 ${px * mw / m | 0}px ${f}` }, bold = (s, x, y, lw) => { g.lineJoin = 'round'; g.lineWidth = lw; g.strokeStyle = g.fillStyle; g.strokeText(s, x, y); g.fillText(s, x, y) };
+    g.fillStyle = '#17150f'; g.fillRect(0, 0, w, h); g.fillStyle = '#efece2'; g.fillRect(0, 0, w, 322); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = wrong ? '#7a0a0a' : '#0b0a08'; fit(GOTH, String(num), 292, w - 60); bold(String(num), w / 2, 176, 9);
+    g.fillStyle = '#fbf9f2'; g.fillRect(22, 344, w - 44, 212); g.fillStyle = '#0b0a08'; fit(GOTH, name || '', 186, w - 90); bold(name || '', w / 2, 458, 5)
+  }); t.anisotropy = 8; return t
 }
 /* 見回り記録表：正の字で数える */
 /* ---- 巡回の記録：パタパタ時計とタイムカード ---- */
@@ -311,13 +312,13 @@ function drawCard(g, w, h, n, o = {}) {
   const R = i => { const v = Math.sin(i * 127.1 + 3.7) * 43758.5; return v - Math.floor(v) }; g.save(); g.clearRect(0, 0, w, h); g.fillStyle = o.red ? '#c98a78' : '#d8cba6'; g.fillRect(0, 0, w, h);
   for (let i = 0; i < 700; i++) { g.fillStyle = `rgba(${i % 2 ? '90,66,30' : '255,250,230'},${R(i) * .10})`; g.fillRect(R(i + 90) * w, R(i + 190) * h, 1 + R(i) * 18, 1.4) } for (const [x, y, r] of [[w * .93, h * .9, 90], [w * .08, h * .95, 60]]) { const q = g.createRadialGradient(x, y, r * .6, x, y, r); q.addColorStop(0, 'rgba(110,70,25,.05)'); q.addColorStop(.9, 'rgba(110,70,25,.22)'); q.addColorStop(1, 'rgba(110,70,25,0)'); g.fillStyle = q; g.fillRect(x - r, y - r, r * 2, r * 2) }
   if (o.mirror) { g.translate(w, 0); g.scale(-1, 1) }
-  const ink = '#27445a'; g.fillStyle = ink; g.textBaseline = 'middle'; g.textAlign = 'left'; g.font = `800 42px ${MINCHO}`; g.fillText('夜間巡回カード', 34, 48); g.textAlign = 'right'; g.font = `600 25px ${MINCHO}`; g.fillText(o.name || '当番　本城ひおり', w - 34, 50); g.fillRect(28, 80, w - 56, 3);
-  const cw = (w - 56) / GOAL, y0 = 92, y1 = h - 62; g.lineWidth = 2; g.strokeStyle = ink;
-  for (let i = 0; i < GOAL; i++) { const x = 28 + i * cw; if (i === GOAL - 1) { g.fillStyle = 'rgba(214,140,50,.22)'; g.fillRect(x, y0, cw, y1 - y0) } g.strokeRect(x, y0, cw, y1 - y0); g.beginPath(); g.moveTo(x, y0 + 46); g.lineTo(x + cw, y0 + 46); g.stroke(); g.fillStyle = ink; g.textAlign = 'center'; g.font = `700 29px ${MINCHO}`; g.fillText((o.all23 ? '二十三' : HRS[i + 1]) + '時', x + cw / 2, y0 + 24) }
-  const cnt = o.erased ? o.last : n, stamp = (i, k) => { const x = 28 + (i + .5) * cw, y = (y0 + 46 + y1) / 2, s = 1 + (1 - k) * .8; g.save(); g.globalAlpha = k * .9; g.translate(x + (R(i + 5) - .5) * 10, y + (R(i + 15) - .5) * 14); g.rotate((R(i + 25) - .5) * .34); g.scale(s, s); const c = o.red ? '#7a0d08' : '#4b2f7d'; g.strokeStyle = g.fillStyle = c; g.lineWidth = 4; const r = cw * .4; g.beginPath(); g.arc(0, 0, r, 0, 7); g.stroke(); g.lineWidth = 1.6; g.beginPath(); g.arc(0, 0, r - 7, 0, 7); g.stroke(); g.beginPath(); g.moveTo(-r + 4, -13); g.lineTo(r - 4, -13); g.moveTo(-r + 4, 15); g.lineTo(r - 4, 15); g.stroke(); g.textAlign = 'center'; g.font = `800 24px ${GOTH}`; g.fillText(o.all23 ? '23:00' : `${HN(i + 1)}:00`, 0, 2); g.font = `700 15px ${MINCHO}`; g.fillText('巡回', 0, -26); g.fillText('異常なし', 0, 28); g.globalAlpha = k * .5; g.fillStyle = '#d8cba6'; for (let j = 0; j < 26; j++) g.fillRect((R(i * 40 + j) - .5) * r * 2, (R(i * 40 + j + 20) - .5) * r * 2, 3 * R(j) + 1, 2); g.restore() };
+  const ink = '#0c1a26'; g.fillStyle = ink; g.textBaseline = 'middle'; g.textAlign = 'left'; const B = (s, x, y, lw = 1.6) => { g.lineJoin = 'round'; g.lineWidth = lw; g.strokeStyle = g.fillStyle; g.strokeText(s, x, y); g.fillText(s, x, y) }; g.font = `900 50px ${GOTH}`; B('夜間巡回カード', 32, 44); g.textAlign = 'right'; g.font = `900 38px ${GOTH}`; B(o.name || '当番　本城さき', w - 32, 46); g.fillRect(28, 78, w - 56, 5);
+  const cw = (w - 56) / GOAL, y0 = 92, y1 = h - 62; g.lineWidth = 3.5; g.strokeStyle = ink;
+  for (let i = 0; i < GOAL; i++) { const x = 28 + i * cw; if (i === GOAL - 1) { g.fillStyle = 'rgba(214,140,50,.22)'; g.fillRect(x, y0, cw, y1 - y0) } g.lineWidth = 3.5; g.strokeStyle = ink; g.strokeRect(x, y0, cw, y1 - y0); g.beginPath(); g.moveTo(x, y0 + 56); g.lineTo(x + cw, y0 + 56); g.lineTo(x + cw, y0 + 56); g.stroke(); g.fillStyle = ink; g.textAlign = 'center'; g.font = `900 ${o.all23 ? 29 : 42}px ${GOTH}`; B((o.all23 ? '二十三' : HRS[i + 1]) + '時', x + cw / 2, y0 + 30) }
+  const cnt = o.erased ? o.last : n, stamp = (i, k) => { const x = 28 + (i + .5) * cw, y = (y0 + 56 + y1) / 2, s = 1 + (1 - k) * .8; g.save(); g.globalAlpha = k; g.translate(x + (R(i + 5) - .5) * 10, y + (R(i + 15) - .5) * 14); g.rotate((R(i + 25) - .5) * .34); g.scale(s, s); const c = o.red ? '#7a0d08' : '#3a1a80'; g.strokeStyle = g.fillStyle = c; g.lineWidth = 6; const r = cw * .45; g.beginPath(); g.arc(0, 0, r, 0, 7); g.stroke(); g.lineWidth = 1.6; g.beginPath(); g.arc(0, 0, r - 7, 0, 7); g.stroke(); g.beginPath(); g.lineWidth = 2.6; g.moveTo(-r + 3, -19); g.lineTo(r - 3, -19); g.moveTo(-r + 3, 19); g.lineTo(r - 3, 19); g.stroke(); g.textAlign = 'center'; g.font = `900 ${o.all23 ? 34 : 38}px ${GOTH}`; B(o.all23 ? '23:00' : `${HN(i + 1)}:00`, 0, 2, 1.8); g.font = `900 22px ${GOTH}`; B('巡回', 0, -33, .8); g.font = `900 19px ${GOTH}`; B('異常なし', 0, 32, .8); g.globalAlpha = k * .35; g.fillStyle = '#d8cba6'; for (let j = 0; j < 14; j++) g.fillRect((R(i * 40 + j) - .5) * r * 2, (R(i * 40 + j + 20) - .5) * r * 2, 3 * R(j) + 1, 2); g.restore() };
   for (let i = 0; i < cnt; i++) stamp(i, !o.erased && i === cnt - 1 ? (o.prog ?? 1) : 1);
   if (o.erased && o.wipe > 0) { const k = clamp(o.wipe * 1.4, 0, 1); g.strokeStyle = 'rgba(150,20,12,.85)'; g.lineWidth = 5; for (let i = 0; i < cnt; i++) { const p = clamp(k * cnt - i, 0, 1); if (p) { const x = 28 + i * cw + 12, yy = (y0 + 46 + y1) / 2; g.beginPath(); g.moveTo(x, yy - 14); g.lineTo(x + (cw - 24) * p, yy + 12 * p); g.moveTo(x, yy - 2); g.lineTo(x + (cw - 24) * p, yy + 24 * p); g.stroke() } } if (o.wipe >= .8) { g.save(); g.translate(w / 2, (y0 + y1) / 2 + 24); g.rotate(-.12); g.fillStyle = 'rgba(214,200,164,.82)'; g.fillRect(-176, -40, 352, 80); g.strokeStyle = g.fillStyle = '#9c1a10'; g.lineWidth = 6; g.strokeRect(-176, -40, 352, 80); g.font = `800 48px ${MINCHO}`; g.textAlign = 'center'; g.fillText('はじめから', 0, 3); g.restore() } }
-  g.fillStyle = ink; g.textAlign = 'left'; g.font = `600 23px ${MINCHO}`; g.fillText(n >= GOAL ? '六時。夜間当番、終了。' : '六時の巡回まで終えたら、下番してよい。', 34, h - 30); g.restore()
+  g.fillStyle = ink; g.textAlign = 'left'; g.font = `900 34px ${GOTH}`; B(n >= GOAL ? '六時。夜間当番、終了。' : '六時の巡回まで終えたら、下番してよい。', 34, h - 30); g.restore()
 }
 /* 間違えたとき：判がかきむしられ、カードが裂け、赤い字がにじむ */
 function drawTorn(g, w, h, n, o) {
@@ -345,7 +346,7 @@ function makeStation(w, cfg) {
   if (!TX.wood2) { TX.wood2 = ctex(512, 256, (q, a, b) => { q.fillStyle = '#4a2f1d'; q.fillRect(0, 0, a, b); for (let i = 0; i < 190; i++) { q.strokeStyle = `rgba(${i % 3 ? '20,10,4' : '130,88,52'},${rnd(.06, .26)})`; q.lineWidth = rnd(.6, 2.4); const y = rnd(0, b); q.beginPath(); q.moveTo(0, y); q.bezierCurveTo(a * .3, y + rnd(-9, 9), a * .6, y + rnd(-9, 9), a, y + rnd(-5, 5)); q.stroke() } }); MAT.wood2 = new THREE.MeshStandardMaterial({ map: TX.wood2, roughness: .6 }); MAT.brass = new THREE.MeshStandardMaterial({ color: 0x9a7a3c, roughness: .35, metalness: .6 }); MAT.caseB = new THREE.MeshStandardMaterial({ color: 0x23262a, roughness: .42, metalness: .3 }) }
   g.add(box(.53, .32, .02, MAT.wood2, 0, 1.5, .01)); for (const [a, b] of [[-.243, 1.638], [.243, 1.638], [-.243, 1.362], [.243, 1.362]]) { const s = new THREE.Mesh(new THREE.SphereGeometry(.007, 12, 8), MAT.brass); s.scale.z = .5; s.position.set(a, b, .021); g.add(s) }
   /* カード：紙だけ */
-  const ct = ctex(1200, 588, (q, a, b) => { q.scale(1.25, 1.25); (cfg.erased ? drawTorn : drawCard)(q, 960, 470, cfg.erased ? 0 : cfg.count, o) }); ct.anisotropy = 8; const card = plane(.42, .206, new THREE.MeshStandardMaterial({ map: ct, roughness: .85, alphaTest: cfg.erased ? .5 : 0 }), 0, 1.5, .023); g.add(card); if (cfg.erased) { g.add(plane(.42, .206, new THREE.MeshStandardMaterial({ color: 0x120c08, roughness: 1 }), 0, 1.5, .0212)); const sc = W.scrap = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape([[-.05, -.03], [.03, -.036], [.056, .004], [.02, .034], [-.012, .02], [-.044, .03]].map(p => new THREE.Vector2(...p)))), new THREE.MeshStandardMaterial({ color: 0xcfc29c, roughness: .9, side: THREE.DoubleSide })); sc.visible = false; g.add(sc) } W.counter = card; g.add(box(.438, .011, .012, MAT.brass, 0, 1.608, .025)); g.add(box(.438, .013, .018, MAT.brass, 0, 1.391, .027)); for (const s of [-1, 1]) g.add(box(.009, .217, .012, MAT.brass, s * .215, 1.5, .025));
+  const ct = ctex(1536, 752, (q, a, b) => { q.scale(1.6, 1.6); (cfg.erased ? drawTorn : drawCard)(q, 960, 470, cfg.erased ? 0 : cfg.count, o) }); ct.anisotropy = 16; const card = plane(.42, .206, new THREE.MeshStandardMaterial({ map: ct, roughness: .85, color: 0xd8d2c6, alphaTest: cfg.erased ? .5 : 0 }), 0, 1.5, .023); g.add(card); if (cfg.erased) { g.add(plane(.42, .206, new THREE.MeshStandardMaterial({ color: 0x120c08, roughness: 1 }), 0, 1.5, .0212)); const sc = W.scrap = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape([[-.05, -.03], [.03, -.036], [.056, .004], [.02, .034], [-.012, .02], [-.044, .03]].map(p => new THREE.Vector2(...p)))), new THREE.MeshStandardMaterial({ color: 0xcfc29c, roughness: .9, side: THREE.DoubleSide })); sc.visible = false; g.add(sc) } W.counter = card; g.add(box(.438, .011, .012, MAT.brass, 0, 1.608, .025)); g.add(box(.438, .013, .018, MAT.brass, 0, 1.391, .027)); for (const s of [-1, 1]) g.add(box(.009, .217, .012, MAT.brass, s * .215, 1.5, .025));
   /* 真鍮の灯り */
   if (!TX.lampG) { TX.lampG = new THREE.LatheGeometry([[.012, .052], [.017, .05], [.019, .034], [.026, .026], [.041, .012], [.054, -.012], [.058, -.024], [.0565, -.024], [.052, -.011], [.039, .01], [.024, .023]].map(p => new THREE.Vector2(...p)), 48); TX.lampT = new THREE.TubeGeometry(new THREE.CatmullRomCurve3([[0, 1.8, .01], [0, 1.8, .05], [0, 1.835, .085], [0, 1.885, .1], [0, 1.905, .135], [0, 1.885, .165], [0, 1.862, .168]].map(p => new THREE.Vector3(...p))), 40, .0065, 12); MAT.lampIn = new THREE.MeshStandardMaterial({ color: 0xb08a48, roughness: .38, metalness: .55, side: THREE.DoubleSide, emissive: 0xff9a3c, emissiveIntensity: .12 }) }
   const lm = new THREE.Mesh(TX.lampG, MAT.lampIn); lm.userData.shared = true; lm.position.set(0, 1.812, .172); lm.rotation.x = -.12; g.add(lm); const lt = new THREE.Mesh(TX.lampT, MAT.brass); lt.userData.shared = true; g.add(lt); const pl = new THREE.Mesh(new THREE.CylinderGeometry(.03, .034, .012, 36), MAT.brass); pl.rotation.x = Math.PI / 2; pl.position.set(0, 1.8, .008); g.add(pl);
@@ -384,7 +385,7 @@ function posterTex(kind, i) {
     g.fillStyle = '#222'; g.font = `600 36px ${MINCHO}`;
     if (kind === 'x') {
       g.fillStyle = '#7a0f0a'; g.font = `700 48px ${MINCHO}`;
-      const X = [['うしろに', 'いるよ'], ['もどって', 'こないで'], ['ひおり', 'ひおり']][i - 1]; X.forEach((s, k) => g.fillText(s, w / 2, 210 + k * 80))
+      const X = [['うしろに', 'いるよ'], ['もどって', 'こないで'], ['さき', 'さき']][i - 1]; X.forEach((s, k) => g.fillText(s, w / 2, 210 + k * 80))
     } else T[1].forEach((s, k) => g.fillText(s, w / 2, 190 + k * 80))
   })
 }
@@ -451,7 +452,7 @@ function vendParts() {
   const f = VG.rr(.95, 1.8, .035), hole = (x, y, w, h) => { const p = new THREE.Path(); p.moveTo(x, y); p.lineTo(x, y + h); p.lineTo(x + w, y + h); p.lineTo(x + w, y); p.closePath(); f.holes.push(p) }; hole(-.405, .83, .81, .74); hole(-.3, .16, .6, .17);
   VG.front = new THREE.ExtrudeGeometry(f, { depth: .07, bevelEnabled: true, bevelThickness: .008, bevelSize: .006, bevelSegments: 2 });
   VG.btn = new THREE.CapsuleGeometry(.0075, .03, 4, 8); VG.btn.rotateZ(Math.PI / 2);
-  VG.lab = (i, mode) => { const k = i + (mode || ''); if (VG['t' + k]) return VG['t' + k]; let [nm, a, b, bt] = DRINKS[i]; if (mode === 'name') nm = '本城ひおり'; if (mode === 'blood') { a = '#5a0604'; b = '#c9b9a4' }
+  VG.lab = (i, mode) => { const k = i + (mode || ''); if (VG['t' + k]) return VG['t' + k]; let [nm, a, b, bt] = DRINKS[i]; if (mode === 'name') nm = '本城さき'; if (mode === 'blood') { a = '#5a0604'; b = '#c9b9a4' }
     return VG['t' + k] = ctex(512, 256, (g, w, h) => {
       g.fillStyle = a; g.fillRect(0, 0, w, h); const y0 = bt ? 112 : 0, y1 = bt ? 192 : h;
       if (bt) { const q = g.createLinearGradient(0, 0, 0, h); q.addColorStop(0, '#f2f2ee'); q.addColorStop(.085, '#e4e4de'); q.addColorStop(.09, a); q.addColorStop(1, a); g.fillStyle = q; g.fillRect(0, 0, w, h); g.fillStyle = 'rgba(255,255,255,.10)'; for (let y = 196; y < h; y += 12) g.fillRect(0, y, w, 4); g.fillStyle = b; g.fillRect(0, y0, w, y1 - y0); g.fillStyle = a; g.fillRect(0, y0 + 5, w, 3); g.fillRect(0, y1 - 8, w, 3) }
@@ -1042,7 +1043,7 @@ const ANOM = [
   { id: 'clock_diff', name: '壁の時計と巡回カードの時刻が合っていない', tier: 3, setup() { if (W.clockTex) drawClock(W.clockTex, HN(G.count + 4), 0) } },
   { id: 'card_23', name: '巡回カードの時刻がすべて「二十三時」', tier: 2, setup() { W.tally.o.all23 = true; W.tally.redraw() } },
   { id: 'vm_sold', name: '自販機がすべて売り切れ', tier: 2, cfg(C) { C.vendO = { sold: 1 } } },
-  { id: 'vm_name', name: '自販機の商品名がすべて「本城ひおり」', tier: 2, cfg(C) { C.vendO = { mode: 'name' } } },
+  { id: 'vm_name', name: '自販機の商品名がすべて「本城さき」', tier: 2, cfg(C) { C.vendO = { mode: 'name' } } },
   { id: 'vm_price', name: '自販機の値段がすべて444円', tier: 3, cfg(C) { C.vendO = { price: 444 } } },
   { id: 'vm_blood', name: '自販機の飲みものがすべて赤黒い', tier: 2, cfg(C) { C.vendO = { mode: 'blood' } } },
   { id: 'vm_gone', name: '自販機がない', tier: 2, setup() { W.vend.g.visible = false; W.vend.L.intensity = 0 } },
@@ -1236,7 +1237,7 @@ function ending() {
     storyRun('end', [
       ['end1', ['七つめの判を押して、階段を降りた。', '踊り場の窓の外は、もう朝だった。']],
       ['end3', ['当番室には、誰もいなかった。', '机も、椅子も、真っ白にほこりをかぶっている。', 'カレンダーは、十年前の十二月のまま。']],
-      ['end2', ['引き出しの中に、巡回カードの束があった。', 'どのカードも、当番は「本城ひおり」。', '一晩も欠けることなく、十年分。']],
+      ['end2', ['引き出しの中に、巡回カードの束があった。', 'どのカードも、当番は「本城さき」。', '一晩も欠けることなく、十年分。']],
       ['end2', ['いちばん下に、黄ばんだ新聞の切り抜き。', '『学生寮の廊下で女子学生死亡　七時間、気づかれず』', '『居眠りの当番、知らせに走り　階段で転落死』']],
       ['end4', ['――ああ、そうか。', 'わたしはまだ、この階段を、降りきれていない。', '背中のすぐうしろで、あの子が言った。']]], () => {
         say('「ありがとう。……今夜も、おねがいね」', 'color:#e9d9c0'); const d = VO.v14 ? playVoice('v14', { wet: .12, vol: 1.3 }) || 3 : 2.4;
@@ -1250,7 +1251,7 @@ function storyRun(id, pages, done, keep) {
   const box = $(id), el = $(id + 'Txt'); let bgs = box.querySelectorAll('.bg'); if (!bgs.length) { for (let i = 0; i < 2; i++) { const d = document.createElement('div'); d.className = 'bg'; box.prepend(d) } bgs = box.querySelectorAll('.bg') }
   let p = -1, l = 0, T = 0, cur = 0, img = null, over = false; bgs.forEach(b => b.classList.remove('on')); el.textContent = '';
   const line = () => { T = 0; if (over) return; const L = pages[p][1]; if (l < L.length) { const s = document.createElement('div'); s.className = 'ln'; s.textContent = L[l++]; el.append(s); if (AC) SFX.pen(); T = setTimeout(line, 900 + L[l - 1].length * 95) } else T = setTimeout(page, 1500) };
-  const page = () => { T = 0; if (++p >= pages.length) { over = true; box.onpointerdown = null; done(); return } if (!(keep && p === pages.length)) el.textContent = ''; l = 0; const n = pages[p][0]; if (n !== img && IM[n]) { img = n; cur ^= 1; const b = bgs[cur]; b.style.backgroundImage = `url(${IM[n].src})`; b.style.backgroundPosition = ({ end5: '50% 50%', story2: '52% 50%', story1: '55% 50%', story3: '36% 50%', story4: '52% 50%', end1: '38% 50%', end2: '44% 50%', end3: '62% 50%', end4: '49% 50%' })[n] || 'center'; b.classList.remove('mv'); void b.offsetWidth; b.classList.add('on', 'mv'); bgs[cur ^ 1].classList.remove('on') } T = setTimeout(line, 700) };
+  const page = () => { T = 0; if (++p >= pages.length) { over = true; box.onpointerdown = null; done(); return } if (!(keep && p === pages.length)) el.textContent = ''; l = 0; const n = pages[p][0]; if (n !== img && IM[n]) { img = n; cur ^= 1; const b = bgs[cur]; b.style.backgroundImage = `url(${IM[n].src})`; b.style.backgroundPosition = ({ end5: '50% 50%', story2: '62% 50%', story1: '55% 50%', story3: '36% 50%', story4: '52% 50%', end1: '38% 50%', end2: '44% 50%', end3: '62% 50%', end4: '49% 50%' })[n] || 'center'; b.classList.remove('mv'); void b.offsetWidth; b.classList.add('on', 'mv'); bgs[cur ^ 1].classList.remove('on') } T = setTimeout(line, 700) };
   storyRun.stop = () => { over = true; clearTimeout(T); box.onpointerdown = null };
   box.onpointerdown = e => { if (e.target.closest('button') || over || !T) return; clearTimeout(T); if (l < pages[p][1].length) line(); else page() }; page()
 }
@@ -1449,17 +1450,18 @@ let musicT = null;
 function titleMusic(on) { if (musicT) { clearInterval(musicT); musicT = null } if (!on || !AC) return; const mel = [76, 72, 74, 67, 0, 69, 72, 71, 64, 0, 76, 79, 77, 74, 0, 72, 71, 69, 0, 0]; let i = 0; const play = () => { const n = mel[i % mel.length]; i++; if (!n) return; const f = 440 * Math.pow(2, (n - 69) / 12), t = AC.currentTime; tone(t, 1.6, { f, vol: .05, a: .002, wet: .7 }); tone(t, .9, { f: f * 2.01, vol: .012, a: .002, wet: .7 }) }; play(); musicT = setInterval(play, 520) }
 function titleScene() { buildWorld({ L: 22, count: 0, side: -1 }); world.add(GIRL.mesh); setGirl('girl_stare', 1.6); GIRL.mesh.position.set(.1, 0, -15); gatherLights(); P.x = .15; P.z = 1.0; P.yaw = 0; P.pitch = .02; P.bob = 0 }
 function toTitle() { titleScene(); G.state = 'title'; if (IM.title) { $('title').style.background = `#000 url(${IM.title.src}) center/cover no-repeat` } show('title'); $('hud').classList.remove('show'); ambOn(false); titleMusic(true); fade = 0; fadeT = 0; fadeCol = '0,0,0'; const L = ANOM; $('bNote').textContent = `異変ノート ${L.filter(a => G.found.has(a.id)).length}/${ANOM.length}`;
-  const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `最速クリア　<b>${fmtT(b)}</b>` : '', d ? `今夜の最速　<b>${fmtT(d)}</b>` : '', STORE.get('nk_true', 0) ? '真・結末　到達' : ''].filter(Boolean).join('<i>／</i>'); $('dDate').textContent = jst().slice(5).replace('-', '/') }
+  const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `最速クリア　<b>${fmtT(b)}</b>` : '', d ? `今夜の最速　<b>${fmtT(d)}</b>` : '', STORE.get('nk_true', 0) ? '真・結末　到達' : ''].filter(Boolean).join('<i>／</i>'); const open = dayOpen(); $('bDaily').classList.toggle('lock', !open); $('bDaily').querySelector('small').innerHTML = open ? `${jst().slice(5).replace('-', '/')}　全員おなじ廊下で最速をめざす` : '🔒 一度、朝を迎えた人だけが入れます' }
+const dayOpen = () => G.clears > 0 || STORE.get('nk_best', 0) > 0;
 $('bStart').onclick = () => {
   initAudio(); titleMusic(false); show('story'); G.state = 'story'; storyRun('story', [
     ['story1', ['雪の降る坂の上の学生寮、霜見坂寮。', '雪の夜。二階の廊下だけ、明かりがついている。']],
-    ['story2', ['夜間当番のアルバイト、本城ひおり。', '仕事は、一時間ごとの見回り。', '二十三時から、朝の六時まで。']],
+    ['story2', ['夜間当番のアルバイト、本城さき。', '仕事は、一時間ごとの見回り。', '二十三時から、朝の六時まで。']],
     ['story3', ['二十三時の見回りを終えて、階段へ向かった。', '――角を曲がると、さっきと同じ廊下だった。', '引き返しても、同じ廊下。', '何度見ても、時刻は二十三時のまま。']],
     ['story4', ['廊下の壁に、夜間巡回カード。当番の欄には、わたしの名前。', 'その裏に、古いメモが一枚、はさまっていた。']]], () => { show('memo'); if (AC) SFX.pen() })
 };
 function startRun(daily) { show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5) }
 $('bGo').onclick = () => startRun();
-$('bDaily').onclick = async () => { initAudio(); titleMusic(false); const t = $('bDaily').firstChild, o = t.textContent; t.textContent = '準備中……'; try { await VP } catch (e) { } t.textContent = o; startRun(jst()) };
+$('bDaily').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bDaily'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); const t = $('bDaily').firstChild, o = t.textContent; t.textContent = '準備中……'; try { await VP } catch (e) { } t.textContent = o; startRun(jst()) };
 $('bSkip').onclick = () => { storyRun.stop && storyRun.stop(); show('memo') };
 $('bHow').onclick = () => { initAudio(); show('how') }; $('bHowClose').onclick = () => show('title');
 $('bShare').onclick = () => share(true); $('bOverShare').onclick = () => share(false);

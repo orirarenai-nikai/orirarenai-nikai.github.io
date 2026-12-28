@@ -33,6 +33,7 @@ html,body{margin:0;height:100%;background:#000;color:#ddd;overflow:hidden;
 #title .foot{line-height:1.7;position:absolute;bottom:4%;left:0;right:0;font-size:11px;color:#666;letter-spacing:.12em}
 #best{font-size:13px;letter-spacing:.1em;color:#b7a67a;min-height:1.5em;margin-bottom:.4em}#best b{color:#f0dfae;font-weight:600}#best i{color:#555;font-style:normal;margin:0 .6em}
 .mbtn.day{border-color:#7a2a22;padding:9px 18px;color:#f0d9d2}.mbtn.day small{display:block;font-size:10.5px;letter-spacing:.06em;color:#b08a82;margin-top:3px}
+.mbtn.day.lock{border-color:#3a3230;color:#8d8380}.mbtn.day.lock small{color:#857772}.mbtn.nope{animation:nope .35s}@keyframes nope{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
 .row{display:flex;gap:8px;justify-content:center}.row .mbtn{min-width:0;margin:4px 0;padding:11px 14px;letter-spacing:.1em;font-size:13px;white-space:nowrap;color:#b5b5b5;border-color:#444}
 #end::before{content:'';position:absolute;inset:0;background:#000;opacity:0;transition:opacity 1.5s;z-index:1;pointer-events:none}#end.dim::before{opacity:.62}#endBtns{display:none;gap:12px;margin-top:18px;position:relative;z-index:2;flex-wrap:wrap;justify-content:center}#endBtns .mbtn{min-width:180px;margin:0}
 #bSkip{position:absolute;right:calc(16px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));z-index:3;background:rgba(0,0,0,.4);border:1px solid #555;color:#ccc;font:inherit;font-size:13px;padding:9px 14px;border-radius:20px}
@@ -98,7 +99,7 @@ body.lefty #joy{left:auto;right:calc(18px + env(safe-area-inset-right))}body.lef
   <div class="lead">曲がっても、曲がっても、同じ廊下。<br>七回見回るまで、朝は来ない。</div>
   <div id="best"></div>
   <div class="main"><button class="mbtn" id="bStart">はじめる</button>
-  <button class="mbtn day" id="bDaily"><span>今夜の二階</span><small><span id="dDate"></span>　全員おなじ廊下で最速をめざす</small></button></div>
+  <button class="mbtn day" id="bDaily"><span>今夜の二階</span><small></small></button></div>
   <div class="row"><button class="mbtn dim" id="bHow">遊び方</button><button class="mbtn dim" id="bNote">異変ノート</button><button class="mbtn dim" id="bSet">設定</button></div>
  </div>
  <div class="foot">ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）</div>
@@ -129,7 +130,7 @@ body.lefty #joy{left:auto;right:calc(18px + env(safe-area-inset-right))}body.lef
  <section><svg viewBox="0 0 200 96"><path d="M10 40H190M10 84H190" class="w"/><circle cx="150" cy="62" r="13" class="x"/><text x="150" y="68" class="q">？</text><path d="M118 72C92 86 66 82 44 64" class="r"/><path d="M50 58l-12 0 6 11z" class="rf"/><circle cx="122" cy="66" r="6" class="p"/></svg><h3>異変がある</h3><p>すぐに<b>引き返す</b></p></section></div>
  <ul><li>正しければ、巡回カードに<b>判がひとつ</b>。一時間進む。</li><li>間違えると、カードは破られ、<b>二十三時</b>からやり直し（破れたカードは異変ではない）。</li><li>判が七つそろい、<b>朝の六時</b>になれば帰れる。</li><li>襲ってくる異変は<b>速い</b>。遠くで気づいて、すぐ走って引き返す。</li><li>すれ違う208号室の子は、ふだんから廊下にいる。<b>様子が違えば異変</b>。</li></ul>
  <table><tr><th></th><th>スマホ・タブレット</th><th>パソコン</th></tr><tr><td>移動</td><td>左側をなぞる</td><td>W A S D</td></tr><tr><td>見回す</td><td>右側をなぞる</td><td>マウス・← →</td></tr><tr><td>走る</td><td>大きく倒す／「走る」</td><td>Shift</td></tr><tr><td>振り返る</td><td>「振り返る」</td><td>Q</td></tr><tr><td>設定</td><td>右上の ≡</td><td>P</td></tr></table>
- <p class="tipz"><b>今夜の二階</b>は、毎日0時に変わる日替わり。全員が同じ順番の異変に挑みます。<br>一度も戻されずに朝を迎えると……。</p></div><button class="mbtn" id="bHowClose">もどる</button></div>
+ <p class="tipz"><b>今夜の二階</b>は、毎日0時に変わる日替わり。<b>一度クリアすると</b>入れるようになります。全員が同じ順番の異変に挑みます。<br>一度も戻されずに朝を迎えると……。<br>最速タイムと異変ノートは、この端末のブラウザに自動で残ります。</p></div><button class="mbtn" id="bHowClose">もどる</button></div>
 <div id="set" class="scr"><h2>設定</h2>
  <label>見回す速さ<input type="range" id="sSens" min="0.4" max="2.4" step="0.1"></label>
  <label>音の大きさ<input type="range" id="sVol" min="0" max="1.4" step="0.1"></label>
@@ -140,6 +141,6 @@ body.lefty #joy{left:auto;right:calc(18px + env(safe-area-inset-right))}body.lef
  <button class="mbtn" id="bResume" style="margin-top:20px">もどる</button><button class="mbtn dim" id="bQuit">タイトルへ</button></div>
 <div id="load">読み込み中</div>
 <script>try{var m=/^#k=(.+)$/.exec(location.hash);if(m){history.replaceState(null,'',location.pathname);var k=JSON.parse(decodeURIComponent(m[1])),S=localStorage;if(!S.getItem('nk_best')&&!S.getItem('nk_found')){['nk_best','nk_clears','nk_true'].forEach(function(n){if(typeof k[n]==='number'&&isFinite(k[n])&&k[n]>0)S.setItem(n,JSON.stringify(k[n]))});if(Array.isArray(k.nk_found))S.setItem('nk_found',JSON.stringify(k.nk_found.filter(function(x){return typeof x==='string'&&/^[a-z0-9_]{1,24}$/.test(x)}).slice(0,200)))}}}catch(e){}addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')document.getElementById('load').innerHTML='ただいま混み合っています。<br>少し待ってから開き直してください。'},true);if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
-<script type="module" src="game.js?v=71c89466"></script>
+<script type="module" src="game.js?v=c8125a8a"></script>
 </body>
 </html>
