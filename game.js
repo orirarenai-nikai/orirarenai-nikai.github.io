@@ -1,4 +1,4 @@
-const VER={"i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "5b21596f", "i_story3.webp": "9899673e", "i_story4.webp": "38cef346", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "7c489f8a", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "girl3d.bin": "37a1e2b1", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2"};
+const VER={"i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "girl3d.bin": "37a1e2b1", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2"};
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
   ? await import(URL.createObjectURL(new Blob([window.THREE_SRC], { type: 'text/javascript' })))
@@ -171,7 +171,7 @@ const camera = new THREE.PerspectiveCamera(72, 1, .05, 70); camera.rotation.orde
 scene.add(new THREE.AmbientLight(0x26303c, .45));
 const fx = $('fx'), fc = fx.getContext('2d');
 /* 縦画面では、左右の壁（異変が出る場所）が入るまで視野を広げる */
-function baseFov() { const a = innerWidth / innerHeight; return a >= 1 ? 70 : clamp(2 * Math.atan(Math.tan(33.5 * Math.PI / 180) / a) * 180 / Math.PI, 82, 97) }
+function baseFov() { const a = innerWidth / innerHeight; return a >= 1 ? Math.min(70, Math.max(52, 2 * Math.atan(Math.tan(51.5 * Math.PI / 180) / a) * 180 / Math.PI)) : clamp(2 * Math.atan(Math.tan(33.5 * Math.PI / 180) / a) * 180 / Math.PI, 82, 97) }
 function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = baseFov(); camera.updateProjectionMatrix(); fx.width = w; fx.height = h }
 addEventListener('resize', resize); addEventListener('orientationchange', () => { for (const t of [60, 300, 700]) setTimeout(resize, t) }); resize();
 
@@ -287,13 +287,13 @@ function wallX(x, z0, z1, face, H = 2.6) { /* face +1: +X向き */
   const g = new THREE.Group(), len = Math.abs(z1 - z0), zc = (z0 + z1) / 2, ry = face > 0 ? Math.PI / 2 : -Math.PI / 2;
   g.add(plane(len, H - .9, tiled(MAT.wall, len / 1.3, (H - .9) / 1.3), x, .9 + (H - .9) / 2, zc, ry));
   g.add(plane(len, .9, tiled(MAT.wain, len / 2.3, 1), x, .45, zc, ry));
-  g.add(box(.02, .04, len, MAT.frame, x + face * .012, .9, zc)); g.add(box(.02, .09, len, MAT.dark, x + face * .012, .045, zc)); const yr = face > 0 ? Math.PI / 2 : -Math.PI / 2; g.add(aoStrip(len, -Math.PI / 2, yr + Math.PI, 0, x + face * .25, .004, zc)); g.add(aoStrip(len, Math.PI / 2, yr, 0, x + face * .25, H - .004, zc)); g.add(aoStrip(len, 0, yr, Math.PI, x + face * .004, H - .2, zc, .4)); return g
+  g.add(box(.02, .04, len, MAT.frame, x + face * .012, .9, zc)); g.add(box(.02, .09, len, MAT.dark, x + face * .012, .045, zc)); g.add(box(.036, .05, len, MAT.frame, x + face * .018, H - .025, zc)); const yr = face > 0 ? Math.PI / 2 : -Math.PI / 2; g.add(aoStrip(len, -Math.PI / 2, yr + Math.PI, 0, x + face * .25, .004, zc)); g.add(aoStrip(len, Math.PI / 2, yr, 0, x + face * .25, H - .004, zc)); g.add(aoStrip(len, 0, yr, Math.PI, x + face * .004, H - .2, zc, .4)); return g
 }
 function wallZ(z, x0, x1, face, H = 2.6) { /* face +1: +Z向き */
   const g = new THREE.Group(), len = Math.abs(x1 - x0), xc = (x0 + x1) / 2, ry = face > 0 ? 0 : Math.PI;
   g.add(plane(len, H - .9, tiled(MAT.wall, len / 1.3, (H - .9) / 1.3), xc, .9 + (H - .9) / 2, z, ry));
   g.add(plane(len, .9, tiled(MAT.wain, len / 2.3, 1), xc, .45, z, ry));
-  g.add(box(len, .04, .02, MAT.frame, xc, .9, z + face * .012)); g.add(box(len, .09, .02, MAT.dark, xc, .045, z + face * .012)); const yr = face > 0 ? 0 : Math.PI; g.add(aoStrip(len, -Math.PI / 2, yr + Math.PI, 0, xc, .004, z + face * .25)); g.add(aoStrip(len, Math.PI / 2, yr, 0, xc, H - .004, z + face * .25)); g.add(aoStrip(len, 0, yr, Math.PI, xc, H - .2, z + face * .004, .4)); return g
+  g.add(box(len, .04, .02, MAT.frame, xc, .9, z + face * .012)); g.add(box(len, .09, .02, MAT.dark, xc, .045, z + face * .012)); g.add(box(len, .05, .036, MAT.frame, xc, H - .025, z + face * .018)); const yr = face > 0 ? 0 : Math.PI; g.add(aoStrip(len, -Math.PI / 2, yr + Math.PI, 0, xc, .004, z + face * .25)); g.add(aoStrip(len, Math.PI / 2, yr, 0, xc, H - .004, z + face * .25)); g.add(aoStrip(len, 0, yr, Math.PI, xc, H - .2, z + face * .004, .4)); return g
 }
 
 /* ================= 世界の組み立て ================= */
@@ -369,14 +369,15 @@ function updateTally(dt) {
   const k = clamp((T.t - .15) / .12, 0, 1); T.o.prog = k; if (k > 0 && !T.s1 && k >= 1) { T.s1 = 1; if (AC) SFX.punch(1, s.pan) } T.card.position.y = 1.5 - (T.s1 ? Math.max(0, .012 - (T.t - .27) * .09) : 0); T.redraw(); if (T.t > .6) T.done = 1
 }
 function exitTex(red, mirror) {
-  return textTex(256, 96, (g, w, h) => {
-    g.fillStyle = red ? '#b01a12' : '#0f9a52'; g.fillRect(0, 0, w, h); g.fillStyle = '#f4fff7';
+  const t = textTex(768, 288, (g) => {
+    const w = 256, h = 96; g.scale(3, 3); g.fillStyle = red ? '#b01a12' : '#0f9a52'; g.fillRect(0, 0, w, h); g.fillStyle = '#f4fff7';
     g.save(); if (mirror) { g.translate(w, 0); g.scale(-1, 1) }
     g.beginPath(); g.arc(70, 26, 9, 0, 7); g.fill(); g.lineWidth = 9; g.strokeStyle = '#f4fff7'; g.lineCap = 'round';
     g.beginPath(); g.moveTo(66, 38); g.lineTo(58, 62); g.lineTo(44, 82); g.moveTo(58, 62); g.lineTo(74, 80); g.moveTo(64, 44); g.lineTo(48, 52); g.moveTo(64, 44); g.lineTo(82, 56); g.stroke();
-    g.fillRect(100, 18, 8, 64); g.fillRect(100, 18, 40, 8); g.fillRect(132, 18, 8, 64); g.restore();
-    g.font = `700 30px ${GOTH}`; g.textAlign = 'center'; g.fillText('非常口', 196, 52)
-  })
+    g.fillRect(100, 18, 8, 64); g.fillRect(100, 18, 40, 8); g.fillRect(132, 18, 8, 64);
+    g.fillRect(172, 64, 58, 9); g.beginPath(); g.moveTo(154, 68.5); g.lineTo(178, 53); g.lineTo(178, 84); g.fill(); g.restore();
+    g.font = `800 28px ${GOTH}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('非常口', mirror ? 62 : 194, 31)
+  }); t.anisotropy = 8; return t
 }
 function posterTex(kind, i) {
   const key = 'poster' + i + (kind === 'x' ? '_x' : '');
@@ -411,8 +412,6 @@ function makeDoor(num, side, z, o = {}) {
   const F = MAT.frame; g.add(box(.06, 2.12, .07, F, -.46, 1.06, .025)); g.add(box(.06, 2.12, .07, F, .46, 1.06, .025)); g.add(box(.98, .06, .07, F, 0, 2.09, .025));
   g.add(box(.86, .02, .05, MAT.dark, 0, .01, .025));
   const tr = plane(.8, .25, MAT.glass, 0, 2.27, .012); g.add(tr); g.add(box(.92, .035, .06, F, 0, 2.42, .025)); g.add(box(.03, .3, .06, F, -.43, 2.27, .025)); g.add(box(.03, .3, .06, F, .43, 2.27, .025));
-  /* 電気メーター箱（ドアの横・天井近く） */
-  g.add(box(.28, .36, .12, MAT.meter, -.72, 2.2, .06)); g.add(box(.2, .05, .02, MAT.dark, -.72, 2.3, .125));
   let gap = null; if (o.lit) { gap = plane(.8, .06, new THREE.MeshBasicMaterial({ color: 0xffb870, transparent: true, opacity: .5, blending: THREE.AdditiveBlending, depthWrite: false }), 0, .004, .09, 0, -Math.PI / 2); g.add(gap) }
   return { g, pivot, leaf, dark, plate, gap, eye, num, side, z, x: side < 0 ? -HW : HW, open(a) { pivot.rotation.y = a; dark.visible = a !== 0 } }
 }
@@ -615,7 +614,6 @@ function wallNote(txt, sub, w = .5, h = .34) { return plane(w, h, new THREE.Mesh
 function entryHall(g, H, cfg, live) {
   slab(g, -HW, 8, 0, CW, H); g.add(wallZ(CW, -HW, 8, -1, H)); g.add(wallZ(0, HW, 8, 1, H)); g.add(exitSign(0, CW - .04, Math.PI));
   const n = wallNote('静かに', '二十三時　消灯'); n.position.set(4.4, 1.55, .006); g.add(n);
-  const rail = box(5, .05, .05, MAT.wood, 5, .98, CW - .06); g.add(rail);
   if (!TX.f2) TX.f2 = ctex(256, 256, (q, w, h) => { q.clearRect(0, 0, w, h); q.fillStyle = 'rgba(44,74,62,.82)'; q.font = `800 190px ${GOTH}`; q.textAlign = 'center'; q.textBaseline = 'middle'; q.fillText('2F', w / 2, h / 2 + 8); q.globalCompositeOperation = 'destination-out'; for (let i = 0; i < 130; i++) { q.fillStyle = `rgba(0,0,0,${rnd(.1, .7)})`; q.fillRect(rnd(0, w), rnd(0, h), rnd(1, 9), rnd(1, 4)) } }); g.add(plane(.85, .85, new THREE.MeshLambertMaterial({ map: TX.f2, transparent: true, depthWrite: false, ...DECAL }), -HW + .007, 1.62, HW, Math.PI / 2));
   const out = []; [[0, HW], [4.8, HW]].forEach(([x, z]) => { const li = makeLight(x, H - .03, z, true); g.add(li.g); out.push(li) }); return out
 }
@@ -623,7 +621,7 @@ function entryHall(g, H, cfg, live) {
 const HALL = { x: 6.9, c: 9.875, cz: HW };
 function loopHall(tx, tz, phi, H, cfg) {
   const g = new THREE.Group(); g.rotation.y = phi; const c = Math.cos(phi), s = Math.sin(phi); g.position.set(tx - (HALL.c * c + HALL.cz * s), 0, tz - (-HALL.c * s + HALL.cz * c)); g.userData.phi = phi;
-  entryHall(g, H, cfg, false); const E = -4.05; g.add(wallX(-HW, E, CW, 1, H)); g.add(wallX(HW, E, 0, -1, H)); slab(g, -HW, HW, E, 0, H); g.add(plane(CW, H, MAT.black, 0, H / 2, E, 0)); g.add(makeDoor(201, -1, -3, {}).g); [[.025, HW - .08, .12], [.018, HW - .13, .08]].forEach(([r, x, d]) => { const p = new THREE.Mesh(new THREE.CylinderGeometry(r, r, -E, 8), MAT.pipe); p.rotation.x = Math.PI / 2; p.position.set(x, H - d, E / 2); g.add(p) });
+  entryHall(g, H, cfg, false); const E = -4.05; g.add(wallX(-HW, E, CW, 1, H)); g.add(wallX(HW, E, 0, -1, H)); slab(g, -HW, HW, E, 0, H); g.add(plane(CW, H, MAT.black, 0, H / 2, E, 0)); g.add(makeDoor(201, -1, -3, {}).g);
   g.toLocal = (x, z) => { const a = x - g.position.x, b = z - g.position.z; return [a * c - b * s, a * s + b * c] }; return g
 }
 /* 階段の高さ。z を渡すと、踊り場から先の二本目の段も計算する */
@@ -651,6 +649,7 @@ function buildWorld(cfg) {
   /* 壁（右側は自販機のくぼみを空ける） */
   const A0 = -4.6, A1 = -2.85, AD = .86, AH = Math.min(2.16, H - .02);
   w.add(wallX(-HW, -L, CW, 1, H)); w.add(wallX(HW, -L - CW, A0, -1, H)); w.add(wallX(HW, A1, 0, -1, H));
+  w.add(box(.036, .05, A1 - A0, MAT.frame, HW - .018, H - .025, (A0 + A1) / 2));
   w.add(plane(A1 - A0, H - AH, tiled(MAT.wall, (A1 - A0) / 1.3, (H - AH) / 1.3), HW, (H + AH) / 2, (A0 + A1) / 2, -Math.PI / 2));
   w.add(plane(A1 - A0, AH, tiled(MAT.wall, 1.35, 1.6), HW + AD, AH / 2, (A0 + A1) / 2, -Math.PI / 2)); w.add(plane(AD, AH, tiled(MAT.wall, .66, 1.6), HW + AD / 2, AH / 2, A0, 0)); w.add(plane(AD, AH, tiled(MAT.wall, .66, 1.6), HW + AD / 2, AH / 2, A1, Math.PI));
   w.add(plane(AD, A1 - A0, MAT.dark, HW + AD / 2, AH, (A0 + A1) / 2, 0, Math.PI / 2)); w.add(plane(AD, A1 - A0, tiled(MAT.floor, AD / 1.2, 1.46), HW + AD / 2, .001, (A0 + A1) / 2, 0, -Math.PI / 2));
@@ -664,11 +663,9 @@ function buildWorld(cfg) {
   /* 奥：短い通路 → 角 → もう一本の通路（見回りが済んだ周だけ、角のかわりに下り階段） */
   if (cfg.stairs) { W.stairW = makeStairs(-7, -1, -L - CW, -L, H, !!cfg.final); w.add(W.stairW) }
   else { w.add(wallX(XW, -L - CW, -L, 1, H)); w.add(makeLight(-5 - HW, H - .03, -L - HW).g); W.hallF = loopHall(-5 - HW, -L - HW, -Math.PI / 2, H, cfg); w.add(W.hallF) }
-  { const n = wallNote('二階　西', '洗濯室は一階です'); n.position.set(-3.4, 1.55, -L - CW + .006); w.add(n); w.add(box(2.4, .05, .05, MAT.wood, -3.4, .98, -L - .06)) }
-  /* 天井際の配管（右壁）とスプリンクラー・煙感知器 */
-  const pipe = new THREE.Mesh(new THREE.CylinderGeometry(.025, .025, L + CW, 8), MAT.pipe); pipe.rotation.x = Math.PI / 2; pipe.position.set(HW - .08, H - .12, -L / 2 - HW); w.add(pipe);
-  const pipe2 = new THREE.Mesh(new THREE.CylinderGeometry(.018, .018, L + CW, 8), MAT.pipe); pipe2.rotation.x = Math.PI / 2; pipe2.position.set(HW - .13, H - .08, -L / 2 - HW); w.add(pipe2);
-  for (let z = -5.2; z > -L; z -= 5.5) { const d = new THREE.Mesh(new THREE.CylinderGeometry(.06, .07, .035, 14), MAT.white); d.position.set(0, H - .018, z); w.add(d); const s = new THREE.Mesh(new THREE.CylinderGeometry(.015, .03, .05, 8), MAT.metal); s.position.set(-.5, H - .025, z + 1.6); w.add(s) }
+  { const n = wallNote('二階　西', '洗濯室は一階です'); n.position.set(-3.4, 1.55, -L - CW + .006); w.add(n); }
+  /* 天井の熱感知器 */
+  for (let z = -5.2; z > -L; z -= 5.5) { const d = new THREE.Mesh(new THREE.CylinderGeometry(.06, .07, .035, 14), MAT.white); d.position.set(0, H - .018, z); w.add(d); }
   /* 巡回の時計とカード（廊下に入ってすぐ右の壁） */
   makeStation(w, cfg);
   if (!cfg.noClock) { const t = W.clockTex = clockTex(); W.hour = cfg.count; drawClock(t, HN(cfg.count), 0); const cb = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .05, 32), MAT.dark); cb.rotation.z = Math.PI / 2; cb.position.set(-HW + .024, 2.02, -4.3); w.add(cb); W.clock = plane(.37, .37, new THREE.MeshLambertMaterial({ map: t, transparent: true, emissive: 0x222222, emissiveMap: t, ...DECAL }), -HW + .051, 2.02, -4.3, Math.PI / 2); w.add(W.clock) }
