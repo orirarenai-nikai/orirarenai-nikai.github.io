@@ -170,8 +170,10 @@ scene.fog = new THREE.FogExp2(0x020304, .075);
 const camera = new THREE.PerspectiveCamera(72, 1, .05, 70); camera.rotation.order = 'YXZ';
 scene.add(new THREE.AmbientLight(0x26303c, .45));
 const fx = $('fx'), fc = fx.getContext('2d');
-function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = w < h ? 82 : 70; camera.updateProjectionMatrix(); fx.width = w; fx.height = h }
-addEventListener('resize', resize); resize();
+/* 縦画面では、左右の壁（異変が出る場所）が入るまで視野を広げる */
+function baseFov() { const a = innerWidth / innerHeight; return a >= 1 ? 70 : clamp(2 * Math.atan(Math.tan(33.5 * Math.PI / 180) / a) * 180 / Math.PI, 82, 97) }
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.fov = baseFov(); camera.updateProjectionMatrix(); fx.width = w; fx.height = h }
+addEventListener('resize', resize); addEventListener('orientationchange', () => { for (const t of [60, 300, 700]) setTimeout(resize, t) }); resize();
 
 /* ---------- テクスチャ ---------- */
 function ctex(w, h, draw, rx = 1, ry = 1) {
@@ -1342,8 +1344,8 @@ const padUI = kb => { if (document.body.classList.contains('kb') !== kb) documen
 addEventListener('pointerdown', e => padUI(e.pointerType === 'mouse'), true); addEventListener('keydown', e => { if (/^(Key[WASDQ]|Arrow|Shift)/.test(e.code)) padUI(true) }, true);
 let WL = null; const awake = async () => { try { if (navigator.wakeLock && !document.hidden) WL = await navigator.wakeLock.request('screen') } catch (e) { } }; document.addEventListener('visibilitychange', () => { if (WL && !document.hidden) awake() });
 const FS = document.documentElement.requestFullscreen || document.documentElement.webkitRequestFullscreen, fsOn = () => document.fullscreenElement || document.webkitFullscreenElement; $('bFull').style.display = FS ? '' : 'none'; $('bFull').onclick = () => { try { const q = fsOn() ? (document.exitFullscreen || document.webkitExitFullscreen).call(document) : FS.call(document.documentElement); q && q.catch && q.catch(() => { }) } catch (e) { } };
-function ctlHint() { const e = $('ctl'); e.innerHTML = document.body.classList.contains('kb') ? '画面をクリックして開始<br><b>W A S D</b> 歩く　<b>マウス</b> 見回す　<b>Shift</b> 走る　<b>Q</b> 振り返る　<b>P</b> 設定' : SET.left ? '<span><b>右側</b>をなぞる＝歩く</span>　<span><b>左側</b>をなぞる＝見回す</span>' : '<span><b>左側</b>をなぞる＝歩く</span>　<span><b>右側</b>をなぞる＝見回す</span>'; e.classList.add('on'); clearTimeout(ctlHint.t); ctlHint.t = setTimeout(() => e.classList.remove('on'), 9000) }
-const clr = () => { IN.keys = {}; IN.look = null; IN.joyId = null; IN.jx = IN.jy = 0; IN.push = IN.run = false }; addEventListener('blur', clr);
+function ctlHint() { const e = $('ctl'); e.innerHTML = document.body.classList.contains('kb') ? '画面をクリックして開始<br><b>W A S D</b> 歩く　<b>マウス</b> 見回す　<b>Shift</b> 走る　<b>Q</b> 振り返る　<b>P</b> 設定' : SET.left ? '<span><b>右側</b>をなぞる＝歩く</span>　<span><b>左側</b>をなぞる＝見回す</span>' : '<span><b>左側</b>をなぞる＝歩く</span>　<span><b>右側</b>をなぞる＝見回す</span>'; if (!document.body.classList.contains('kb') && innerWidth < innerHeight) e.innerHTML += '<br><span style="opacity:.75">横向きでも遊べます</span>'; e.classList.add('on'); clearTimeout(ctlHint.t); ctlHint.t = setTimeout(() => e.classList.remove('on'), 9000) }
+const clr = () => { IN.keys = {}; IN.look = null; IN.joyId = null; IN.jx = IN.jy = 0; IN.push = IN.run = false }; addEventListener('blur', clr); addEventListener('orientationchange', () => { clr(); joy.classList.remove('act', 'push'); joy.style.left = joy.style.top = joy.style.right = joy.style.bottom = ''; knob.style.left = knob.style.top = '40px' });
 document.addEventListener('gesturestart', e => e.preventDefault()); document.addEventListener('dblclick', e => e.preventDefault()); document.addEventListener('contextmenu', e => { if (e.target.id !== 'shrImg') e.preventDefault() });
 /* ゲームパッド */
 let padB = 0; function pollPad(dt) { IN.px = IN.py = 0; IN.prun = false; const p = navigator.getGamepads && [...navigator.getGamepads()].find(p => p && p.connected); if (!p) return; const d = v => Math.abs(v) < .14 ? 0 : v; IN.px = d(p.axes[0] || 0); IN.py = -d(p.axes[1] || 0); IN.ty -= d(p.axes[2] || 0) * dt * 3 * SET.sens; IN.tp -= d(p.axes[3] || 0) * dt * 2 * SET.sens * (SET.inv ? -1 : 1); IN.prun = !!(p.buttons[7] && p.buttons[7].pressed || p.buttons[0] && p.buttons[0].pressed); const b = !!(p.buttons[1] && p.buttons[1].pressed); if (b && !padB) doTurn(); padB = b }
@@ -1393,7 +1395,7 @@ function update(dt, t) {
       P.heave = Math.sin(t * 7.2) * .014 * (P.tired ? 1 : P.gaspN / 6)
     } else P.heave = 0;
     const stride2 = P.runK > .5 ? .95 : .62; P.bob = Math.sin(P.dist / stride2 * Math.PI) * (.028 + P.runK * .03) * P.moving * SET.bob;
-    const wantFov = (innerWidth < innerHeight ? 82 : 70) + P.runK * 6; if (Math.abs(camera.fov - wantFov) > .05) { camera.fov += (wantFov - camera.fov) * Math.min(1, dt * 5); camera.updateProjectionMatrix() }
+    const wantFov = baseFov() + P.runK * (innerWidth < innerHeight ? 4 : 6); if (Math.abs(camera.fov - wantFov) > .05) { camera.fov += (wantFov - camera.fov) * Math.min(1, dt * 5); camera.updateProjectionMatrix() }
     $('run').classList.toggle('on', !!(run || IN.run)); $('stam').style.width = (P.stamina / SMAX * 100) + '%'; $('stam').parentNode.style.opacity = P.stamina < SMAX - .02 ? 1 : 0;
     /* 判定 */
     if (P.z < -1) P.entered = true;
