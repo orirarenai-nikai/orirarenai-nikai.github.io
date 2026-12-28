@@ -30,7 +30,7 @@ html,body{margin:0;height:100%;background:#000;color:#ddd;overflow:hidden;
 .mbtn{display:block;margin:10px auto;min-width:240px;border:1px solid #555;background:rgba(0,0,0,.6);color:#e3e3e3;
  font:inherit;font-size:17px;letter-spacing:.25em;padding:13px 18px;border-radius:6px;cursor:pointer}
 .mbtn:active{background:#222}.mbtn.dim{font-size:14px;border-color:#333;color:#999}
-#title .foot{line-height:1.7;position:absolute;bottom:4%;left:0;right:0;font-size:11px;color:#666;letter-spacing:.12em}
+.lnk{background:none;border:0;color:#d8c48a;font:inherit;padding:6px 10px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;pointer-events:auto}#title .foot{line-height:1.7;position:absolute;bottom:4%;left:0;right:0;font-size:11px;color:#666;letter-spacing:.12em}
 #best{font-size:13px;letter-spacing:.1em;color:#b7a67a;min-height:1.5em;margin-bottom:.4em}#best b{color:#f0dfae;font-weight:600}#best i{color:#555;font-style:normal;margin:0 .6em}
 .mbtn.day{border-color:#7a2a22;padding:9px 18px;color:#f0d9d2}.mbtn.day small{display:block;font-size:10.5px;letter-spacing:.06em;color:#b08a82;margin-top:3px}
 .mbtn.day.lock{border-color:#3a3230;color:#8d8380}.mbtn.day.lock small{color:#857772}.mbtn.nope{animation:nope .35s}@keyframes nope{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
@@ -92,6 +92,7 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
 @media (max-height:520px){body:not(.kb) #ctl{bottom:calc(20px + env(safe-area-inset-bottom));max-width:44vw}}
 #shr{background:rgba(0,0,0,.94);z-index:12;padding:calc(12px + env(safe-area-inset-top)) 16px calc(12px + env(safe-area-inset-bottom));gap:10px}#shrImg{max-width:min(92vw,560px);max-height:58vh;border-radius:6px;box-shadow:0 0 0 1px #333,0 10px 50px #000;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto;pointer-events:auto}#shrImg:not([src]){display:none}#shrMsg{min-height:1.6em;font-size:13px;color:#c9b27a}#shr .bt{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#shr .mbtn{min-width:0;margin:0;padding:12px 18px;font-size:15px;letter-spacing:.08em}#shrGo{background:#7a1d14;border-color:#b3392b}
 @media (max-height:520px){#shr{flex-direction:row;flex-wrap:wrap}#shrImg{max-height:84vh;max-width:46vw}#shr .side{max-width:46vw}}
+@media (max-width:480px){#title .foot{letter-spacing:.02em}}@media (max-height:480px){#title .foot .lnk{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:6px;z-index:2}#title .foot .lnk+br{display:none}}
 </style>
 </head>
 <body>
@@ -110,7 +111,7 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
   <div class="duo"><button class="mbtn day" id="bDaily"><span>今夜の二階</span><small></small></button><button class="mbtn day" id="bEndless"><span>終わらない夜</span><small></small></button></div></div>
   <div class="row"><button class="mbtn dim" id="bHow">遊び方</button><button class="mbtn dim" id="bNote">異変ノート</button><button class="mbtn dim" id="bSet">設定</button></div>
  </div>
- <div class="foot">ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）</div>
+ <div class="foot"><button class="sup lnk" style="display:none">制作：ヨルマメ製作所（応援はこちら）</button><br>ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）</div>
 </div>
 <div id="story" class="scr"><div class="txt" id="storyTxt"></div><button id="bSkip">スキップ ≫</button></div>
 <div id="memo" class="scr">
@@ -152,6 +153,6 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
  <button class="mbtn dim" id="bFull" style="margin-top:16px">全画面 入／切</button><button class="mbtn" id="bResume" style="margin-top:8px">もどる</button><button class="mbtn dim" id="bQuit">タイトルへ</button></div>
 <div id="load">読み込み中</div>
 <script>try{var m=/^#k=(.+)$/.exec(location.hash);if(m){history.replaceState(null,'',location.pathname);var k=JSON.parse(decodeURIComponent(m[1])),S=localStorage;if(!S.getItem('nk_best')&&!S.getItem('nk_found')){['nk_best','nk_clears','nk_true'].forEach(function(n){if(typeof k[n]==='number'&&isFinite(k[n])&&k[n]>0)S.setItem(n,JSON.stringify(k[n]))});if(Array.isArray(k.nk_found))S.setItem('nk_found',JSON.stringify(k.nk_found.filter(function(x){return typeof x==='string'&&/^[a-z0-9_]{1,24}$/.test(x)}).slice(0,200)))}}}catch(e){}addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')document.getElementById('load').innerHTML='ただいま混み合っています。<br>少し待ってから開き直してください。'},true);if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
-<script type="module" src="game.js?v=6c7e0a23"></script>
+<script type="module" src="game.js?v=5429a763"></script>
 </body>
 </html>
