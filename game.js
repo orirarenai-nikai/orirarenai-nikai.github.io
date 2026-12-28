@@ -41,7 +41,7 @@ function initAudio() {
   if (AC) { if (AC.state !== 'running') AC.resume(); return }
   AC = new (window.AudioContext || window.webkitAudioContext)();
   const comp = AC.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 5; comp.connect(AC.destination);
-  master = AC.createGain(); master.gain.value = .9 * SET.vol; master.connect(comp);
+  master = AC.createGain(); master.gain.value = SET.mute ? 0 : .9 * SET.vol; master.connect(comp);
   const rev = AC.createConvolver(); rev.buffer = makeIR(2.2, 3); revIn = AC.createGain(); revIn.connect(rev);
   const rg = AC.createGain(); rg.gain.value = .5; rev.connect(rg); rg.connect(master);
   NB = AC.createBuffer(1, AC.sampleRate * 3, AC.sampleRate); const d = NB.getChannelData(0); for (let i = 0; i < d.length; i++)d[i] = Math.random() * 2 - 1;
@@ -379,6 +379,10 @@ function exitTex(red, mirror) {
     g.font = `800 28px ${GOTH}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('非常口', mirror ? 62 : 194, 31)
   }); t.anisotropy = 8; return t
 }
+function demTex() { return textTex(360, 500, (g, w, h) => {
+  g.fillStyle = '#f4f3ee'; g.fillRect(0, 0, w, h); g.strokeStyle = '#1a1a1a'; g.lineWidth = 7; g.strokeRect(14, 14, w - 28, h - 28); g.fillStyle = '#111'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.font = `900 84px ${GOTH}`; g.fillText('解体の', w / 2, 92); g.fillText('お知らせ', w / 2, 186, w - 50); g.fillStyle = '#b01a12'; g.fillRect(30, 244, w - 60, 8); g.fillStyle = '#111'; g.font = `800 38px ${GOTH}`; g.fillText('旧・霜見坂寮', w / 2, 300); g.fillText('居住者　なし', w / 2, 358); g.fillStyle = '#b01a12'; g.font = `900 50px ${GOTH}`; g.fillText('令和八年', w / 2, 430)
+}) }
 function posterTex(kind, i) {
   const key = 'poster' + i + (kind === 'x' ? '_x' : '');
   if (IM[key]) return ctex(360, 500, (g, w, h) => g.drawImage(IM[key], 0, 0, w, h));
@@ -530,7 +534,7 @@ function makeBoard(z, cfg) {
   g.add(box(1.36, .04, .04, F, 0, 1.99, .02)); g.add(box(1.36, .04, .04, F, 0, 1.11, .02)); g.add(box(.04, .9, .04, F, -.66, 1.55, .02)); g.add(box(.04, .9, .04, F, .66, 1.55, .02));
   const posters = [1, 2, 3].map((i, k) => {
     if (cfg.postersGone) return null;
-    const m = plane(.3, .42, new THREE.MeshLambertMaterial({ map: posterTex((cfg.posterX === i) ? 'x' : 'n', i), ...DECAL }), -.42 + k * .42, 1.55, .028 + k * .001); if (cfg.posterUpside === i) m.rotation.z = Math.PI;
+    const m = plane(.3, .42, new THREE.MeshLambertMaterial({ map: cfg.posterDem && i === 2 ? demTex() : posterTex((cfg.posterX === i) ? 'x' : 'n', i), ...DECAL }), -.42 + k * .42, 1.55, .028 + k * .001); if (cfg.posterUpside === i) m.rotation.z = Math.PI;
     g.add(m); const pin = new THREE.Mesh(new THREE.SphereGeometry(.01, 6, 4), MAT.red); pin.position.set(m.position.x, 1.74, .03); g.add(pin); return m
   });
   return { g, posters }
@@ -663,7 +667,7 @@ function buildWorld(cfg) {
   /* 奥：短い通路 → 角 → もう一本の通路（見回りが済んだ周だけ、角のかわりに下り階段） */
   if (cfg.stairs) { W.stairW = makeStairs(-7, -1, -L - CW, -L, H, !!cfg.final); w.add(W.stairW) }
   else { w.add(wallX(XW, -L - CW, -L, 1, H)); w.add(makeLight(-5 - HW, H - .03, -L - HW).g); W.hallF = loopHall(-5 - HW, -L - HW, -Math.PI / 2, H, cfg); w.add(W.hallF) }
-  { const n = wallNote('二階　西', '洗濯室は一階です'); n.position.set(-3.4, 1.55, -L - CW + .006); w.add(n); }
+  { const n = cfg.noteX ? wallNote('だれもいない', '四十年　だれも') : wallNote('二階　西', '洗濯室は一階です'); n.position.set(-3.4, 1.55, -L - CW + .006); w.add(n); }
   /* 天井の熱感知器 */
   for (let z = -5.2; z > -L; z -= 5.5) { const d = new THREE.Mesh(new THREE.CylinderGeometry(.06, .07, .035, 14), MAT.white); d.position.set(0, H - .018, z); w.add(d); }
   /* 巡回の時計とカード（廊下に入ってすぐ右の壁） */
@@ -676,7 +680,7 @@ function buildWorld(cfg) {
   W.exit = plane(.5, .19, new THREE.MeshBasicMaterial({ map: exitTex(cfg.exitRed, cfg.exitMirror), color: cfg.exitOff ? 0x222222 : 0xffffff, ...DECAL }), 0, 2.25, -L - CW + .082); w.add(W.exit);
   if (!cfg.exitOff) { const eg = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX.halo, color: cfg.exitRed ? 0xff2010 : 0x20ff80, blending: THREE.AdditiveBlending, depthWrite: false, opacity: .35 })); eg.scale.set(1.2, .5, 1); eg.position.set(0, 2.25, -L - CW + .15); w.add(eg) }
   /* ドア */
-  doorList(L).forEach(([num, z, side]) => {
+  doorList(L).forEach(([num, z, side]) => { if (num === cfg.noDoor) return;
     const o = Object.assign({ lit: LIT_ROOMS.includes(num) }, (cfg.doorOpt || {})[num] || {});
     const d = makeDoor(num, side, z, o); w.add(d.g); W.doors.push(d)
   });
@@ -778,7 +782,7 @@ function hairTex() {
     for (let i = 0; i < 520; i++) { const x = rnd(4, w - 4), l = h * rnd(.72, 1), v = (rnd(0, 1) < .18 ? rnd(58, 84) : rnd(24, 52)) | 0; g.strokeStyle = `rgb(${v + 7},${v + 2},${v})`; g.lineWidth = rnd(.7, 2.4); g.beginPath(); g.moveTo(x, 0); g.bezierCurveTo(x + rnd(-6, 6), l * .35, x + rnd(-9, 9), l * .7, clamp(x + rnd(-14, 14), 3, w - 3), l); g.stroke() }
   }); t.anisotropy = 4; return HU.tex.hair = t
 }
-function hairGeo(style) {
+function hairGeo(style) { const bob = style === 'bob';
   if (HU.hair[style]) return HU.hair[style];
   const P_ = [], N_ = [], U_ = [], J_ = [], W_ = [], I_ = [], H_ = HU.bi['Head'], K_ = HU.bi['Neck'], S_ = HU.bi['Spine2'];
   let seed = 7; const R = (a, b) => { seed = (seed * 16807) % 2147483647; return a + (b - a) * seed / 2147483647 };
@@ -806,10 +810,10 @@ function hairGeo(style) {
   };
   if (style === 'up') for (let l = 0; l < 3; l++) for (let i = 0; i < 26; i++) strip(i / 26 * Math.PI * 2 + l * .1, l, R(1.98, 2.2), .05);
   else {
-    for (let l = 0; l < 3; l++) for (let i = 0; i < 23; i++) { const f = .33 * Math.PI + i / 22 * 1.34 * Math.PI; const fr = i < 3 || i > 19; strip(f + R(-.05, .05), l, fr ? R(1.27, 1.36) : R(1.17, 1.28), fr ? .046 : .062, fr) }
+    for (let l = 0; l < 3; l++) for (let i = 0; i < 23; i++) { const f = .33 * Math.PI + i / 22 * 1.34 * Math.PI; const fr = i < 3 || i > 19; strip(f + R(-.05, .05), l, bob ? R(1.47, 1.495) : fr ? R(1.27, 1.36) : R(1.17, 1.28), fr ? .046 : .062, fr) }
     if (style === 'curtain') for (let l = 0; l < 3; l++) for (let i = 0; i < 9; i++) strip((i / 8 - .5) * 2.2 + R(-.04, .04), l + .6, R(1.25, 1.36), .036, true);
     else for (let l = 0; l < 2; l++) for (let i = 0; i < 9; i++) { const f = (i / 8 - .5) * 1.75; strip(f + R(-.04, .04), l * .8 + .1, Math.abs(f) > .7 ? R(1.545, 1.6) : R(1.604, 1.63), .03, true) }
-    for (let i = 0; i < 26; i++) { const f = .3 * Math.PI + R(0, 1.4) * Math.PI; strip(f, 2.2 + R(0, .8), R(1.14, 1.34), R(.004, .009), false) }
+    if (!bob) for (let i = 0; i < 26; i++) { const f = .3 * Math.PI + R(0, 1.4) * Math.PI; strip(f, 2.2 + R(0, .8), R(1.14, 1.34), R(.004, .009), false) }
   }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P_, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N_, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U_, 2)); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J_, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(W_, 4)); g.setIndex(I_); return HU.hair[style] = g
 }
@@ -825,7 +829,8 @@ const LOOKS = {
   girl_run: { eyes: 'white', jaw: .55, tint: '#b9bfc0', smile: .5, look: 1 }, girl_reach: { eyes: 'white', jaw: .3, tint: '#b4bcbc', look: 1 },
   girl_wall: { tint: '#c4c8c8' }, girl_crouch: { hair: 'curtain' }, crawl: { hair: 'curtain', tint: '#a4adad', eyes: 'white', jaw: .4 }, hang: { hair: 'up', tint: '#a8b2b4', eyes: 'white', jaw: .2, look: 1 },
   peek: { tint: '#93a0a2', eyes: 'wide', smile: .6, look: 1 }, tall: { hair: 'curtain', top: '#e8e8de', pants: '#fff', lift: 1, tint: '#9aa3a2', gown: 1, long: 1, eyes: 'white', jaw: .4 },
-  kid: { top: '#fff3d6', pants: '#fff0d0', lift: 1, tint: '#c9ccc8', eyes: 'black', kid: 1, look: 1 }, ryobo_ghost: { top: '#a08468', pants: '#6a5a50', tint: '#aab0aa', bun: 1, eyes: 'white', look: 1, apron: 1 }, shadow_figure: { black: 1, hair: 'curtain' }
+  kid: { top: '#fff3d6', pants: '#fff0d0', lift: 1, tint: '#c9ccc8', eyes: 'black', kid: 1, look: 1 }, ryobo_ghost: { top: '#a08468', pants: '#6a5a50', tint: '#aab0aa', bun: 1, eyes: 'white', look: 1, apron: 1 }, shadow_figure: { black: 1, hair: 'curtain' },
+  girl_saki: { hair: 'bob', top: '#5a6076', pants: '#474b58', look: 1 }, saki_back: { hair: 'bob', top: '#5a6076', pants: '#474b58' }, saki_rush: { hair: 'bob', top: '#5a6076', pants: '#474b58', eyes: 'black', jaw: .6, tint: '#b4bcbc', look: 1 }
 };
 function texFrom(name, paint) { const im = IM[name], c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const g = c.getContext('2d'); g.drawImage(im, 0, 0); paint && paint(g, c.width, c.height); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 4; return t }
 function humanTex(v) {
@@ -866,7 +871,7 @@ function humanMats(v) {
   const L = LOOKS[v] || {}, S = THREE.SkinnedMesh; if (L.black) { const b = new THREE.MeshBasicMaterial({ color: 0x010101 }); return { body: b, head: b, lash: b, hair: new THREE.MeshBasicMaterial({ color: 0, map: hairTex(), alphaTest: .4, side: THREE.DoubleSide }) } }
   const t = humanTex(v); if (!HU.tex.n) { const n = k => { const x = new THREE.Texture(IM[k]); x.flipY = false; x.needsUpdate = true; return x }; HU.tex.n = { b: n('h_bodyn'), h: n('h_headn') }; const l = new THREE.Texture(IM.h_lash); l.flipY = false; l.colorSpace = THREE.SRGBColorSpace; l.needsUpdate = true; HU.tex.lash = l }
   const M = o => new THREE.MeshStandardMaterial({ metalness: 0, ...o });
-  return { body: fx3(M({ map: t.body, normalMap: HU.tex.n.b, normalScale: new THREE.Vector2(.6, .6), roughness: L.wet ? .35 : .85, emissive: 0xffffff, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ map: t.head, normalMap: HU.tex.n.h, roughness: L.wet ? .3 : .58, emissive: 0xffffff, emissiveMap: t.head, emissiveIntensity: .07 }), 'skin'), lash: M({ map: HU.tex.lash, alphaTest: .35, side: THREE.DoubleSide, roughness: .8 }), hair: fx3(M({ map: hairTex(), alphaTest: .42, side: THREE.DoubleSide, roughness: L.wet ? .3 : .72 }), 'hair') }
+  return { body: fx3(M({ map: t.body, normalMap: HU.tex.n.b, normalScale: new THREE.Vector2(.6, .6), roughness: L.wet ? .35 : .85, emissive: 0xffffff, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ map: t.head, normalMap: HU.tex.n.h, roughness: L.wet ? .3 : .58, emissive: 0xffffff, emissiveMap: t.head, emissiveIntensity: .07 }), 'skin'), lash: M({ map: HU.tex.lash, alphaTest: .35, side: THREE.DoubleSide, roughness: .8 }), hair: fx3(M({ color: L.hair === 'bob' ? 0x6a6663 : 0xffffff, map: hairTex(), alphaTest: .42, side: THREE.DoubleSide, roughness: L.wet ? .3 : .72 }), 'hair') }
 }
 /* ---- 1体つくる。原点は足もと、正面は +Z ---- */
 const _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion(), _q3 = new THREE.Quaternion(), _v = new THREE.Vector3(), _v2 = new THREE.Vector3();
@@ -985,7 +990,7 @@ const DEATH = {
   foot: ['scare', '足音は、すぐ目の前で止まった。'], knock: ['mado_face', 'ドアは、内側から開いた。'], dark: ['tenjo_face', '暗闇に、追いつかれた。'],
   hair: ['tenjo_face', '上を、見ていなかった。'], girl: ['girl_scare', '208号室の子に、触れてしまった。'], ceiling: ['long_face', '彼女は、ずっと頭の上にいた。'], hand: ['nozoki', 'すき間から、腕が伸びてきた。'],
   stain: ['long_face', 'その染みを、踏んではいけなかった。'], puddle: ['girl_scare', '黒い水の中から、何かが足をつかんだ。'], box: ['nozoki', '箱の中に、誰かがいた。'], shadow: ['tenjo_face', '影は、すぐ後ろに立っていた。'],
-  door: ['mado_face', '開いたドアに、近づきすぎた。'], ryobo: ['ryobo_face', 'この寮に、寮母はもういない。'], doll: ['girl_scare', '人形は、すぐ足元にいた。'], kid: ['girl_scare', '「あそぼ」と、小さな手がつかんだ。'], peek: ['girl_scare', '角の向こうに、ずっといた。'], crawl: ['crawl_face', '目をそらしては、いけなかった。'], tall: ['tall_face', '見上げると、目が合った。'], hang: ['girl_scare', '真上から、手が伸びてきた。'], follow: ['girl_scare', '振り返ると、彼女がいた。'], can: ['scare', '缶を拾おうとした手を、つかまれた。']
+  door: ['mado_face', '開いたドアに、近づきすぎた。'], ryobo: ['ryobo_face', 'この寮に、寮母はもういない。'], doll: ['girl_scare', '人形は、すぐ足元にいた。'], kid: ['girl_scare', '「あそぼ」と、小さな手がつかんだ。'], peek: ['girl_scare', '角の向こうに、ずっといた。'], crawl: ['crawl_face', '目をそらしては、いけなかった。'], tall: ['tall_face', '見上げると、目が合った。'], hang: ['girl_scare', '真上から、手が伸びてきた。'], follow: ['girl_scare', '振り返ると、彼女がいた。'], can: ['scare', '缶を拾おうとした手を、つかまれた。'], self: ['girl_scare', '振り向いたのは、わたしの顔だった。']
 };
 function randDoor(f) { const l = W.doors.filter(f || (() => true)); return pick(l) }
 /* 触れたらアウトになる物を登録 */
@@ -1127,6 +1132,22 @@ const ANOM = [
   { id: 'g_door', name: '208号室の子が途中の部屋から出てくる', tier: 3, girl: { fromDoor: true } },
   { id: 'g_back', name: '208号室の子が後ろ向きに歩いてくる', tier: 2, girl: { backward: true } },
   /* --- 声 --- */
+  { id: 'board_dem', name: '掲示板に「解体のお知らせ」が貼ってある', tier: 2, fav: 1.4, cfg(C) { C.posterDem = true } },
+  { id: 'note_x', name: '突き当たりの貼り紙に「だれもいない」と書いてある', tier: 3, cfg(C) { C.noteX = true } },
+  { id: 'door_gone', name: '部屋のドアがひとつ消えて、壁になっている', tier: 3, cfg(C) { C.noDoor = pick([203, 204, 206]) } },
+  { id: 'door_board', name: 'ドアに板が打ちつけられている', tier: 2, setup() { const d = randDoor(d => d.z < -4 && d.num !== 208); [[1.72, .1], [1.28, -.07], [.82, .13], [.4, -.05]].forEach(([y, a]) => { const b = box(1.2, .15, .026, MAT.wood, 0, y, .085); b.rotation.z = a; d.g.add(b); for (const q of [-.53, .53]) { const n = new THREE.Mesh(new THREE.SphereGeometry(.011, 8, 6), MAT.metal); n.position.set(q, y + q * a, .1); d.g.add(n) } }) } },
+  { id: 'ext_many', name: '消火器がずらりと並んでいる', tier: 2, setup() { for (let i = 1; i < 14; i++) { const e = W.ext.clone(); e.position.z = -8.35 - i * .62; if (Math.abs(e.position.z + 11.1) > .5 && Math.abs(e.position.z + 16.6) > .5) world.add(e) } } },
+  { id: 'clocks', name: '壁じゅうに時計が掛かっている', tier: 1, fav: 1.3, setup() { if (!W.clockTex) return; const m = new THREE.MeshLambertMaterial({ map: W.clockTex, transparent: true, emissive: 0x222222, emissiveMap: W.clockTex }), P0 = []; for (let i = 0; i < 400 && P0.length < 54; i++) { const s = i % 2 ? 1 : -1, z = rnd(-3.6, -20.5), y = rnd(1.12, 2.36), k = rnd(.6, 1.35); if (s > 0 && (z > -5 || Math.abs(z + 18.6) < .75 || Math.abs(z + 8.35) < .4) || s < 0 && (Math.abs(z + 11.25) < .85 || Math.abs(z + 16.8) < .4 || Math.abs(z + 5.75) < .95) || P0.some(q => q[0] === s && Math.hypot(q[1] - z, q[2] - y) < (q[3] + k) * .19) || W.doors.some(d => d.side === s && Math.abs(d.z - z) < .62)) continue; P0.push([s, z, y, k]); const b = new THREE.Mesh(new THREE.CylinderGeometry(.2 * k, .2 * k, .05, 24), MAT.dark); b.rotation.z = Math.PI / 2; b.position.set(s * (HW - .024), y, z); world.add(b); world.add(plane(.37 * k, .37 * k, m, s * (HW - .052), y, z, -s * Math.PI / 2)) } }, update(S, dt) { S.t = (S.t || 0) - dt; if (S.t <= 0 && AC && P.entered) { S.t = .5; const t = AC.currentTime; for (let i = 0; i < 5; i++) noise(t + rnd(0, .4), .012, { f: rnd(2600, 4600), q: 6, vol: rnd(.05, .13), pan: rnd(-.8, .8), wet: .3 }) } } },
+  { id: 'flood', name: '床が一面、水びたしになっている', tier: 1, setup(S) { S.w = new THREE.Mesh(new THREE.PlaneGeometry(HW * 2, W.L), new THREE.MeshStandardMaterial({ color: 0x16302c, roughness: .2, metalness: .2, transparent: true, opacity: .68, depthWrite: false })); S.w.rotation.x = -Math.PI / 2; S.w.position.set(0, .03, -W.L / 2); S.w.renderOrder = 1; world.add(S.w); S.t = 0; S.x = P.z }, update(S, dt) { S.k = (S.k || 0) + dt; S.w.position.y = .03 + Math.sin(S.k * 1.3) * .004; if (Math.abs(P.z - S.x) > .85) { S.x = P.z; if (AC && P.z < 0) SFX.wet(1.1, 0) } S.t -= dt; if (S.t <= 0 && AC) { S.t = rnd(.5, 1.4); SFX.drip(.5, rnd(-.7, .7)) } } },
+  { id: 'flowers', name: '空き部屋208の前に、花が供えてある', tier: 2, fav: 1.3, setup() { const d = W.doors.find(d => d.num === 208) || W.doors[W.doors.length - 1], s = d.side < 0 ? 1 : -1, g = new THREE.Group(); g.position.set(d.x + s * .3, 0, d.z + .1); const v = new THREE.Mesh(new THREE.CylinderGeometry(.055, .04, .24, 20), MAT.white); v.position.y = .12; g.add(v); const st = new THREE.MeshLambertMaterial({ color: 0x3f6b3a }), fl = [new THREE.MeshLambertMaterial({ color: 0xf4f1e4, emissive: 0x3a3a34 }), new THREE.MeshLambertMaterial({ color: 0xe8c84a, emissive: 0x3a300c })]; for (let i = 0; i < 9; i++) { const a = i * 2.4, q = .04 + (i % 3) * .035, h = .42 + (i % 4) * .05, x = Math.cos(a) * q, z = Math.sin(a) * q, c = new THREE.Mesh(new THREE.CylinderGeometry(.005, .005, h - .15, 5), st); c.position.set(x * .7, .15 + (h - .15) / 2, z * .7); g.add(c); const f = new THREE.Mesh(new THREE.SphereGeometry(.046, 10, 8), fl[i % 3 ? 0 : 1]); f.scale.y = .62; f.position.set(x * 1.5, h, z * 1.5); g.add(f) } g.add(shadowBlob(0, 0, .3, .3, .6)); g.scale.setScalar(1.25); world.add(g) } },
+  { id: 'cocoa', name: '床に、湯気の立つココアの缶が置いてある', tier: 2, fav: 1.3, setup(S) { const V = vendParts(), z = -9.5, m = new THREE.Mesh(V.can, new THREE.MeshStandardMaterial({ map: V.lab(10), roughness: .35, metalness: .3, emissive: 0xffffff, emissiveMap: V.lab(10), emissiveIntensity: .12 })); m.userData.shared = true; m.scale.setScalar(1.7); m.position.set(0, 0, z); world.add(m); world.add(shadowBlob(0, z, .3, .3, .7)); S.p = [0, 1, 2, 3].map(i => { const q = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX.halo, color: 0xcfd6da, transparent: true, depthWrite: false, opacity: .2 })); world.add(q); return q }); S.z = z; S.t = 0 }, update(S, dt) { S.t += dt; S.p.forEach((q, i) => { const k = (S.t * .35 + i / 4) % 1; q.position.set(Math.sin(k * 5 + i) * .05, .25 + k * .55, S.z); q.scale.setScalar(.1 + k * .3); q.material.opacity = .22 * Math.sin(k * Math.PI) }) } },
+  { id: 'bell', name: '非常ベルが鳴り続けている', tier: 1, setup(S) { S.l = new VLight(0xff2a1a, 0, 9, 1.4); S.l.position.set(-HW + .5, 1.7, W.alarm.position.z); world.add(S.l); S.t = 0; S.k = 0 }, update(S, dt) { if (!P.entered) return; S.k += dt; const on = S.k % .9 < .45; S.l.intensity = on ? 7 : .4; W.alarmLamp.scale.setScalar(on ? 1.9 : 1); S.t -= dt; if (S.t <= 0 && AC) { S.t = .32; const s = spatial(-HW, W.alarm.position.z), v = .05 + .16 * s.vol, t = AC.currentTime; for (let i = 0; i < 6; i++) { tone(t + i * .053, .06, { f: 1870, vol: v * .6, pan: s.pan, wet: .5 }); tone(t + i * .053, .05, { f: 2790, vol: v * .35, pan: s.pan, wet: .5 }) } } } },
+  { id: 'blackout', name: '明かりが消え、目の前に誰かが立つ', tier: 1, fav: 1.2, girl: { absent: true }, setup(S) { S.at = rnd(-6, -11); S.s = 0; S.m = person('girl_hollow'); S.m.visible = false; world.add(S.m) }, update(S, dt) {
+    const all = v => W.lights.forEach(l => l.set(v)); if (S.s === 0) { if (P.z < S.at) { S.s = 1; S.t = 0; all(0); if (AC) SFX.gatan(.7, 0) } return } if (S.s > 3) return; S.t += dt;
+    if (S.s === 1 && S.t > 1.5) { S.s = 2; const z = clamp(P.z - Math.cos(P.yaw) * 2.1, -W.L + .4, -.4), x = clamp(P.x - Math.sin(P.yaw) * 2.1, -1.3, 1.3); S.m.position.set(x, 0, z); S.m.rotation.y = Math.atan2(P.x - x, P.z - z); S.m.visible = true; S.m.updateMatrixWorld(true); S.m.tick(.016, { jaw: .4 }); all(.55); if (AC) { SFX.sting(.8); SFX.crackle(0) } }
+    else if (S.s === 2) { S.m.tick(dt, { jaw: .5 }); if (S.t > 2.3) { S.s = 3; S.m.visible = false; all(0) } } else if (S.s === 3 && S.t > 3.1) { S.s = 4; all(.8); if (AC) SFX.crackle(0) } } },
+  { id: 'twin', name: '奥に、自分と同じ上着の誰かが立っている', tier: 1, fav: 1.4, danger: 'self', girl: { absent: true }, setup(S) { S.z = rnd(-12, -17); S.x = rnd(-.4, .4); S.m = person('saki_back'); S.m.position.set(S.x, 0, S.z); S.m.rotation.y = Math.PI; world.add(S.m); S.sh = shadowBlob(S.x, S.z, .6, .5, .6); world.add(S.sh); S.tt = touchable(S.x, S.z, .5, 'self') }, update(S, dt) { if (lunge(S, dt, { r: 3.6, v: 4.4, wind: .7, kind: 'self', look: 'saki_rush' })) return; S.m.updateMatrixWorld(true); S.m.tick(dt * .5, {}) } },
+  { id: 'g_saki', name: '歩いてくるのが、自分だった', tier: 1, fav: 1.4, girl: { v: 'girl_saki', nocan: true } },
   { id: 'v_whisper', name: '名前をささやかれる', tier: 2, need: 'v02', setup(S) { S.z = rnd(-5, -15); S.done = 0 }, update(S) { if (!S.done && P.z < S.z) { S.done = 1; playVoice('v02', { pan: pick([-.85, .85]), wet: .06, vol: 1.3 }) } } },
   { id: 'v_back', name: '「うしろ」とささやかれる', tier: 2, need: 'v03', setup(S) { S.z = rnd(-8, -17); S.done = 0 }, update(S) { if (!S.done && P.z < S.z) { S.done = 1; playVoice('v03', { pan: rnd(-.3, .3), wet: .05, vol: 1.3 }) } } },
   { id: 'v_cry', name: 'ドアの向こうで泣き声がする', tier: 1, need: 'v06', setup(S) { S.d = randDoor(d => d.z < -5); S.t = 0 }, update(S, dt) { S.t -= dt; if (S.t <= 0 && P.entered) { const s = spatial(S.d.x, S.d.z); playVoice('v06', { pan: s.pan, wet: .5, lp: 1500, vol: clamp(s.vol * 1.6, .15, 1) }); S.t = 9 } } },
@@ -1144,8 +1165,10 @@ function makeSnow(x, z, w, d, n) {
 /* ================= ゲームの進行 ================= */
 const G = { state: 'load', count: 0, an: null, first: true, final: false, fails: 0, deaths: 0, t0: 0, seen: new Set(), found: new Set(STORE.get('nk_found', [])), clears: STORE.get('nk_clears', 0), lastCount: 0, time: 0, marks: '', daily: null };
 let S = {}, shake = 0, fade = 1, fadeT = 0, fadeCol = '0,0,0', JS = { t: -1 }, tipT = 0, heartT = 0;
-function tip(s, sec = 4) { const e = $('tip'); e.textContent = s; e.style.opacity = s ? 1 : 0; tipT = sec }
-function activeAnoms() { return ANOM.filter(a => !a.need || (a.need[0] === 'v' ? VO[a.need] : IM[a.need])) }
+function tip(s, sec = 4) { const e = $('tip'); e.innerHTML = s; e.style.opacity = s ? 1 : 0; tipT = sec }
+/* 音だけの異変：音なしで遊ぶときと、全員共通の「今夜の二階」には出さない */
+const HEAR = new Set(['breath208', 'knock', 'phone', 'ceil_steps', 'g_steps', 'g_silent', 'v_whisper', 'v_back', 'v_cry', 'v_pa', 'v_laugh']);
+function activeAnoms() { return ANOM.filter(a => !((SET.mute || G.daily) && HEAR.has(a.id)) && (!a.need || (a.need[0] === 'v' ? VO[a.need] : IM[a.need])) ) }
 /* 今夜の二階：日付から決まる、全員共通の並び */
 const jst = () => new Date(Date.now() + 324e5).toISOString().slice(0, 10);
 G.rnd = Math.random;
@@ -1153,12 +1176,12 @@ function seedRnd() { if (!G.daily) { G.rnd = Math.random; return } let a = (+G.d
 const fmtT = t => { const m = t / 60 | 0, s = t - m * 60; return (m ? m + '分' : '') + (s < 10 && m ? '0' : '') + s.toFixed(1) + '秒' };
 function pickAnom() {
   const L = activeAnoms(); let pool = L.filter(a => !G.seen.has(a.id)); if (!pool.length) { G.seen.clear(); pool = L }
-  const c = G.daily ? Math.min(6, G.loops - 1) : G.count, w = a => a.tier === 1 ? (c < 2 ? 2.5 : c < 4 ? 1.2 : .7) : a.tier === 2 ? (c < 2 ? 1.3 : 2) : (c < 2 ? .5 : c < 4 ? 1.3 : 2.4);
+  const c = G.endless ? Math.min(6, G.total >> 1) : G.daily ? Math.min(6, G.loops - 1) : G.count, w = a => a.tier === 1 ? (c < 2 ? 2.5 : c < 4 ? 1.2 : .7) : a.tier === 2 ? (c < 2 ? 1.3 : 2) : (c < 2 ? .5 : c < 4 ? 1.3 : 2.4);
   const W_ = a => w(a) * (a.fav || 1); let s = 0; pool.forEach(a => s += W_(a)); let r = G.rnd() * s; for (const a of pool) { r -= W_(a); if (r <= 0) return a } return pool[0]
 }
 function newLoop(mode = 'start') {
   const h0 = mode === 'fwd' ? W.hallF : mode === 'back' ? W.hallB : null, hop = h0 && (([x, z]) => ({ x, z, phi: h0.userData.phi }))(h0.toLocal(P.x, P.z)), side = mode === 'back' ? -W.side : -1;
-  G.loops = (G.loops || 0) + 1; G.final = G.count >= GOAL; G.an = null; seedRnd(); if (G.count >= 3) loadEnd();
+  G.loops = (G.loops || 0) + 1; if (G.endless && G.count >= GOAL) { G.count = 0; G.lastCount = 0 } G.final = !G.endless && G.count >= GOAL; G.an = null; seedRnd(); if (G.count >= 3) loadEnd();
   if (!G.final && G.rnd() < .58) { G.an = pickAnom(); G.seen.add(G.an.id) }
   const an = G.an; const cfg = { L: 22, count: G.count, final: G.final, stairs: G.final, side, erased: G.count === 0 && G.lastCount > 0, fresh: G.count > 0 && mode !== 'start' }; if (an && an.cfg) an.cfg(cfg);
   buildWorld(cfg); S = {}; if (an && an.setup) an.setup(S); gatherLights();
@@ -1172,26 +1195,36 @@ function newLoop(mode = 'start') {
   ambOn(true, an && an.id === 'dim' ? .4 : 1); if (AC) droneG.gain.setTargetAtTime(G.final ? 0 : Math.min(.045, G.count * .006), AC.currentTime, 2);
   G.state = 'play'; if (mode === 'start') fadeT = 0;
   if (G.first) tip('異変があれば、引き返す。なければ、奥の角を曲がる。', 6);
+  else if (G.endless && mode !== 'start') tip(`${G.total}時間め`, 2.6);
   else if (G.count > 0 && mode !== 'start') tip(`午前${HRS[G.count]}時`, 2.6);
-  else if (G.count === 0 && G.lastCount > 0 && mode !== 'start') tip('巡回カードが、二十三時に戻された。', 3.2);
+  else if (G.count === 0 && G.lastCount > 0 && mode !== 'start') tip('巡回カードが、二十三時に戻された。' + (G.missed ? `<br><b>${G.missed}</b>` : ''), 5.5);
+  else if (G.count === 0 && G.missed && mode !== 'start') tip(`<b>${G.missed}</b><br>はじめから、やり直し。`, 5.5);
   if (G.final) { tip('午前六時。窓の外が、明るい。', 5); if (AC) setTimeout(() => SFX.chime(), 600); setTimeout(() => playVoice('v12', { wet: .15, vol: .9 }), 2500) }
   else if (G.count === 0 && G.lastCount > 0 && mode !== 'start') setTimeout(() => playVoice('v11', { wet: .15, vol: .9 }), 1800);
-  G.first = false;
+  G.first = false; if (G.letter) { const n = G.letter; G.letter = 0; setTimeout(() => { if (G.state === 'play') { tip(`小夜の手紙が、${n}通とどいた。<br>（異変ノートで読めます）`, 6); if (AC) SFX.pen() } }, 3200) }
 }
+/* 小夜の手紙：見つけた異変の数で一通ずつ届く */
+const LETTERS = [[10, 'さきへ\n今夜も当番なんだってね。さきは眠くなると、すぐ顔に出るから心配です。\n廊下は冷えるので、上着をわすれないこと。\n小夜'], [25, 'さきへ\n門限のあとに二人で食べたみかん、皮がまだ当番室の引き出しにあります。\n見つかったら、いっしょに叱られようね。\n小夜'], [45, 'さきへ\n集合写真、となりに並べてよかった。\nわたしのぶんも、さきが持っていて。わたしは、すぐなくすから。\n小夜'], [70, 'さきへ\n当番の夜は、ココアを持っていくね。熱いうちに。\n寝ていたら起こします。二人なら、朝まであっというまだよ。\n小夜'], [100, 'さきへ\n廊下が、ながい。いま、何時だろう。\nココアは、まだ、あたたかいよ。'], [0, 'さきへ\nずっと言えなかったけど、おこってないよ。\nあの晩、起こしに行けなくて、ごめんね。\n見回りは、もう、いいんだよ。\n小夜']];
+const letterAt = i => LETTERS[i][0] || ANOM.length; function lettersOpen() { const n = foundN(); return LETTERS.filter((_, i) => n >= letterAt(i)).length }
+function overScreen(head, msg) { $('overHead').textContent = head; $('overMsg').innerHTML = msg; show('over') }
+function endlessMsg(why) { const b = STORE.get('nk_endless', 0), rec = G.total > b; if (rec) STORE.set('nk_endless', G.total); return `<span style="font-size:2em;color:#fff">${G.total}時間</span>${rec ? '<br><span style="color:#e8b45a">自己最長！</span>' : `<br>最長　${b}時間`}<br><br>${why}` }
+function endlessOver() { G.state = 'trans'; fadeT = 1; if (AC) { SFX.smear(1, 0); SFX.sting(.5) } setTimeout(() => { G.state = 'over'; $('hud').classList.remove('show'); ambOn(false); overScreen('夜が、明けなくなった', endlessMsg(G.missed || '間違えた。')) }, 1500) }
 function judge(dir, viaStairs) {
   if (G.state !== 'play') return;
   if (G.final && dir === 'fwd' && viaStairs) { G.state = 'trans'; fadeT = 1; stepsDown(); setTimeout(ending, 1500); return }
   const ok = (dir === 'back') === (G.an != null); G.lastCount = G.count; if (!G.final) G.marks += ok ? 'o' : 'x';
+  G.missed = ok || SET.tell === false ? '' : G.an ? `見落とし：${G.an.name}` : '何も、おかしくはなかった。';
   if (G.final) { }
-  else if (ok) { G.count++; if (G.an) { G.found.add(G.an.id); STORE.set('nk_found', [...G.found]) } }
+  else if (!ok && G.endless) { G.fails++; if (viaStairs) stepsDown(); return endlessOver() }
+  else if (ok) { G.count++; G.total++; if (G.an) { { const a0 = lettersOpen(); G.found.add(G.an.id); const a1 = lettersOpen(); if (a1 > a0) G.letter = a1 } STORE.set('nk_found', [...G.found]) } }
   else { G.count = 0; G.fails++; if (Math.random() < .3) setTimeout(() => playVoice(dir === 'back' ? 'v07' : 'v04', { wet: .2, vol: .9, pan: rnd(-.4, .4) }), 2000) }
   if (viaStairs) { /* 偽の階段：降りた先は、また二階の入口 */
-    G.state = 'trans'; fadeT = 1; stepsDown(); setTimeout(() => { newLoop('start'); setTimeout(() => tip('……降りたはずなのに、また二階。', 4), 600) }, 1500); return
+    G.state = 'trans'; fadeT = 1; stepsDown(); setTimeout(() => { newLoop('start'); setTimeout(() => tip('……降りたはずなのに、また二階。' + (G.missed ? `<br><b>${G.missed}</b>` : ''), 5.5), 600) }, 1500); return
   }
   newLoop(dir)
 }
 function stepsDown() { if (AC) for (let i = 0; i < 5; i++) setTimeout(() => AC && SFX.step(.7 - i * .1, i % 2 ? .1 : -.1), 120 + i * 300) }
-const RUSH = { vend: 'girl_run', doll: 'girl_run', kid: 'kid', ryobo: 'ryobo_ghost', foot: 'crawl_rush', puddle: 'crawl_rush', hand: 'crawl_rush', box: 'crawl_rush', girl: 'girl_run', follow: 'girl_run', ceiling: 'hang_rush', hair: 'hang_rush', dark: 'tall_rush', shadow: 'tall_rush', knock: 'tall_rush', door: 'tall_rush', stain: 'girl_run', can: 'crawl_rush', tall: 'tall_rush', crawl: 'crawl_rush', hang: 'hang_rush', peek: 'girl_run' };
+const RUSH = { vend: 'girl_run', doll: 'girl_run', kid: 'kid', ryobo: 'ryobo_ghost', foot: 'crawl_rush', puddle: 'crawl_rush', hand: 'crawl_rush', box: 'crawl_rush', girl: 'girl_run', follow: 'girl_run', ceiling: 'hang_rush', hair: 'hang_rush', dark: 'tall_rush', shadow: 'tall_rush', knock: 'tall_rush', door: 'tall_rush', stain: 'girl_run', can: 'crawl_rush', tall: 'tall_rush', crawl: 'crawl_rush', hang: 'hang_rush', peek: 'girl_run', self: 'saki_rush' };
 let DA = null; /* 死亡の3D演出 */
 function die(kind) {
   if (G.state !== 'play') return; G.state = 'death'; G.deaths++; tip('', 0);
@@ -1218,15 +1251,16 @@ function updateDeath(dt) {
   if (t > .7 && !DA.hit) {
     DA.hit = 1; JS = { t: 0, msg: DA.msg }; if (AC) { SFX.scream(); SFX.sting(1); SFX.bang(.9) } try { navigator.vibrate && navigator.vibrate([90, 40, 200, 60, 400]) } catch (e) { }
     ambOn(false); setTimeout(() => playVoice('v05', { wet: .3 }), 1500);
-    setTimeout(() => { JS.t = -1; fade = 1; fadeT = 1; if (DA) { world.remove(DA.rm); DA.rm.skel.dispose() } DA = null; shake = 0; G.state = 'over'; $('hud').classList.remove('show'); $('overMsg').textContent = G.count ? `午前${HRS[G.count]}時まで進んでいた` : 'カードは二十三時のまま'; show('over') }, 4200)
+    setTimeout(() => { JS.t = -1; fade = 1; fadeT = 1; if (DA) { world.remove(DA.rm); DA.rm.skel.dispose() } DA = null; shake = 0; G.state = 'over'; $('hud').classList.remove('show'); const by = G.an && SET.tell !== false ? `異変：${G.an.name}` : ''; if (G.endless) overScreen('つかまった', endlessMsg(by)); else overScreen('見回り、失敗', (G.count ? `午前${HRS[G.count]}時まで進んでいた` : 'カードは二十三時のまま') + (by ? `<br>${by}` : '')) }, 4200)
   }
 }
 const SHARE_URL = 'https://orirarenai-nikai.github.io/';
 const foundN = () => ANOM.filter(a => G.found.has(a.id)).length;
 /* 見回りの記録を「一晩ごと」に分ける：o=判 x=破られた */
-function nights() { const R = ['']; for (const c of G.marks) { R[R.length - 1] += c; if (c === 'x') R.push('') } return R }
+function nights() { if (G.endless) return G.marks.match(/.{1,7}/g) || ['']; const R = ['']; for (const c of G.marks) { R[R.length - 1] += c; if (c === 'x') R.push('') } return R }
 function resultText(clear) {
   const N = nights().filter((q, i, a) => q || i < a.length - 1), rows = N.slice(-3).map(q => q.replace(/o/g, '🟩').replace(/x/g, '🟥')).join('\n');
+  if (G.endless) return `『降りられない二階』終わらない夜\n${G.total}時間、耐えた。\n${rows ? rows + '\n' : ''}🔎 異変 ${foundN()}/${ANOM.length}（${rankOf(foundN(), ANOM.length)}）\n#降りられない二階 #異変探し\n${SHARE_URL}`;
   return `${G.daily ? `『降りられない二階』今夜の二階 ${G.daily.slice(5).replace('-', '/')}` : '『降りられない二階』'}\n${clear ? `${G.perfect ? '一度も戻されずに、' : N.length > 1 ? `${N.length}度目の夜に、` : ''}朝を迎えた。\n⏱ ${fmtT(G.time)}` : `${G.count ? `午前${HRS[G.count]}時` : '二十三時'}の廊下で、つかまった。`}\n${rows ? rows + '\n' : ''}🔎 異変 ${foundN()}/${ANOM.length}（${rankOf(foundN(), ANOM.length)}）\n#降りられない二階 #異変探し\n${SHARE_URL}`
 }
 async function shareCard(clear) {
@@ -1235,16 +1269,17 @@ async function shareCard(clear) {
   if (bg) { const H = 760, k = Math.max(w / bg.width, H / bg.height); g.save(); g.beginPath(); g.rect(0, 0, w, H); g.clip(); g.filter = clear ? 'brightness(1.05)' : 'brightness(.8)'; g.drawImage(bg, (w - bg.width * k) / 2, (H - bg.height * k) / 2, bg.width * k, bg.height * k); g.restore(); g.filter = 'none' }
   let q = g.createLinearGradient(0, 0, 0, 760); q.addColorStop(0, 'rgba(0,0,0,.72)'); q.addColorStop(.38, 'rgba(0,0,0,.28)'); q.addColorStop(1, '#050706'); g.fillStyle = q; g.fillRect(0, 0, w, 762);
   const T = (s, x, y, f, col, al = 'left', mw) => { let m = /(\d+)px/.exec(f), z = +m[1]; g.font = f; while (mw && g.measureText(s).width > mw && z > 12) { z -= 2; g.font = f.replace(m[0], z + 'px') } g.textAlign = al; g.textBaseline = 'middle'; g.fillStyle = col; g.fillText(s, x, y) }, sh = (b, c2 = '#000') => { g.shadowBlur = b; g.shadowColor = c2 };
-  sh(24); T('降りられない二階', w / 2, 112, `900 104px ${MINCHO}`, '#f2ede2', 'center', 1080); T(G.daily ? `今夜の二階　${+G.daily.slice(5, 7)}月${+G.daily.slice(8)}日` : '霜見坂女子学生寮　夜間当番', w / 2, 200, `700 34px ${MINCHO}`, G.daily ? '#ff9a86' : '#c9c1ac', 'center');
+  sh(24); T('降りられない二階', w / 2, 112, `900 104px ${MINCHO}`, '#f2ede2', 'center', 1080); T(G.endless ? '終わらない夜' : G.daily ? `今夜の二階　${+G.daily.slice(5, 7)}月${+G.daily.slice(8)}日` : '霜見坂女子学生寮　夜間当番', w / 2, 200, `700 34px ${MINCHO}`, G.daily ? '#ff9a86' : '#c9c1ac', 'center');
   const N = nights().filter((r, i, a) => r || i < a.length - 1), n = N.length;
-  if (clear) { T(G.perfect ? '一度も戻されずに、朝を迎えた。' : n > 1 ? `${n}度目の夜に、朝を迎えた。` : '朝を迎えた。', w / 2, 318, `700 46px ${MINCHO}`, '#fff', 'center', 1080); T(fmtT(G.time), w / 2, 432, `900 148px ${GOTH}`, G.perfect ? '#ffe2a0' : '#fff', 'center', 1080) }
+  if (G.endless) { T('朝の来ない夜に', w / 2, 318, `700 46px ${MINCHO}`, '#fff', 'center'); T(`${G.total}時間`, w / 2, 432, `900 148px ${GOTH}`, '#ffb09c', 'center', 1080) }
+  else if (clear) { T(G.perfect ? '一度も戻されずに、朝を迎えた。' : n > 1 ? `${n}度目の夜に、朝を迎えた。` : '朝を迎えた。', w / 2, 318, `700 46px ${MINCHO}`, '#fff', 'center', 1080); T(fmtT(G.time), w / 2, 432, `900 148px ${GOTH}`, G.perfect ? '#ffe2a0' : '#fff', 'center', 1080) }
   else { T(`${G.count ? `午前${HRS[G.count]}時` : '二十三時'}の廊下で`, w / 2, 326, `700 50px ${MINCHO}`, '#fff', 'center'); T('つかまった', w / 2, 432, `900 136px ${MINCHO}`, '#e2392b', 'center') } sh(0);
   /* 巡回カード */
   g.save(); g.translate(w / 2, 752); g.rotate(-.022); const cw = 1040, ch = 420; sh(46, 'rgba(0,0,0,.95)'); g.fillStyle = '#d9cda9'; g.fillRect(-cw / 2, -ch / 2, cw, ch); sh(0); g.save(); g.beginPath(); g.rect(-cw / 2, -ch / 2, cw, ch); g.clip();
   for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${i % 2 ? '90,66,30' : '255,250,230'},${rn(i) * .1})`; g.fillRect((rn(i + 90) - .5) * cw, (rn(i + 190) - .5) * ch, 1 + rn(i) * 26, 2) } q = g.createRadialGradient(0, 0, 200, 0, 0, 640); q.addColorStop(0, 'rgba(90,50,15,0)'); q.addColorStop(1, 'rgba(90,50,15,.42)'); g.fillStyle = q; g.fillRect(-cw / 2, -ch / 2, cw, ch); g.restore();
   const ink = '#14202c', X0 = -cw / 2 + 34, Y0 = -ch / 2; T('夜間巡回カード', X0, Y0 + 48, `900 42px ${GOTH}`, ink); T('当番　本城さき', cw / 2 - 34, Y0 + 50, `900 32px ${GOTH}`, ink, 'right'); g.fillStyle = ink; g.fillRect(X0, Y0 + 80, cw - 68, 4);
   const lab = 150, gw = (cw - 68 - lab) / 7, show = N.slice(-3), more = n - show.length, rh = 86; for (let i = 0; i < 7; i++) T(HRS[i + 1] + '時', X0 + lab + gw * (i + .5), Y0 + 108, `900 28px ${GOTH}`, ink, 'center');
-  g.strokeStyle = ink; g.lineWidth = 2.5; for (let k = 0; k < 3; k++) { const y = Y0 + 132 + k * rh, r = show[k]; g.strokeRect(X0, y, cw - 68, rh); for (let i = 0; i < 7; i++) { g.beginPath(); g.moveTo(X0 + lab + gw * i, y); g.lineTo(X0 + lab + gw * i, y + rh); g.stroke() } if (r === undefined) continue; T(`${more + k + 1}夜目`, X0 + lab / 2, y + rh / 2, `900 32px ${GOTH}`, ink, 'center', lab - 14);
+  g.strokeStyle = ink; g.lineWidth = 2.5; for (let k = 0; k < 3; k++) { const y = Y0 + 132 + k * rh, r = show[k]; g.strokeRect(X0, y, cw - 68, rh); for (let i = 0; i < 7; i++) { g.beginPath(); g.moveTo(X0 + lab + gw * i, y); g.lineTo(X0 + lab + gw * i, y + rh); g.stroke() } if (r === undefined) continue; T(G.endless ? `${more + k + 1}日目` : `${more + k + 1}夜目`, X0 + lab / 2, y + rh / 2, `900 32px ${GOTH}`, ink, 'center', lab - 14);
     [...r].forEach((m, i) => { if (i > 6) return; const x = X0 + lab + gw * (i + .5), cy = y + rh / 2; g.save(); g.translate(x + (rn(i + k * 9) - .5) * 8, cy + (rn(i + k * 9 + 5) - .5) * 6); g.rotate((rn(i + k * 9 + 3) - .5) * .5); if (m === 'o') { g.strokeStyle = g.fillStyle = '#4a2596'; g.lineWidth = 5; g.beginPath(); g.arc(0, 0, 34, 0, 7); g.stroke(); g.lineWidth = 2; g.beginPath(); g.arc(0, 0, 27, 0, 7); g.stroke(); T('済', 0, 2, `900 34px ${MINCHO}`, '#4a2596', 'center') } else { g.strokeStyle = '#a3130b'; g.lineWidth = 10; g.lineCap = 'round'; for (const s of [-1, 1]) { g.beginPath(); g.moveTo(-26, -24 * s); g.quadraticCurveTo(4, 4, 27, 25 * s); g.stroke() } } g.restore() });
     if (r.endsWith('x') && r.length < 7) { const x = X0 + lab + gw * r.length; g.save(); g.translate(x + 16, y + rh / 2); g.rotate(-.03); T('はじめから', 0, 2, `900 38px ${MINCHO}`, 'rgba(140,12,6,.92)', 'left', gw * (7 - r.length) - 22); g.restore() } }
   g.restore();
@@ -1347,9 +1382,9 @@ document.addEventListener('gesturestart', e => e.preventDefault()); document.add
 /* ゲームパッド */
 let padB = 0; function pollPad(dt) { IN.px = IN.py = 0; IN.prun = false; const p = navigator.getGamepads && [...navigator.getGamepads()].find(p => p && p.connected); if (!p) return; const d = v => Math.abs(v) < .14 ? 0 : v; IN.px = d(p.axes[0] || 0); IN.py = -d(p.axes[1] || 0); IN.ty -= d(p.axes[2] || 0) * dt * 3 * SET.sens; IN.tp -= d(p.axes[3] || 0) * dt * 2 * SET.sens * (SET.inv ? -1 : 1); IN.prun = !!(p.buttons[7] && p.buttons[7].pressed || p.buttons[0] && p.buttons[0].pressed); const b = !!(p.buttons[1] && p.buttons[1].pressed); if (b && !padB) doTurn(); padB = b }
 /* 設定 */
-function applySet() { STORE.set('nk_set', SET); document.body.classList.toggle('lefty', SET.left); if (AC) master.gain.setTargetAtTime(.9 * SET.vol, AC.currentTime, .05) }
-let setFrom = 'play'; function openSet() { setFrom = G.state; if (G.state === 'play') { G.state = 'pause'; $('hud').classList.remove('show') } clr(); IN.ty = IN.tp = 0; if (document.pointerLockElement) document.exitPointerLock(); $('sSens').value = SET.sens; $('sVol').value = SET.vol; $('sBob').value = SET.bob; $('sPush').checked = SET.push; $('sLeft').checked = SET.left; $('sInv').checked = SET.inv; $('bQuit').style.display = setFrom === 'play' ? '' : 'none'; show('set') }
-for (const [i, k] of [['sSens', 'sens'], ['sVol', 'vol'], ['sBob', 'bob']]) $(i).addEventListener('input', e => { SET[k] = +e.target.value; applySet() }); for (const [i, k] of [['sPush', 'push'], ['sLeft', 'left'], ['sInv', 'inv']]) $(i).addEventListener('change', e => { SET[k] = e.target.checked; applySet() });
+function applySet() { STORE.set('nk_set', SET); document.body.classList.toggle('lefty', SET.left); if (AC) master.gain.setTargetAtTime(SET.mute ? 0 : .9 * SET.vol, AC.currentTime, .05) }
+let setFrom = 'play'; function openSet() { setFrom = G.state; if (G.state === 'play') { G.state = 'pause'; $('hud').classList.remove('show') } clr(); IN.ty = IN.tp = 0; if (document.pointerLockElement) document.exitPointerLock(); $('sSens').value = SET.sens; $('sTell').checked = SET.tell !== false; $('sMute').checked = !!SET.mute; $('sVol').value = SET.vol; $('sBob').value = SET.bob; $('sPush').checked = SET.push; $('sLeft').checked = SET.left; $('sInv').checked = SET.inv; $('bQuit').style.display = setFrom === 'play' ? '' : 'none'; show('set') }
+for (const [i, k] of [['sSens', 'sens'], ['sVol', 'vol'], ['sBob', 'bob']]) $(i).addEventListener('input', e => { SET[k] = +e.target.value; applySet() }); for (const [i, k] of [['sPush', 'push'], ['sLeft', 'left'], ['sInv', 'inv'], ['sTell', 'tell'], ['sMute', 'mute']]) $(i).addEventListener('change', e => { SET[k] = e.target.checked; applySet() });
 $('gear').addEventListener('click', () => { if (G.state === 'play') openSet() }); $('bSet').onclick = () => openSet(); $('bResume').onclick = () => { if (setFrom === 'play') { show(null); G.state = 'play'; $('hud').classList.add('show') } else show('title') }; $('bQuit').onclick = () => toTitle();
 document.addEventListener('visibilitychange', () => { if (document.hidden && G.state === 'play') openSet() }); applySet();
 
@@ -1510,7 +1545,7 @@ let musicT = null;
 function titleMusic(on) { if (musicT) { clearInterval(musicT); musicT = null } if (!on || !AC) return; const mel = [76, 72, 74, 67, 0, 69, 72, 71, 64, 0, 76, 79, 77, 74, 0, 72, 71, 69, 0, 0]; let i = 0; const play = () => { const n = mel[i % mel.length]; i++; if (!n) return; const f = 440 * Math.pow(2, (n - 69) / 12), t = AC.currentTime; tone(t, 1.6, { f, vol: .05, a: .002, wet: .7 }); tone(t, .9, { f: f * 2.01, vol: .012, a: .002, wet: .7 }) }; play(); musicT = setInterval(play, 520) }
 function titleScene() { buildWorld({ L: 22, count: 0, side: -1 }); world.add(GIRL.mesh); setGirl('girl_stare', 1.6); GIRL.mesh.position.set(.1, 0, -15); gatherLights(); P.x = .15; P.z = 1.0; P.yaw = 0; P.pitch = .02; P.bob = 0 }
 function toTitle() { titleScene(); G.state = 'title'; if (IM.title) { $('title').style.background = `#000 url(${IM.title.src}) center/cover no-repeat` } show('title'); $('hud').classList.remove('show'); ambOn(false); titleMusic(true); fade = 0; fadeT = 0; fadeCol = '0,0,0'; const L = ANOM; $('bNote').textContent = `異変ノート ${L.filter(a => G.found.has(a.id)).length}/${ANOM.length}`;
-  const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `最速クリア　<b>${fmtT(b)}</b>` : '', d ? `今夜の最速　<b>${fmtT(d)}</b>` : '', STORE.get('nk_true', 0) ? '真・結末　到達' : ''].filter(Boolean).join('<i>／</i>'); const open = dayOpen(); $('bDaily').classList.toggle('lock', !open); $('bDaily').querySelector('small').innerHTML = open ? `${jst().slice(5).replace('-', '/')}　全員おなじ廊下で最速をめざす` : '🔒 一度、朝を迎えた人だけが入れます' }
+  const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `最速クリア　<b>${fmtT(b)}</b>` : '', d ? `今夜の最速　<b>${fmtT(d)}</b>` : '', STORE.get('nk_true', 0) ? '真・結末　到達' : ''].filter(Boolean).join('<i>／</i>'); const open = dayOpen(); $('bDaily').classList.toggle('lock', !open); $('bDaily').querySelector('small').innerHTML = open ? `${jst().slice(5).replace('-', '/')}　全員おなじ廊下` : '🔒 一度クリアで解放'; const eb = STORE.get('nk_endless', 0); $('bEndless').classList.toggle('lock', !open); $('bEndless').querySelector('small').innerHTML = open ? (eb ? `最長　${eb}時間` : '間違えるまで続く') : '🔒 一度クリアで解放' }
 const dayOpen = () => G.clears > 0 || STORE.get('nk_best', 0) > 0;
 $('bStart').onclick = () => {
   initAudio(); titleMusic(false); show('story'); G.state = 'story'; storyRun('story', [
@@ -1519,15 +1554,17 @@ $('bStart').onclick = () => {
     ['story3', ['二十三時の見回りを終えて、階段へ向かった。', '――角を曲がると、さっきと同じ廊下だった。', '引き返しても、同じ廊下。', '何度見ても、時刻は二十三時のまま。']],
     ['story4', ['廊下の壁に、夜間巡回カード。当番の欄には、わたしの名前。', 'その裏に、古いメモが一枚、はさまっていた。']]], () => { show('memo'); if (AC) SFX.pen() })
 };
-function startRun(daily) { show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5) }
-$('bGo').onclick = () => startRun();
+function startRun(daily, endless) { G.endless = !!endless; G.total = 0; G.letter = 0; G.missed = ''; show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5); if (endless) tip('朝の来ない夜。間違えるまで、何時間でも。', 5) }
+const goSound = m => { SET.mute = m; try { if (navigator.audioSession) navigator.audioSession.type = m ? 'ambient' : 'playback' } catch (e) { } initAudio(); applySet(); startRun() };
+$('bGo').onclick = () => goSound(false); $('bGoMute').onclick = () => goSound(true);
+$('bEndless').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bEndless'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); startRun(null, true) };
 $('bDaily').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bDaily'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); const t = $('bDaily').firstChild, o = t.textContent; t.textContent = '準備中……'; try { await Promise.all([VP, PHP]) } catch (e) { } t.textContent = o; startRun(jst()) };
 $('bSkip').onclick = () => { storyRun.stop && storyRun.stop(); show('memo') };
 $('bHow').onclick = () => { initAudio(); show('how') }; $('bHowClose').onclick = () => show('title');
 $('bShare').onclick = () => share(true); $('bOverShare').onclick = () => share(false);
-$('bNote').onclick = () => { const L = ANOM; $('noteCnt').textContent = `見つけた異変 ${L.filter(a => G.found.has(a.id)).length} / ${ANOM.length}　　${rankOf(L.filter(a => G.found.has(a.id)).length, ANOM.length)}　　脱出 ${G.clears}回`; $('noteList').innerHTML = L.map(a => G.found.has(a.id) ? `<li>${a.name}</li>` : '<li class="no">？？？</li>').join(''); show('note') };
+$('bNote').onclick = () => { const L = ANOM; $('noteCnt').textContent = `見つけた異変 ${L.filter(a => G.found.has(a.id)).length} / ${ANOM.length}　　${rankOf(L.filter(a => G.found.has(a.id)).length, ANOM.length)}　　脱出 ${G.clears}回`; $('letters').innerHTML = LETTERS.map((q, i) => foundN() >= letterAt(i) ? `<div class="lt">${q[1].replace(/\n/g, '<br>')}</div>` : i === lettersOpen() ? `<div class="lt no">小夜の手紙　あと${letterAt(i) - foundN()}種で届く</div>` : '').join(''); $('noteList').innerHTML = L.map(a => G.found.has(a.id) ? `<li>${a.name}</li>` : '<li class="no">？？？</li>').join(''); show('note') };
 $('bNoteClose').onclick = () => show('title');
-$('bRetry').onclick = () => { show(null); $('hud').classList.add('show'); G.lastCount = G.count; G.count = 0; G.first = false; G.f0 = G.fails + G.deaths; G.time = 0; G.marks = ''; if (G.daily) { G.loops = 0; G.seen.clear() } fade = 1; newLoop('start'); ambOn(true) };
+$('bRetry').onclick = () => { if (G.endless) return startRun(null, true); show(null); $('hud').classList.add('show'); G.lastCount = G.count; G.count = 0; G.first = false; G.f0 = G.fails + G.deaths; G.time = 0; G.marks = ''; if (G.daily) { G.loops = 0; G.seen.clear() } fade = 1; newLoop('start'); ambOn(true) };
 $('bOverTitle').onclick = () => toTitle();
 $('bEnd').onclick = () => { $('endBtns').style.display = 'none'; $('endStat').textContent = ''; toTitle() };
 

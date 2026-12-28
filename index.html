@@ -34,13 +34,15 @@ html,body{margin:0;height:100%;background:#000;color:#ddd;overflow:hidden;
 #best{font-size:13px;letter-spacing:.1em;color:#b7a67a;min-height:1.5em;margin-bottom:.4em}#best b{color:#f0dfae;font-weight:600}#best i{color:#555;font-style:normal;margin:0 .6em}
 .mbtn.day{border-color:#7a2a22;padding:9px 18px;color:#f0d9d2}.mbtn.day small{display:block;font-size:10.5px;letter-spacing:.06em;color:#b08a82;margin-top:3px}
 .mbtn.day.lock{border-color:#3a3230;color:#8d8380}.mbtn.day.lock small{color:#857772}.mbtn.nope{animation:nope .35s}@keyframes nope{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.duo{display:flex;gap:10px;justify-content:center}.duo .mbtn{min-width:0!important;flex:1;padding:9px 8px!important;letter-spacing:.06em;white-space:nowrap}.duo .mbtn small{white-space:nowrap;letter-spacing:0}#tip b{color:#ffb09c;font-weight:600}
+#letters{width:min(600px,98%);margin:0 auto 14px}.lt{background:#d9cda9;color:#241a10;padding:14px 18px;margin:0 0 8px;font-size:15px;line-height:1.9;text-align:left;border-radius:2px;box-shadow:0 2px 10px #000}.lt.no{background:none;box-shadow:none;border:1px dashed #5a4b34;color:#a8946a;text-align:center;font-size:13px;padding:9px}
 .row{display:flex;gap:8px;justify-content:center}.row .mbtn{min-width:0;margin:4px 0;padding:11px 14px;letter-spacing:.1em;font-size:13px;white-space:nowrap;color:#b5b5b5;border-color:#444}
 #end::before{content:'';position:absolute;inset:0;background:#000;opacity:0;transition:opacity 1.5s;z-index:1;pointer-events:none}#end.dim::before{opacity:.62}#endBtns{display:none;gap:12px;margin-top:18px;position:relative;z-index:2;flex-wrap:wrap;justify-content:center}#endBtns .mbtn{min-width:180px;margin:0}
 #bSkip{position:absolute;right:calc(16px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));z-index:3;background:rgba(0,0,0,.4);border:1px solid #555;color:#ccc;font:inherit;font-size:13px;padding:9px 14px;border-radius:20px}
 #how{background:rgba(0,0,0,.92);padding:3vh 5%}#how h2{letter-spacing:.3em;font-weight:500;margin:0 0 .5em}.hb{overflow-y:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;max-width:680px;width:100%;text-align:left;font-size:14.5px;line-height:1.75;color:#cfcfcf}.hb b{color:#f0dfae;font-weight:600}.goal{text-align:center;font-size:16px;margin:.2em 0 .9em}.hc{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hc section{border:1px solid #333;border-radius:8px;padding:10px;text-align:center;background:#0b0d0c}.hc h3{margin:.2em 0 0;font-size:16px;font-weight:600}.hc p{margin:.1em 0 0}.hc svg{width:100%;max-width:220px}
 .w{fill:none;stroke:#5a625d;stroke-width:2}.g{fill:none;stroke:#5fbf87;stroke-width:3;stroke-dasharray:6 5}.gf{fill:#5fbf87}.r{fill:none;stroke:#d9574a;stroke-width:3;stroke-dasharray:6 5}.rf{fill:#d9574a}.p{fill:#e8e4da}.x{fill:#3a0f0c;stroke:#d9574a;stroke-width:2}.q{fill:#ff9c8f;font-size:16px;text-anchor:middle}.hb ul{padding-left:1.3em;margin:.9em 0}.hb table{border-collapse:collapse;width:100%;font-size:13.5px}.hb th,.hb td{border-bottom:1px solid #2a2a2a;padding:5px 8px;font-weight:400}.hb th{color:#8d8d8d}.tipz{color:#a9a9a9;font-size:13.5px}
 @media (max-height:660px) and (orientation:portrait){#title .lead{margin-bottom:.5em;line-height:1.7}#title h1{font-size:34px;letter-spacing:.08em}#title .foot{font-size:9px;line-height:1.5;bottom:1.5%}#title .in{margin-bottom:46px}}
-@media (min-width:760px) and (min-height:661px){#title .lead{font-size:18px}#title .sub{font-size:15px}.mbtn{font-size:20px;min-width:300px}.mbtn.dim{font-size:16px}.mbtn.day small{font-size:13px}.row .mbtn{font-size:16px;padding:13px 20px}#best{font-size:16px}#title .foot{font-size:12.5px}#shr .mbtn{font-size:18px;padding:14px 24px}.paper{font-size:18px;width:min(92%,600px)}.hb{font-size:17px;max-width:820px}#story .txt,#end .txt{font-size:22px}#end .txt{max-width:820px}#end .stat{font-size:16px}#tip{font-size:18px}#ctl{font-size:17px!important}body:not(.kb) #turn{width:92px;height:92px;font-size:16px;bottom:calc(56px + env(safe-area-inset-bottom))}body:not(.kb) #run{width:84px;height:84px;font-size:16px;right:calc(126px + env(safe-area-inset-right));bottom:calc(40px + env(safe-area-inset-bottom))}#set label{font-size:18px}#note li{font-size:15px}}
+@media (min-width:760px) and (min-height:661px){#title .in{margin-bottom:84px}#title .foot{bottom:2%}#title .lead{font-size:18px}#title .sub{font-size:15px}.mbtn{font-size:20px;min-width:300px}.mbtn.dim{font-size:16px}.mbtn.day small{font-size:13px}.row .mbtn{font-size:16px;padding:13px 20px}#best{font-size:16px}#title .foot{font-size:12.5px}#shr .mbtn{font-size:18px;padding:14px 24px}.paper{font-size:18px;width:min(92%,600px)}.hb{font-size:17px;max-width:820px}#story .txt,#end .txt{font-size:22px}#end .txt{max-width:820px}#end .stat{font-size:16px}#tip{font-size:18px}#ctl{font-size:17px!important}body:not(.kb) #turn{width:92px;height:92px;font-size:16px;bottom:calc(56px + env(safe-area-inset-bottom))}body:not(.kb) #run{width:84px;height:84px;font-size:16px;right:calc(126px + env(safe-area-inset-right));bottom:calc(40px + env(safe-area-inset-bottom))}#set label{font-size:18px}#note li{font-size:15px}}
 @media (max-height:660px) and (orientation:landscape){#title .sub{display:none}#title .lead{margin-bottom:.3em;line-height:1.55}#title h1{font-size:38px}.mbtn{padding:8px 16px;margin:5px auto}.main{display:flex;gap:12px;justify-content:center;align-items:stretch}.main .mbtn{margin:0}.row{margin-top:8px}#title .in{margin-bottom:40px}#title .foot{font-size:9px;line-height:1.5;bottom:1.5%}.hb{font-size:13px}#how{padding:1.5vh 5%}#how h2{font-size:17px}.hc svg{max-width:130px}}
 #story{background:#000;justify-content:flex-end;padding-bottom:9vh;overflow:hidden}
 .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.4s}.bg.on{opacity:1}.bg.mv{animation:kb 16s ease-out forwards}@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.11)}}
@@ -52,7 +54,7 @@ html,body{margin:0;height:100%;background:#000;color:#ddd;overflow:hidden;
 #joy{transition:opacity .25s;opacity:.55}#joy.act{opacity:1}#joy.push{border-color:rgba(255,226,160,.8)}
 body.lefty #joy{left:auto;right:calc(18px + env(safe-area-inset-right))}body.lefty #turn{right:auto;left:calc(18px + env(safe-area-inset-left))}body.lefty #run{right:auto;left:calc(104px + env(safe-area-inset-left))}
 #story .txt{text-shadow:0 1px 8px #000,0 0 3px #000;max-width:720px;font-size:clamp(14px,3.6vw,19px);line-height:2.2;color:#eee;white-space:pre-line;min-height:8.8em}
-#memo{background:rgba(0,0,0,.85)}
+#memo .duo .mbtn{font-size:15px;letter-spacing:0}#memo{background:rgba(0,0,0,.85)}
 .paper{background:#e6e0d1;color:#2a2622;width:min(92%,480px);padding:22px 24px 18px;text-align:left;box-shadow:0 8px 40px #000;
  transform:rotate(-1.4deg);font-size:clamp(13px,3.3vw,16px);line-height:1.9;font-family:"Klee One","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif}
 .paper h3{margin:0 0 .5em;font-size:1.1em;letter-spacing:.12em;border-bottom:1px solid #9b9384;padding-bottom:.3em}
@@ -105,7 +107,7 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
   <div class="lead">曲がっても、曲がっても、同じ廊下。<br>七回見回るまで、朝は来ない。</div>
   <div id="best"></div>
   <div class="main"><button class="mbtn" id="bStart">はじめる</button>
-  <button class="mbtn day" id="bDaily"><span>今夜の二階</span><small></small></button></div>
+  <div class="duo"><button class="mbtn day" id="bDaily"><span>今夜の二階</span><small></small></button><button class="mbtn day" id="bEndless"><span>終わらない夜</span><small></small></button></div></div>
   <div class="row"><button class="mbtn dim" id="bHow">遊び方</button><button class="mbtn dim" id="bNote">異変ノート</button><button class="mbtn dim" id="bSet">設定</button></div>
  </div>
  <div class="foot">ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）</div>
@@ -125,10 +127,10 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
   </ol>
   <div class="sig">前の夜間当番より</div>
  </div>
- <button class="mbtn" id="bGo" style="margin-top:24px">廊下へ</button>
+ <div class="duo" style="margin-top:14px;width:min(92%,520px)"><button class="mbtn" id="bGo">🔊 音ありで始める</button><button class="mbtn dim" id="bGoMute">🔇 音なしで始める</button></div>
 </div>
-<div id="note" class="scr"><h2>異変ノート</h2><div class="cnt" id="noteCnt"></div><ul id="noteList"></ul><button class="mbtn" id="bNoteClose">もどる</button></div>
-<div id="over" class="scr"><div class="txt" style="font-size:22px;letter-spacing:.3em">見回り、失敗</div><div class="stat" id="overMsg"></div><button class="mbtn" id="bRetry" style="margin-top:24px">リトライ</button><button class="mbtn" id="bOverTitle" style="margin-top:12px">タイトルへ</button><button class="mbtn dim" id="bOverShare">結果をシェア</button></div>
+<div id="note" class="scr"><h2>異変ノート</h2><div class="cnt" id="noteCnt"></div><div id="letters"></div><ul id="noteList"></ul><button class="mbtn" id="bNoteClose">もどる</button></div>
+<div id="over" class="scr"><div class="txt" id="overHead" style="font-size:22px;letter-spacing:.2em">見回り、失敗</div><div class="stat" id="overMsg"></div><button class="mbtn" id="bRetry" style="margin-top:24px">リトライ</button><button class="mbtn" id="bOverTitle" style="margin-top:12px">タイトルへ</button><button class="mbtn dim" id="bOverShare">結果をシェア</button></div>
 <div id="end" class="scr"><div class="txt" id="endTxt"></div><div class="stat" id="endStat"></div><div id="endBtns"><button class="mbtn" id="bShare">結果をシェア</button><button class="mbtn" id="bEnd">タイトルへ</button></div></div>
 <div id="how" class="scr"><h2>遊び方</h2><div class="hb">
  <p class="goal">いつもと<b>違うところ＝異変</b>を見つけて、<b>朝の六時</b>まで二階を見回る。</p>
@@ -136,7 +138,7 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
  <section><svg viewBox="0 0 200 96"><path d="M10 40H190M10 84H190" class="w"/><circle cx="150" cy="62" r="13" class="x"/><text x="150" y="68" class="q">？</text><path d="M118 72C92 86 66 82 44 64" class="r"/><path d="M50 58l-12 0 6 11z" class="rf"/><circle cx="122" cy="66" r="6" class="p"/></svg><h3>異変がある</h3><p>すぐに<b>引き返す</b></p></section></div>
  <ul><li>正しければ、巡回カードに<b>判がひとつ</b>。一時間進む。</li><li>間違えると、カードは破られ、<b>二十三時</b>からやり直し（破れたカードは異変ではない）。</li><li>判が七つそろい、<b>朝の六時</b>になれば帰れる。</li><li>襲ってくる異変は<b>速い</b>。遠くで気づいて、すぐ走って引き返す。</li><li>すれ違う208号室の子は、ふだんから廊下にいる。<b>様子が違えば異変</b>。</li></ul>
  <table><tr><th></th><th>スマホ・タブレット</th><th>パソコン</th></tr><tr><td>移動</td><td>左側をなぞる</td><td>W A S D</td></tr><tr><td>見回す</td><td>右側をなぞる</td><td>マウス・← →</td></tr><tr><td>走る</td><td>大きく倒す／「走る」</td><td>Shift</td></tr><tr><td>振り返る</td><td>「振り返る」</td><td>Q</td></tr><tr><td>設定</td><td>右上の ≡</td><td>P</td></tr></table>
- <p class="tipz"><b>今夜の二階</b>は、毎日0時に変わる日替わり。<b>一度クリアすると</b>入れるようになります。全員が同じ順番の異変に挑みます。<br>一度も戻されずに朝を迎えると……。<br>最速タイムと異変ノートは、この端末のブラウザに自動で残ります。</p></div><button class="mbtn" id="bHowClose">もどる</button></div>
+ <p class="tipz"><b>今夜の二階</b>は、毎日0時に変わる日替わり。<b>一度クリアすると</b>入れるようになります。全員が同じ順番の異変に挑みます。<br><b>終わらない夜</b>は、一度でも間違えるまで続く耐久戦。これも、クリアすると入れます。<br>異変を集めると、異変ノートに<b>小夜の手紙</b>が届きます。<br>一度も戻されずに朝を迎えると……。<br>最速タイムと異変ノートは、この端末のブラウザに自動で残ります。</p></div><button class="mbtn" id="bHowClose">もどる</button></div>
 <div id="shr" class="scr"><img id="shrImg" alt="見回りの結果"><div class="side"><div id="shrMsg"></div><div class="bt"><button class="mbtn" id="shrGo">画像つきでシェア</button><button class="mbtn" id="shrX">Xに投稿</button><button class="mbtn" id="shrSave">画像を保存</button><button class="mbtn dim" id="shrClose">とじる</button></div></div></div>
 <div id="set" class="scr"><h2>設定</h2>
  <label>見回す速さ<input type="range" id="sSens" min="0.4" max="2.4" step="0.1"></label>
@@ -145,9 +147,11 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
  <label>大きく倒すと走る<input type="checkbox" id="sPush"></label>
  <label>移動を右側・ボタンを左側にする<input type="checkbox" id="sLeft"></label>
  <label>上下の見回しを逆にする<input type="checkbox" id="sInv"></label>
+ <label>音なしで遊ぶ（音だけの異変は出ない）<input type="checkbox" id="sMute"></label>
+ <label>見落とした異変を教える<input type="checkbox" id="sTell"></label>
  <button class="mbtn dim" id="bFull" style="margin-top:16px">全画面 入／切</button><button class="mbtn" id="bResume" style="margin-top:8px">もどる</button><button class="mbtn dim" id="bQuit">タイトルへ</button></div>
 <div id="load">読み込み中</div>
 <script>try{var m=/^#k=(.+)$/.exec(location.hash);if(m){history.replaceState(null,'',location.pathname);var k=JSON.parse(decodeURIComponent(m[1])),S=localStorage;if(!S.getItem('nk_best')&&!S.getItem('nk_found')){['nk_best','nk_clears','nk_true'].forEach(function(n){if(typeof k[n]==='number'&&isFinite(k[n])&&k[n]>0)S.setItem(n,JSON.stringify(k[n]))});if(Array.isArray(k.nk_found))S.setItem('nk_found',JSON.stringify(k.nk_found.filter(function(x){return typeof x==='string'&&/^[a-z0-9_]{1,24}$/.test(x)}).slice(0,200)))}}}catch(e){}addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')document.getElementById('load').innerHTML='ただいま混み合っています。<br>少し待ってから開き直してください。'},true);if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
-<script type="module" src="game.js?v=2e362784"></script>
+<script type="module" src="game.js?v=15983bd5"></script>
 </body>
 </html>
