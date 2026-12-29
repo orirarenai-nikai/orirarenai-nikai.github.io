@@ -30,7 +30,7 @@ html,body{margin:0;height:100%;background:#000;color:#ddd;overflow:hidden;
 .mbtn{display:block;margin:10px auto;min-width:240px;border:1px solid #555;background:rgba(0,0,0,.6);color:#e3e3e3;
  font:inherit;font-size:17px;letter-spacing:.25em;padding:13px 18px;border-radius:6px;cursor:pointer}
 .mbtn:active{background:#222}.mbtn.dim{font-size:14px;border-color:#333;color:#999}
-.olk{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 14px;justify-content:center;font-size:12px}.lnk{background:none;border:0;color:#d8c48a;font:inherit;padding:6px 10px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;pointer-events:auto}#title .foot{line-height:1.7;position:absolute;bottom:4%;left:0;right:0;font-size:11px;color:#666;letter-spacing:.12em}
+@media (max-height:480px){.gd{display:none}}.olk{margin-top:10px;display:flex;flex-wrap:wrap;gap:0 14px;justify-content:center;font-size:12px}.lnk{background:none;border:0;color:#d8c48a;font:inherit;padding:6px 10px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;pointer-events:auto}#title .foot{line-height:1.7;position:absolute;bottom:4%;left:0;right:0;font-size:11px;color:#666;letter-spacing:.12em}
 #best{font-size:13px;letter-spacing:.1em;color:#b7a67a;min-height:1.5em;margin-bottom:.4em}#best b{color:#f0dfae;font-weight:600}#best i{color:#555;font-style:normal;margin:0 .6em}
 .mbtn.day{border-color:#7a2a22;padding:9px 18px;color:#f0d9d2}.mbtn.day small{display:block;font-size:10.5px;letter-spacing:.06em;color:#b08a82;margin-top:3px}
 .mbtn.day.lock{border-color:#3a3230;color:#8d8380}.mbtn.day.lock small{color:#857772}.mbtn.nope{animation:nope .35s}@keyframes nope{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
@@ -112,7 +112,7 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
   <div class="duo"><button class="mbtn day" id="bDaily"><span>Tonight’s Floor</span><small></small></button><button class="mbtn day" id="bEndless"><span>Endless Night</span><small></small></button></div></div>
   <div class="row"><button class="mbtn dim" id="bHow">How to play</button><button class="mbtn dim" id="bNote">Notes</button><button class="mbtn dim" id="bSet">Settings</button></div>
  </div>
- <div class="foot"><button class="sup lnk" style="display:none">Buy Yorumame a cocoa (support the maker)</button><br>Headphones recommended / Contains loud sounds and jump scares. Voices are in Japanese.<br>This story is fiction. Any resemblance to real people, groups or buildings is coincidental.<br>3D human models: Microsoft Rocketbox (MIT License)</div>
+ <div class="foot"><button class="sup lnk" style="display:none">Buy Yorumame a cocoa (support the maker)</button><a class="lnk gd" href="https://orirarenai-nikai.github.io/press.html" target="_blank" rel="noopener">Tips and streaming</a><br>Headphones recommended / Contains loud sounds and jump scares. Voices are in Japanese.<br>This story is fiction. Any resemblance to real people, groups or buildings is coincidental.<br>3D human models: Microsoft Rocketbox (MIT License)</div>
 </div>
 <div id="story" class="scr"><div class="txt" id="storyTxt"></div><button id="bSkip">Skip ≫</button></div>
 <div id="memo" class="scr">
