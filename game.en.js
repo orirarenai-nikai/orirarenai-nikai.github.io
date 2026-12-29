@@ -1,4 +1,4 @@
-const VER={"i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "girl3d.bin": "37a1e2b1", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
+const VER={"i_c_guard_b.webp": "4335ca89", "i_c_guard_h.webp": "83367ff9", "i_c_nurse_b.webp": "40abc480", "i_c_nurse_h.webp": "9baa37cf", "i_c_nurse_o.webp": "f7890a2f", "i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "s_v16.mp3": "3792c401", "s_v17.mp3": "9b23d433", "s_v18.mp3": "6eaf18fc", "girl3d.bin": "37a1e2b1", "cast3d.bin": "8d0041cf", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
 {const P=CanvasRenderingContext2D.prototype;for(const k of['fillText','strokeText']){const o=P[k];P[k]=function(t,x,y,m){const w=this.canvas.width*.9;return m===undefined&&this.textAlign==='center'&&x>w*.4&&x<w*.7&&this.measureText(t).width>w&&!this.canvas.isConnected?o.call(this,t,x,y,w):m===undefined?o.call(this,t,x,y):o.call(this,t,x,y,m)}}}
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
@@ -24,7 +24,7 @@ function loadImg(n) {
     let k = 0; const go = () => { const i = new Image(); i.onload = () => { IM[n] = i; r() }; i.onerror = () => { if (IMGDATA || ++k > 3) r(); else setTimeout(go, 600 * k * k) }; i.src = src }; go();
   })
 }
-let VP = null; const VO = {}; const VLIST = ['v02', 'v03', 'v04', 'v05', 'v06', 'v07', 'v08', 'v09', 'v10', 'v11', 'v12', 'v13', 'v14', 'v15'];
+let VP = null; const VO = {}; const VLIST = ['v02', 'v03', 'v04', 'v05', 'v06', 'v07', 'v08', 'v09', 'v10', 'v11', 'v12', 'v13', 'v14', 'v15', 'v16', 'v17', 'v18'];
 async function loadVoices() {
   await Promise.all(VLIST.map(async v => {
     try {
@@ -727,6 +727,41 @@ function buildWorld(cfg) {
 /* ================= 3D人体（モデル・歩行データ：Microsoft Rocketbox / MIT License） ================= */
 const BOW = { x: 1.25, z: -19.0 };
 const HU = { ok: false, tex: {}, geo: {}, hair: {}, anim: {} };
+/* ---- 守衛と看護婦（モデル：Microsoft Rocketbox / MIT License）。骨組みは小夜と同じなので、動きは共用 ---- */
+const CAST = { ok: false, p: null }, CASTIMG = ['c_guard_b', 'c_guard_h', 'c_nurse_b', 'c_nurse_h', 'c_nurse_o'];
+function loadCast() {
+  return CAST.p || (CAST.p = (async () => {
+    let gz = new Uint8Array(await (await fetch('cast3d.bin?v=8d0041cf')).arrayBuffer());
+    const raw = gz[0] === 31 && gz[1] === 139 ? await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : gz.buffer, ml = new DataView(raw).getUint32(0, true), M = JSON.parse(new TextDecoder().decode(new Uint8Array(raw, 4, ml))), o0 = 4 + ml + ((4 - (4 + ml) % 4) % 4);
+    for (const n in M) {
+      const R = { bones: M[n].bones, root: M[n].root, geo: {}, hk: M[n].root[1] / HU.root[1] };
+      for (const k in M[n].parts) {
+        const p = M[n].parts[k], q = new Uint16Array(raw, o0 + p.p, p.n * 4), nn = new Int8Array(raw, o0 + p.nr, p.n * 4), pos = new Float32Array(p.n * 3), nor = new Float32Array(p.n * 3); for (let i = 0; i < p.n; i++) for (let c = 0; c < 3; c++) { pos[i * 3 + c] = p.lo[c] + q[i * 4 + c] / 65535 * p.sz[c]; nor[i * 3 + c] = nn[i * 4 + c] / 127 }
+        const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.BufferAttribute(nor, 3)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(new Uint16Array(raw, o0 + p.uv, p.n * 2)).map(v => v / 65535), 2));
+        g.setAttribute('skinIndex', new THREE.BufferAttribute(new Uint8Array(raw, o0 + p.j, p.n * 4), 4)); g.setAttribute('skinWeight', new THREE.BufferAttribute(new Uint8Array(raw, o0 + p.w, p.n * 4), 4, true)); g.setIndex(new THREE.BufferAttribute(new Uint16Array(raw, o0 + p.i, p.ic), 1)); R.geo[k] = g
+      }
+      CAST[n] = R
+    }
+    await Promise.all(CASTIMG.map(loadImg)); CAST.ok = CASTIMG.every(n => IM[n])
+  })().catch(() => { CAST.ok = false }))
+}
+const rigOf = v => { const n = (LOOKS[v] || {}).rig; return n && CAST.ok ? CAST[n] : HU };
+function castTex(v) {
+  if (HU.tex[v]) return HU.tex[v]; const L = LOOKS[v], n = 'c_' + L.rig, wash = (g, w, h, a) => { if (!L.tint) return; g.globalAlpha = a; g.globalCompositeOperation = 'saturation'; g.fillStyle = '#808080'; g.fillRect(0, 0, w, h); g.globalAlpha = 1; g.globalCompositeOperation = 'multiply'; g.fillStyle = L.tint; g.fillRect(0, 0, w, h); g.globalCompositeOperation = 'source-over' };
+  const body = texFrom(n + '_b', (g, w, h) => { wash(g, w, h, L.stain ? .92 : .55); if (L.stain) { for (const [x, y, q] of [[.44, .56, .05], [.56, .63, .035], [.41, .7, .028]]) { const e = g.createRadialGradient(x * w, y * h, 0, x * w, y * h, q * w); e.addColorStop(0, 'rgba(58,26,20,.5)'); e.addColorStop(.55, 'rgba(58,26,20,.3)'); e.addColorStop(1, 'rgba(58,26,20,0)'); g.fillStyle = e; g.fillRect((x - q) * w, (y - q) * h, q * 2 * w, q * 2 * h) } g.fillStyle = 'rgba(120,120,112,.55)'; g.beginPath(); g.ellipse(.5 * w, .475 * h, .045 * w, .035 * h, 0, 0, 7); g.fill() } });
+  const head = texFrom(n + '_h', (g, w, h) => {
+    const eye = [[.43, .28], [.57, .28]], ball = (c, R1, c2, R2) => { g.fillStyle = c; g.beginPath(); g.arc(.262 * w, .93 * h, R1 * w, 0, 7); g.fill(); g.fillStyle = c2; g.beginPath(); g.arc(.262 * w, .93 * h, R2 * w, 0, 7); g.fill() };
+    if (L.tint) for (const [cx, cy] of eye) { const q = g.createRadialGradient(cx * w, (cy + .01) * h, 2, cx * w, (cy + .01) * h, .062 * w); q.addColorStop(0, 'rgba(34,12,22,.85)'); q.addColorStop(1, 'rgba(34,12,22,0)'); g.fillStyle = q; g.fillRect((cx - .07) * w, (cy - .06) * h, .14 * w, .14 * h) }
+    wash(g, w, h * (L.stain ? 1 : .72), .7);
+    if (L.eyes === 'black') { ball('#050304', .075, '#050304', .02); for (const [cx, cy] of eye) for (let i = 0; i < 9; i++) { const x = cx + (i - 4) * .005; g.strokeStyle = `rgba(8,3,4,${.75 - Math.abs(i - 4) * .12})`; g.lineWidth = w * .004; g.beginPath(); g.moveTo(x * w, cy * h); g.quadraticCurveTo((x + .004) * w, (cy + .06) * h, (x + Math.sin(i * 7) * .008) * w, (cy + .09 + (i % 3) * .035) * h); g.stroke() } }
+    if (L.eyes === 'white') ball('#cfcfc6', .034, '#6b6f6a', .004); if (L.eyes === 'wide') ball('#ddd8d0', .028, '#0a0605', .011)
+  });
+  if (L.rig === 'nurse' && !HU.tex.no) HU.tex.no = texFrom('c_nurse_o'); return HU.tex[v] = { body, head }
+}
+function castMats(v) {
+  const L = LOOKS[v], t = castTex(v), M = o => new THREE.MeshStandardMaterial({ metalness: 0, emissive: 0xffffff, ...o });
+  return { body: fx3(M({ map: t.body, roughness: .9, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ map: t.head, roughness: .62, emissiveMap: t.head, emissiveIntensity: .06 }), 'skin'), lash: M({ map: HU.tex.no || null, alphaTest: .4, side: THREE.DoubleSide, roughness: .8, emissiveIntensity: 0 }), hair: new THREE.MeshBasicMaterial() }
+}
 async function loadHuman() {
   let gz; if (window.HUMANDATA) { const s = atob(window.HUMANDATA); gz = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) gz[i] = s.charCodeAt(i) } else gz = new Uint8Array(await (await fetch('girl3d.bin?v=37a1e2b1')).arrayBuffer());
   const raw = gz[0] === 31 && gz[1] === 139 ? await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : gz.buffer;
@@ -825,6 +860,8 @@ function skirtGeo() {
 }
 /* ---- 見た目の種類 ---- */
 const LOOKS = {
+  guard: { rig: 'guard' }, guard_ghost: { rig: 'guard', tint: '#a3adb0', eyes: 'white' }, guard_rush: { rig: 'guard', tint: '#a3adb0', eyes: 'black', jaw: .7, look: 1 },
+  nurse: { rig: 'nurse', tint: '#b9c0c0', eyes: 'wide', look: 1, stain: 1 }, nurse_tilt: { rig: 'nurse', tint: '#b9c0c0', eyes: 'wide', smile: .8, tilt: 1.05, look: 1, stain: 1 }, nurse_rush: { rig: 'nurse', tint: '#a8b1b2', eyes: 'white', jaw: .75, look: 1, stain: 1 },
   girl_ceil: { hair: 'up', tint: '#b3bcbc', eyes: 'wide', look: 1 }, tall_rush: { top: '#e8e8de', pants: '#fff', lift: 1, tint: '#9aa3a2', eyes: 'white', jaw: .75, look: 1 }, crawl_rush: { tint: '#a4adad', eyes: 'black', jaw: .75, look: 1 }, hang_rush: { hair: 'up', tint: '#a8b2b4', eyes: 'white', jaw: .7, look: 1 },
   girl: {}, girl_back: {}, girl_stare: { eyes: 'wide', look: 1 }, girl_smile: { smile: 1, look: 1 }, girl_noface: { noface: 1 }, girl_wet: { tint: '#7d9cad', wet: 1 }, girl_hollow: { eyes: 'black', tint: '#a9b4b8', jaw: .12, look: 1 }, girl_tilt: { tilt: .95, look: 1 },
   girl_run: { eyes: 'white', jaw: .55, tint: '#b9bfc0', look: 1 }, girl_reach: { eyes: 'white', jaw: .3, tint: '#b4bcbc', look: 1 },
@@ -869,7 +906,7 @@ function humanTex(v) {
   return HU.tex[v] = { body, head }
 }
 function humanMats(v) {
-  const L = LOOKS[v] || {}, S = THREE.SkinnedMesh; if (L.black) { const b = new THREE.MeshBasicMaterial({ color: 0x010101 }); return { body: b, head: b, lash: b, hair: new THREE.MeshBasicMaterial({ color: 0, map: hairTex(), alphaTest: .4, side: THREE.DoubleSide }) } }
+  const L = LOOKS[v] || {}, S = THREE.SkinnedMesh; if (L.rig && CAST.ok) return castMats(v); if (L.black) { const b = new THREE.MeshBasicMaterial({ color: 0x010101 }); return { body: b, head: b, lash: b, hair: new THREE.MeshBasicMaterial({ color: 0, map: hairTex(), alphaTest: .4, side: THREE.DoubleSide }) } }
   const t = humanTex(v); if (!HU.tex.n) { const n = k => { const x = new THREE.Texture(IM[k]); x.flipY = false; x.needsUpdate = true; return x }; HU.tex.n = { b: n('h_bodyn'), h: n('h_headn') }; const l = new THREE.Texture(IM.h_lash); l.flipY = false; l.colorSpace = THREE.SRGBColorSpace; l.needsUpdate = true; HU.tex.lash = l }
   const M = o => new THREE.MeshStandardMaterial({ metalness: 0, ...o });
   return { body: fx3(M({ map: t.body, normalMap: HU.tex.n.b, normalScale: new THREE.Vector2(.6, .6), roughness: L.wet ? .35 : .85, emissive: 0xffffff, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ map: t.head, normalMap: HU.tex.n.h, roughness: L.wet ? .3 : .58, emissive: 0xffffff, emissiveMap: t.head, emissiveIntensity: .07 }), 'skin'), lash: M({ map: HU.tex.lash, alphaTest: .35, side: THREE.DoubleSide, roughness: .8 }), hair: fx3(M({ color: L.hair === 'bob' ? 0x6a6663 : 0xffffff, map: hairTex(), alphaTest: .42, side: THREE.DoubleSide, roughness: L.wet ? .3 : .72 }), 'hair') }
@@ -878,16 +915,16 @@ function humanMats(v) {
 const _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion(), _q3 = new THREE.Quaternion(), _v = new THREE.Vector3(), _v2 = new THREE.Vector3();
 class Human extends THREE.Group {
   constructor(v = 'girl') {
-    super(); this.bones = HU.bones.map(b => { const o = new THREE.Bone(); o.name = b[0]; o.position.set(b[2], b[3], b[4]); o.quaternion.set(b[5], b[6], b[7], b[8]); return o }); this.rest = HU.bones.map(b => b.slice(2));
-    this.hip = new THREE.Group(); const r = HU.root; this.hip.position.set(r[0], r[1], r[2]); this.hip.quaternion.set(r[3], r[4], r[5], r[6]); this.hip.scale.setScalar(.01); this.add(this.hip);
-    HU.bones.forEach((b, i) => (b[1] < 0 ? this.hip : this.bones[b[1]]).add(this.bones[i])); this.B = {}; this.bones.forEach(b => this.B[b.name] = b);
+    super(); const R = this.R = rigOf(v); this.bones = R.bones.map(b => { const o = new THREE.Bone(); o.name = b[0]; o.position.set(b[2], b[3], b[4]); o.quaternion.set(b[5], b[6], b[7], b[8]); return o }); this.rest = R.bones.map(b => b.slice(2));
+    this.hip = new THREE.Group(); const r = R.root; this.hip.position.set(r[0], r[1], r[2]); this.hip.quaternion.set(r[3], r[4], r[5], r[6]); this.hip.scale.setScalar(.01); this.add(this.hip);
+    R.bones.forEach((b, i) => (b[1] < 0 ? this.hip : this.bones[b[1]]).add(this.bones[i])); this.B = {}; this.bones.forEach(b => this.B[b.name] = b);
     this.updateMatrixWorld(true); this.skel = new THREE.Skeleton(this.bones); this.parts = {};
-    for (const k of ['body', 'head', 'lash', 'hair']) { const m = new THREE.SkinnedMesh(k === 'lash' ? HU.geo.opacity : k === 'hair' ? hairGeo('normal') : HU.geo[k], null); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m); this.parts[k] = m }
+    for (const k of ['body', 'head', 'lash', 'hair']) { const m = new THREE.SkinnedMesh(k === 'hair' ? hairGeo('normal') : k === 'lash' ? R.geo.opacity || HU.geo.opacity : R.geo[k], null); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m); this.parts[k] = m }
     this.phase = 0; this.clip = 'idle'; this.t = Math.random() * 3; this.pose = null; this.lookAtP = null; this.blinkT = 2; this.setLook(v)
   }
   setLook(v) {
     if (this.v === v) return; this.v = v; const L = this.L = LOOKS[v] || {}; if (this.mats) Object.values(this.mats).forEach(m => m.dispose()); this.mats = humanMats(v); for (const k in this.parts) this.parts[k].material = this.mats[k];
-    this.parts.hair.geometry = hairGeo(L.hair || 'normal'); this.parts.hair.visible = !L.bun; this.parts.lash.visible = !L.noface; const sk = !(L.top || L.black || L.gown || L.apron); if (sk && !this.skirt) { const m = this.skirt = new THREE.SkinnedMesh(skirtGeo(), MAT.skirt || (MAT.skirt = new THREE.MeshStandardMaterial({ color: 0x1c2748, roughness: .95, side: THREE.DoubleSide, emissive: 0x0a0e1c, emissiveIntensity: .35 }))); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m) } if (this.skirt) this.skirt.visible = sk;
+    this.parts.hair.geometry = hairGeo(L.hair || 'normal'); const cs = this.R !== HU; this.parts.hair.visible = !L.bun && !cs; this.parts.lash.visible = !L.noface && (!cs || !!this.R.geo.opacity); const sk = !(cs || L.top || L.black || L.gown || L.apron); if (sk && !this.skirt) { const m = this.skirt = new THREE.SkinnedMesh(skirtGeo(), MAT.skirt || (MAT.skirt = new THREE.MeshStandardMaterial({ color: 0x1c2748, roughness: .95, side: THREE.DoubleSide, emissive: 0x0a0e1c, emissiveIntensity: .35 }))); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m) } if (this.skirt) this.skirt.visible = sk;
     if (this.gown) { this.remove(this.gown); this.gown = null }
     if (L.gown || L.apron) { const pts = (L.apron ? [[.19, 1.0], [.215, .85], [.235, .6], [.255, .36]] : [[.15, 1.2], [.175, 1.08], [.215, .95], [.235, .7], [.27, .4], [.3, .1]]).map(p => new THREE.Vector2(...p)); const g = new THREE.LatheGeometry(pts, 60); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const a = Math.atan2(p.getX(i), p.getZ(i)), k = 1 + Math.sin(a * 9) * .05 * (1.15 - p.getY(i)); p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k * .9 - .01) } g.computeVertexNormals(); this.gown = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: L.apron ? 0x4a3f38 : 0x8f938c, roughness: .95, side: THREE.DoubleSide })); this.add(this.gown) }
     for (const s of ['L', 'R']) this.B[s + 'Eye'].scale.setScalar(L.noface ? .01 : 1)
@@ -898,7 +935,7 @@ class Human extends THREE.Group {
       const bi = HU.body[b]; if (mask && !mask(HU.bones[bi][0])) continue; const o = (i0 * nb + b) * 4, p = (i1 * nb + b) * 4;
       _q.set(Q[o] / 32767, Q[o + 1] / 32767, Q[o + 2] / 32767, Q[o + 3] / 32767).slerp(_q2.set(Q[p] / 32767, Q[p + 1] / 32767, Q[p + 2] / 32767, Q[p + 3] / 32767), k).normalize(); if (w < 1) this.bones[bi].quaternion.slerp(_q, w); else this.bones[bi].quaternion.copy(_q)
     }
-    if (!mask) { const r0 = a.r[i0], r1 = a.r[i1]; this.hip.position.set(a.len ? 0 : lerp(r0[0], r1[0], k), lerp(r0[1], r1[1], k), 0); this.hip.quaternion.set(r0[3], r0[4], r0[5], r0[6]).slerp(_q2.set(r1[3], r1[4], r1[5], r1[6]), k) }
+    if (!mask) { const r0 = a.r[i0], r1 = a.r[i1]; this.hip.position.set(a.len ? 0 : lerp(r0[0], r1[0], k), lerp(r0[1], r1[1], k) * (this.R.hk || 1), 0); this.hip.quaternion.set(r0[3], r0[4], r0[5], r0[6]).slerp(_q2.set(r1[3], r1[4], r1[5], r1[6]), k) }
   }
   /* 体の向きを基準に、骨をまわす */
   turn(name, ax, ang) { const b = this.B[name]; b.parent.getWorldQuaternion(_q); this.getWorldQuaternion(_q2); _v.set(...ax).applyQuaternion(_q2); _q3.setFromAxisAngle(_v, ang); const w = _q.clone().multiply(b.quaternion).premultiply(_q3); b.quaternion.copy(_q.invert().multiply(w)); b.updateMatrixWorld(true) }
@@ -920,7 +957,7 @@ class Human extends THREE.Group {
     if (p === 'hang') { for (const [k, sg] of [['L', 1], ['R', -1]]) { const s = Math.sin(this.t * 1.3 + sg) * .06; this.aim(k + ' UpperArm', k + ' Forearm', sg * .28 + s, 1, .15); this.aim(k + ' Forearm', k + ' Hand', sg * .05, 1, .25 + s); this.claw(k, .35) } }
     if (p === 'peek') { this.turn('Spine', [0, 0, 1], -.16); this.turn('Neck', [0, 0, 1], -.22); this.aim('L UpperArm', 'L Forearm', .5, -.25, .7); this.aim('L Forearm', 'L Hand', .75, .75, .3); this.claw('L', .6) }
     if (L.long) { for (const k of ['L', 'R']) { for (const [n, m] of [['Forearm', 1.45], ['Hand', 1.5]]) { const b = B[k + ' ' + n], r = this.rest[HU.bi[k + ' ' + n]]; b.position.set(r[0] * m, r[1] * m, r[2] * m) } this.claw(k, .3) } const r = this.rest[HU.bi['Head']]; B['Head'].position.set(r[0] * 1.7, r[1] * 1.7, r[2] * 1.7); this.turn('Neck', [1, 0, 0], .3); this.turn('Head', [1, 0, 0], .3); this.turn('Head', [0, 0, 1], Math.sin(this.t * .7) * .25) }
-    if (L.kid) B['Head'].scale.setScalar(1.28); else if (B['Head'].scale.x !== 1) B['Head'].scale.setScalar(1);
+    if (o.after) o.after(this); if (L.kid) B['Head'].scale.setScalar(1.28); else if (B['Head'].scale.x !== 1) B['Head'].scale.setScalar(1);
     if (L.tilt) { this.turn('Neck', [0, 0, 1], L.tilt * .45); this.turn('Head', [0, 0, 1], L.tilt * .75) }
     if (o.look || (L.look && this.lookAtP)) this.lookTo(this.lookAtP, o.lookMax || 1.25);
     /* 表情 */
@@ -989,9 +1026,9 @@ function inside(x, z, L) {
 const DEATH = {
   vend: ['', 'Something inside the vending machine took your hand.'],
   foot: ['scare', 'The footsteps stopped right in front of you.'], knock: ['mado_face', 'The door opened from the inside.'], dark: ['tenjo_face', 'The dark caught up with you.'],
-  hair: ['tenjo_face', 'You never looked up.'], girl: ['girl_scare', 'You touched the girl from Room 208.'], ceiling: ['long_face', 'She was above you the whole time.'], hand: ['nozoki', 'An arm reached out of the gap.'],
+  hair: ['tenjo_face', 'You weren’t looking up.'], girl: ['girl_scare', 'You touched the girl from Room 208.'], ceiling: ['long_face', 'She was above you the whole time.'], hand: ['nozoki', 'An arm reached out of the gap.'],
   stain: ['long_face', 'You should not have stepped on that stain.'], puddle: ['girl_scare', 'Something in the black water grabbed your foot.'], box: ['nozoki', 'Someone was inside the box.'], shadow: ['tenjo_face', 'The shadow was standing right behind you.'],
-  door: ['mado_face', 'You got too close to the open door.'], ryobo: ['ryobo_face', 'This dorm has not had a matron for years.'], doll: ['girl_scare', 'The doll was already at your feet.'], kid: ['girl_scare', '“Play with me.” A small hand took hold of you.'], peek: ['girl_scare', 'It was waiting around the corner all along.'], crawl: ['crawl_face', 'You should not have looked away.'], tall: ['tall_face', 'You looked up, and met its eyes.'], hang: ['girl_scare', 'Hands came down from directly above.'], follow: ['girl_scare', 'You turned around. She was there.'], can: ['scare', 'You reached for the can. Something reached for you.'], self: ['girl_scare', 'It turned around. It had my face.']
+  door: ['mado_face', 'You got too close to the open door.'], ryobo: ['ryobo_face', 'This dorm has not had a matron for years.'], doll: ['girl_scare', 'The doll was already at your feet.'], kid: ['girl_scare', '“Play with me.” A small hand took hold of you.'], peek: ['girl_scare', 'It was waiting around the corner all along.'], crawl: ['crawl_face', 'You should not have looked away.'], tall: ['tall_face', 'You looked up, and met its eyes.'], hang: ['girl_scare', 'Hands came down from directly above.'], follow: ['girl_scare', 'You turned around. She was there.'], can: ['scare', 'You reached for the can. Something reached for you.'], self: ['girl_scare', 'It turned around. It had my face.'], guard: ['scare', 'There hasn’t been a guard here for years.'], nurse: ['scare', '“You’re all right now.”'], lamp: ['scare', 'You weren’t looking up.'], row: ['girl_scare', 'They all turned at once.']
 };
 function randDoor(f) { const l = W.doors.filter(f || (() => true)); return pick(l) }
 /* 触れたらアウトになる物を登録 */
@@ -1148,6 +1185,18 @@ const ANOM = [
     if (S.s === 1 && S.t > 1.5) { S.s = 2; const z = clamp(P.z - Math.cos(P.yaw) * 2.1, -W.L + .4, -.4), x = clamp(P.x - Math.sin(P.yaw) * 2.1, -1.3, 1.3); S.m.position.set(x, 0, z); S.m.rotation.y = Math.atan2(P.x - x, P.z - z); S.m.visible = true; S.m.updateMatrixWorld(true); S.m.tick(.016, { jaw: .4 }); all(.55); if (AC) { SFX.sting(.8); SFX.crackle(0) } }
     else if (S.s === 2) { S.m.tick(dt, { jaw: .5 }); if (S.t > 2.3) { S.s = 3; S.m.visible = false; all(0) } } else if (S.s === 3 && S.t > 3.1) { S.s = 4; all(.8); if (AC) SFX.crackle(0) } } },
   { id: 'twin', name: 'Someone at the far end wears your jacket', tier: 1, fav: 1.4, danger: 'self', girl: { absent: true }, setup(S) { S.z = rnd(-12, -17); S.x = rnd(-.4, .4); S.m = person('saki_back'); S.m.position.set(S.x, 0, S.z); S.m.rotation.y = Math.PI; world.add(S.m); S.sh = shadowBlob(S.x, S.z, .6, .5, .6); world.add(S.sh); S.tt = touchable(S.x, S.z, .5, 'self') }, update(S, dt) { if (lunge(S, dt, { r: 3.6, v: 4.4, wind: .7, kind: 'self', look: 'saki_rush' })) return; S.m.updateMatrixWorld(true); S.m.tick(dt * .5, {}) } },
+  { id: 'guard_back', name: 'A guard stands with his back to you', tier: 1, fav: 1.5, cast: 1, danger: 'guard', girl: { absent: true }, setup(S) { S.z = rnd(-10, -16); S.x = rnd(-.4, .4); S.m = person('guard_ghost'); S.m.position.set(S.x, 0, S.z); S.m.rotation.y = Math.PI; world.add(S.m); S.sh = shadowBlob(S.x, S.z, .6, .5, .6); world.add(S.sh); S.tt = touchable(S.x, S.z, .5, 'guard'); S.a = 0 }, update(S, dt) { const d = Math.hypot(P.x - S.x, P.z - S.z); if (S.a >= 1 && lunge(S, dt, { r: 3.4, v: 4.5, wind: .55, kind: 'guard', look: 'guard_rush' })) return; if (P.entered && d < 6.4) { if (!S.a && AC) SFX.crackle(spatial(S.x, S.z).pan); const w = S.a; S.a = Math.min(1, S.a + dt * .62); if (w < 1 && S.a >= 1 && AC) SFX.sting(.4) } const a = smooth(0, 1, S.a) * 3.02; S.m.updateMatrixWorld(true); S.m.tick(dt * .4, { after: m => { m.turn('Neck', [0, 1, 0], a * .42); m.turn('Head', [0, 1, 0], a * .58) } }) } },
+  { id: 'guard_run', name: 'A guard runs at you with a flashlight', tier: 1, fav: 1.5, cast: 1, danger: 'guard', girl: { absent: true }, setup(S) { S.z = -W.L + .6; S.x = 0; S.m = person('guard_ghost'); S.m.position.set(0, 0, S.z); world.add(S.m); S.l = new VLight(0xfff0cf, 0, 10, 1.3); world.add(S.l); S.h = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX.halo, color: 0xfff2d2, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: 0 })); S.h.scale.set(1.5, 1.5, 1); world.add(S.h); S.tt = touchable(0, S.z, .5, 'guard'); S.s = 0; S.t = 0; S.sa = 0; const lit = W.lights.filter(l => l.z < -W.L + 7); lit.forEach(l => l.set(.12)) }, update(S, dt) { if (!S.s) { if (P.entered && P.z < -3.2) { S.s = 1; S.t = 0; if (AC) { SFX.click(spatial(0, S.z).pan); if (VO.v17) playVoice('v17', { pan: 0, wet: .7, vol: 1, delay: .35 }) } } } else { S.t += dt; const on = S.s === 2 || S.t % .34 < .2 || S.t > .7; S.l.intensity = on ? 5.5 : 0; S.h.material.opacity = on ? .85 : 0; if (S.s === 1 && S.t > 1.5) { S.s = 2; S.m.setLook('guard_rush'); if (AC) { SFX.sting(.7); SFX.bang(.3) } } }
+    let v = 0; if (S.s === 2) { v = 4.75; if (chaseStep(S, v, dt) < .62) return die('guard'); S.sa += v * dt; if (S.sa > 1.05) { S.sa = 0; if (AC) { const q = spatial(S.x, S.z); SFX.step(1.7 * q.vol, q.pan) } } }
+    const yaw = Math.atan2(P.x - S.x, P.z - S.z); S.m.position.set(S.x, 0, S.z); S.m.rotation.set(0, yaw, 0); S.m.updateMatrixWorld(true); S.m.tick(dt, v ? { move: v, pose: 'rush', jaw: .5 } : {}); S.tt.x = S.x; S.tt.z = S.z; const lx = S.x + Math.sin(yaw) * .4 + Math.cos(yaw) * .2, lz = S.z + Math.cos(yaw) * .4 - Math.sin(yaw) * .2, ly = 1.15 + (v ? Math.sin(S.t * 13) * .06 : 0); S.l.position.set(lx, ly, lz); S.h.position.set(lx, ly, lz) } },
+  { id: 'guard_down', name: 'A guard is lying on the floor', tier: 1, fav: 1.2, cast: 1, danger: 'guard', girl: { absent: true }, setup(S) { S.z = rnd(-8, -15); S.x = .15; S.m = person('guard_ghost'); S.m.rotation.set(-Math.PI / 2, 0, .35, 'YXZ'); S.m.position.set(S.x, .13, S.z + .8); world.add(S.m); S.sh = shadowBlob(S.x, S.z, 1, 1.7, .7); world.add(S.sh); S.a = 0 }, update(S, dt) { const d = Math.hypot(P.x - S.x, P.z - S.z); if (P.entered && d < 5) { if (!S.a && AC) SFX.crackle(0); S.a = Math.min(1, S.a + dt * 1.1) } S.m.updateMatrixWorld(true); S.m.tick(dt * .3, { after: m => { m.turn('Neck', [1, 0, 0], .5 * S.a); m.turn('Head', [1, 0, 0], .75 * S.a); m.turn('Head', [0, 0, 1], .5 * S.a) }, jaw: S.a * .45 }); if (d < 2) die('guard') } },
+  { id: 'guard_many', name: 'A guard stands at every door', tier: 1, fav: 1.3, cast: 1, danger: 'guard', girl: { absent: true }, setup(S) { S.ms = W.doors.filter(d => d.z < -4).sort((a, b) => b.z - a.z).slice(0, 5).map(d => { const m = person('guard_ghost'), x = d.x - Math.sign(d.x) * .42; m.position.set(x, 0, d.z); m.rotation.y = d.x > 0 ? -Math.PI / 2 : Math.PI / 2; world.add(m); m.updateMatrixWorld(true); m.tick(.4, {}); world.add(shadowBlob(x, d.z, .55, .45, .55)); touchable(x, d.z, .3, 'guard'); return m }); S.t = 0; S.k = 0 }, update(S, dt) { S.t += dt; if (P.entered) { const m = S.ms[S.k = (S.k + 1) % S.ms.length]; if (Math.hypot(P.x - m.position.x, P.z - m.position.z) < 9) { m.updateMatrixWorld(true); m.tick(dt * S.ms.length * .5, { look: 1, lookMax: 1.9 }) } } } },
+  { id: 'nurse_tilt', name: 'A nurse who shouldn’t be here tilts her head', tier: 1, fav: 1.5, cast: 1, danger: 'nurse', girl: { absent: true }, setup(S) { S.z = rnd(-9, -16); S.x = rnd(-.5, .5); S.m = person('nurse_tilt'); S.m.position.set(S.x, 0, S.z); world.add(S.m); S.w = 0; S.sh = shadowBlob(S.x, S.z, .6, .5, .6); world.add(S.sh); S.tt = touchable(S.x, S.z, .5, 'nurse'); S.t = 0; S.j = 0 }, update(S, dt) { if (lunge(S, dt, { r: 4, v: 4.6, wind: .5, kind: 'nurse', look: 'nurse_rush' })) return; if (!S.w && P.entered && Math.hypot(P.x - S.x, P.z - S.z) < 7) { S.w = 1; if (AC && VO.v18) playVoice('v18', { pan: Math.random() < .5 ? -.8 : .8, wet: .3, vol: .9 }) } S.t -= dt; if (S.t < 0) { S.t = rnd(.9, 2.4); S.j = .22 } S.j = Math.max(0, S.j - dt); S.m.rotation.y = Math.atan2(P.x - S.x, P.z - S.z); S.m.updateMatrixWorld(true); S.m.tick(dt * .5, { after: m => { if (S.j > 0) m.turn('Head', [0, 0, 1], (Math.random() - .5) * .9) } }); if (S.j > .2 && AC) SFX.crackle(spatial(S.x, S.z).pan) } },
+  { id: 'nurse_ceil', name: 'A nurse crawls along the ceiling', tier: 1, fav: 1.7, cast: 1, danger: 'nurse', girl: { absent: true }, setup(S) { S.z = -W.L + 1; S.x = 0; S.m = person('nurse_rush'); world.add(S.m); S.go = 0; S.a = 0; S.v = 0 }, update(S, dt) { if (P.entered && P.z < -3 && !S.go) { S.go = 1; if (AC) { SFX.sting(.5); SFX.creak(spatial(0, S.z).pan, 1) } } if (S.go) { S.v = Math.min(3.9, S.v + dt * 1.5); const turn = S.z > -.5 || P.z > -.5; chaseStep(S, S.v, dt); S.a += S.v * dt; if (S.a > .5) { S.a = 0; if (AC) { const q = spatial(S.x, S.z); SFX.slipper(1.5 * q.vol, q.pan); noise(AC.currentTime, .07, { f: 700, q: 1, vol: .2 * q.vol, pan: q.pan, wet: .3 }) } } if (Math.hypot(P.x - S.x, P.z - S.z) < .8) return die('nurse') } const y = Math.atan2(P.x - S.x, P.z - S.z); S.m.position.set(S.x, W.H - .02, S.z); S.m.rotation.set(0, y, Math.PI); S.m.updateMatrixWorld(true); S.m.tick(dt, { pose: 'crawl', crawlV: S.v }) } },
+  { id: 'nurse_door', name: 'A nurse bursts out of a door as you pass', tier: 1, fav: 1.6, cast: 1, setup(S) { S.d = randDoor(d => d.z < -5 && d.z > -17); const o = Math.sign(S.d.x); S.o = o; S.m = person('nurse_rush'); S.m.visible = false; world.add(S.m); S.s = 0; S.t = 0 }, update(S, dt) { const d = S.d, o = S.o; if (S.s === 0) { if (P.entered && Math.abs(P.z - d.z) < 1.75) { S.s = 1; S.t = 0; d.open(-1.35); S.m.visible = true; if (AC) { const q = spatial(d.x, d.z); SFX.bang(1, q.pan); SFX.sting(1); SFX.scream() } shake = .7; W.lights.forEach(l => Math.abs(l.z - d.z) < 6 && l.set(.35)) } return } if (S.s > 2) return; S.t += dt; const k = S.s === 1 ? smooth(0, .16, S.t) : 1 - smooth(0, .3, S.t - 1.15), x = d.x + o * .35 - o * 1.15 * k; S.m.position.set(x, 0, d.z); S.m.rotation.set(0, Math.atan2(P.x - x, P.z - d.z), 0); S.m.updateMatrixWorld(true); S.m.tick(dt, { pose: 'rush', jaw: .7 }); if (S.s === 1) { shake = Math.max(0, .7 - S.t); if (S.t > 1.15) S.s = 2 } else if (S.t > 1.5) { S.s = 3; S.m.visible = false; d.open(0); shake = 0; if (AC) SFX.bang(.8, spatial(d.x, d.z).pan); W.lights.forEach(l => Math.abs(l.z - d.z) < 6 && l.set(1)) } } },
+  { id: 'g_row', name: 'The girl from 208, five of her, in a row', tier: 1, fav: 1.5, danger: 'row', girl: { absent: true }, setup(S) { S.z = rnd(-11, -16); S.ms = [-1.32, -.66, 0, .66, 1.32].map(x => { const m = person('girl_back'); m.position.set(x, 0, S.z); m.rotation.y = Math.PI; world.add(m); m.updateMatrixWorld(true); m.tick(.3, {}); world.add(shadowBlob(x, S.z, .5, .4, .55)); touchable(x, S.z, .32, 'row'); return m }); S.s = 0; S.k = 0 }, update(S, dt) { const d = Math.hypot(P.x, P.z - S.z); if (!S.s && P.entered && d < 6.2) { S.s = 1; S.t = 0; S.ms.forEach(m => { m.setLook('girl_hollow'); m.rotation.y = 0; m.updateMatrixWorld(true); m.tick(.1, { jaw: .3 }) }); if (AC) { SFX.sting(.9); SFX.bang(.5) } shake = .35 } if (S.s) { S.t += dt; if (S.t < .5) shake = .35 * (1 - S.t * 2); else if (S.t < .6) shake = 0; if (d < 2.9) return die('row') } const m = S.ms[S.k = (S.k + 1) % 5]; m.updateMatrixWorld(true); m.tick(dt * 2.5, S.s ? { look: 1, jaw: .3 } : {}) } },
+  { id: 'lamp_fall', name: 'A ceiling light falls in front of you', tier: 1, fav: 1.4, setup(S) { S.li = pick(W.lights.filter(l => l.x === 0 && l.z < -5 && l.z > -W.L + 3)); S.s = 0; S.y = 0; S.v = 0 }, update(S, dt) { const l = S.li, H = W.H; if (!S.s) { if (P.entered && P.z < l.z + 3.1) { S.s = 1; S.t = 0; if (AC) SFX.crackle(0) } return } if (S.s === 1) { S.t += dt; l.set(S.t % .16 < .08 ? .2 : 1); if (S.t > .45) S.s = 2; return } if (S.s === 2) { S.v += 14 * dt; S.y += S.v * dt; if (S.y >= H - .09) { S.y = H - .09; S.s = 3; S.t = 0; l.set(0); if (AC) { const q = spatial(l.x, l.z); SFX.bang(1.2, q.pan); for (let i = 0; i < 14; i++) noise(AC.currentTime + rnd(0, .5), .05, { f: rnd(3500, 8000), q: 6, vol: rnd(.08, .22), pan: q.pan + rnd(-.3, .3), wet: .3 }) } S.sp = []; for (let i = 0; i < 22; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(rnd(.02, .07), .008, rnd(.02, .05)), new THREE.MeshLambertMaterial({ color: 0xdfe6ea, emissive: 0x30363a })); m.position.set(l.x + rnd(-.6, .6), .12, l.z); m.userData.v = [rnd(-1.6, 1.6), rnd(.8, 2.4), rnd(-1.6, 1.6)]; world.add(m); S.sp.push(m) } shake = .6 } l.g.children.forEach(c => { if (c === l.pool) return; if (c.userData.oy === undefined) c.userData.oy = c.position.y; c.position.y = c.userData.oy - S.y }); return } if (S.s === 3) { S.t += dt; shake = Math.max(0, .6 - S.t * 1.4); for (const m of S.sp) { const v = m.userData.v; if (m.position.y > .006 || v[1] > 0) { v[1] -= 9 * dt; m.position.x += v[0] * dt; m.position.z += v[2] * dt; m.position.y = Math.max(.005, m.position.y + v[1] * dt); m.rotation.y += dt * 8 } } if (S.t > 1.3) { S.s = 4; shake = 0 } } } },
+  { id: 'door_slam', name: 'Doors open and slam, one after another', tier: 1, fav: 1.4, setup(S) { S.ds = [...W.doors].sort((a, b) => a.z - b.z); S.i = -1; S.t = 0; S.go = 0 }, update(S, dt) { if (!S.go) { if (P.entered && P.z < -2.6) S.go = 1; return } if (S.go > 2) return; S.t -= dt; if (S.t <= 0) { const p = S.ds[S.i]; if (p) { p.open(0); if (AC) { const q = spatial(p.x, p.z); SFX.bang(.35 + .75 * Math.min(1, q.vol * 1.4), q.pan) } } S.i++; if (S.i >= S.ds.length) { S.i = -1; S.go++; S.t = 1.6; return } const d = S.ds[S.i]; d.open(-1.15); if (AC) SFX.creak(spatial(d.x, d.z).pan, .4); S.t = S.go === 1 ? .42 : .24 } } },
   { id: 'g_saki', name: 'The one walking toward you is you', tier: 1, fav: 1.4, girl: { v: 'girl_saki', nocan: true } },
   { id: 'v_whisper', name: 'A voice whispers your name', tier: 2, need: 'v02', setup(S) { S.z = rnd(-5, -15); S.done = 0 }, update(S) { if (!S.done && P.z < S.z) { S.done = 1; playVoice('v02', { pan: pick([-.85, .85]), wet: .06, vol: 1.3 }) } } },
   { id: 'v_back', name: 'A voice whispers “behind you”', tier: 2, need: 'v03', setup(S) { S.z = rnd(-8, -17); S.done = 0 }, update(S) { if (!S.done && P.z < S.z) { S.done = 1; playVoice('v03', { pan: rnd(-.3, .3), wet: .05, vol: 1.3 }) } } },
@@ -1169,7 +1218,7 @@ let S = {}, shake = 0, fade = 1, fadeT = 0, fadeCol = '0,0,0', JS = { t: -1 }, t
 function tip(s, sec = 4) { const e = $('tip'); e.innerHTML = s; e.style.opacity = s ? 1 : 0; tipT = sec }
 /* 音だけの異変：音なしで遊ぶときと、全員共通の「今夜の二階」には出さない */
 const HEAR = new Set(['breath208', 'knock', 'phone', 'ceil_steps', 'g_steps', 'g_silent', 'v_whisper', 'v_back', 'v_cry', 'v_pa', 'v_laugh']);
-function activeAnoms() { return ANOM.filter(a => !((SET.mute || G.daily) && HEAR.has(a.id)) && (!a.need || (a.need[0] === 'v' ? VO[a.need] : IM[a.need])) ) }
+function activeAnoms() { return ANOM.filter(a => !((SET.mute || G.daily) && HEAR.has(a.id)) && (!a.cast || CAST.ok) && (!a.need || (a.need[0] === 'v' ? VO[a.need] : IM[a.need])) ) }
 /* 今夜の二階：日付から決まる、全員共通の並び */
 const jst = () => new Date(Date.now() + 324e5).toISOString().slice(0, 10);
 G.rnd = Math.random;
@@ -1186,7 +1235,7 @@ function pickAnom() {
 function newLoop(mode = 'start') {
   const h0 = mode === 'fwd' ? W.hallF : mode === 'back' ? W.hallB : null, hop = h0 && (([x, z]) => ({ x, z, phi: h0.userData.phi }))(h0.toLocal(P.x, P.z)), side = mode === 'back' ? -W.side : -1;
   G.loops = (G.loops || 0) + 1; if (G.endless && G.count >= GOAL) { G.count = 0; G.lastCount = 0 } G.final = !G.endless && G.count >= GOAL; G.an = null; seedRnd(); if (G.count >= 3) loadEnd();
-  const learn = G.learn = G.first && novice(); /* 初めての人の一周目は、必ずふつうの廊下。見回りには数えない */
+  const learn = G.learn; /* 物語の中の、一回目の見回り。必ずふつうの廊下で、回数には数えない */
   if (!G.final && !learn && G.rnd() < .58) { G.an = pickAnom(); G.seen.add(G.an.id) }
   const an = G.an; const cfg = { L: 22, count: G.count, final: G.final, stairs: G.final, side, erased: G.count === 0 && G.lastCount > 0, fresh: G.count > 0 && mode !== 'start' }; if (an && an.cfg) an.cfg(cfg);
   buildWorld(cfg); S = {}; if (an && an.setup) an.setup(S); gatherLights();
@@ -1199,9 +1248,8 @@ function newLoop(mode = 'start') {
   P.entered = false; P.warned = 0;
   ambOn(true, an && an.id === 'dim' ? .4 : 1); if (AC) droneG.gain.setTargetAtTime(G.final ? 0 : Math.min(.045, G.count * .006), AC.currentTime, 2);
   G.state = 'play'; if (mode === 'start') fadeT = 0;
-  if (learn) tip('This is the normal hallway. Remember it, then go around the far corner.<br>This lap does not count.', 9);
-  else if (G.began) { G.began = false; tip('11 PM. Your patrol starts now.<br>See anything wrong? Turn back. If not, go around the far corner.', 7) }
-  else if (G.first) tip('See anything wrong? Turn back. If not, go around the far corner.', 6);
+  if (learn) tip('11 PM. My first round tonight.<br>Take a good look at the usual hallway, and walk to the far corner.', 7);
+  else if (G.first) tip('11 PM. The same hallway, again.<br>If anything is different, turn back. If not, go around the far corner.', 7);
   else if (G.endless && mode !== 'start') tip(`Hour ${G.total}`, 2.6);
   else if (G.count > 0 && mode !== 'start') tip(`${HRS[G.count]}`, 2.6);
   else if (G.count === 0 && G.lastCount > 0 && mode !== 'start') tip('Your patrol card went back to 11 PM.' + (G.missed ? `<br><b>${G.missed}</b>` : ''), 5.5);
@@ -1218,7 +1266,7 @@ function endlessMsg(why) { const b = STORE.get('nk_endless', 0), rec = G.total >
 function endlessOver() { G.state = 'trans'; fadeT = 1; if (AC) { SFX.smear(1, 0); SFX.sting(.5) } setTimeout(() => { G.state = 'over'; $('hud').classList.remove('show'); ambOn(false); overScreen('The night will never end', endlessMsg(G.missed || 'You were wrong.')) }, 1500) }
 function judge(dir, viaStairs) {
   if (G.state !== 'play') return;
-  if (G.learn) { G.learn = false; G.began = true; G.time = 0; return newLoop(dir) }
+  if (G.learn) return prologueEnd();
   if (G.final && dir === 'fwd' && viaStairs) { G.state = 'trans'; fadeT = 1; stepsDown(); setTimeout(ending, 1500); return }
   const ok = (dir === 'back') === (G.an != null); G.lastCount = G.count; if (!G.final) G.marks += ok ? 'o' : 'x';
   G.missed = ok || SET.tell === false ? '' : G.an ? `You missed: ${G.an.name}` : 'Nothing was wrong.';
@@ -1232,10 +1280,10 @@ function judge(dir, viaStairs) {
   newLoop(dir)
 }
 function stepsDown() { if (AC) for (let i = 0; i < 5; i++) setTimeout(() => AC && SFX.step(.7 - i * .1, i % 2 ? .1 : -.1), 120 + i * 300) }
-const RUSH = { vend: 'girl_run', doll: 'girl_run', kid: 'kid', ryobo: 'ryobo_ghost', foot: 'crawl_rush', puddle: 'crawl_rush', hand: 'crawl_rush', box: 'crawl_rush', girl: 'girl_run', follow: 'girl_run', ceiling: 'hang_rush', hair: 'hang_rush', dark: 'tall_rush', shadow: 'tall_rush', knock: 'tall_rush', door: 'tall_rush', stain: 'girl_run', can: 'crawl_rush', tall: 'tall_rush', crawl: 'crawl_rush', hang: 'hang_rush', peek: 'girl_run', self: 'saki_rush' };
+const RUSH = { vend: 'girl_run', doll: 'girl_run', kid: 'kid', ryobo: 'ryobo_ghost', foot: 'crawl_rush', puddle: 'crawl_rush', hand: 'crawl_rush', box: 'crawl_rush', girl: 'girl_run', follow: 'girl_run', ceiling: 'hang_rush', hair: 'hang_rush', dark: 'tall_rush', shadow: 'tall_rush', knock: 'tall_rush', door: 'tall_rush', stain: 'girl_run', can: 'crawl_rush', tall: 'tall_rush', crawl: 'crawl_rush', hang: 'hang_rush', peek: 'girl_run', self: 'saki_rush', guard: 'guard_rush', nurse: 'nurse_rush', row: 'girl_run', lamp: 'girl_run' };
 let DA = null; /* 死亡の3D演出 */
 function die(kind) {
-  if (G.state !== 'play') return; G.state = 'death'; G.deaths++; tip('', 0);
+  if (G.state !== 'play' || G.learn) return; G.state = 'death'; if (kind === 'nurse' && AC && VO.v18) playVoice('v18', { pan: -.7, wet: .15, vol: 1.1, delay: 1.3 }); G.deaths++; tip('', 0);
   const d = DEATH[kind] || DEATH.foot;
   /* 襲ってくる方向：寮生ならその位置、それ以外は正面 */
   let tx, tz; if (['girl', 'follow', 'ceiling'].includes(kind)) { tx = GIRL.x; tz = GIRL.z } else { tx = P.x - Math.sin(P.yaw) * 2; tz = P.z - Math.cos(P.yaw) * 2 }
@@ -1352,7 +1400,7 @@ function ending() {
 function storyRun(id, pages, done, keep) {
   const box = $(id), el = $(id + 'Txt'); let bgs = box.querySelectorAll('.bg'); if (!bgs.length) { for (let i = 0; i < 2; i++) { const d = document.createElement('div'); d.className = 'bg'; box.prepend(d) } bgs = box.querySelectorAll('.bg') }
   let p = -1, l = 0, T = 0, cur = 0, img = null, over = false; bgs.forEach(b => b.classList.remove('on')); el.textContent = '';
-  const line = () => { T = 0; if (over) return; const L = pages[p][1]; if (l < L.length) { const s = document.createElement('div'); s.className = 'ln'; s.textContent = L[l++]; el.append(s); if (AC) SFX.pen(); T = setTimeout(line, 900 + L[l - 1].length * 95) } else T = setTimeout(page, 1500) };
+  const line = () => { T = 0; if (over) return; const L = pages[p][1]; if (l < L.length) { const s = document.createElement('div'); s.className = 'ln'; s.textContent = L[l++]; el.append(s); if (AC) SFX.pen(); T = setTimeout(line, 900 + L[l - 1].length * (/[a-z]{2}/.test(L[l - 1]) ? 40 : 95)) } else T = setTimeout(page, 1500) };
   const page = () => { T = 0; if (++p >= pages.length) { over = true; box.onpointerdown = null; done(); return } if (!(keep && p === pages.length)) el.textContent = ''; l = 0; const n = pages[p][0]; if (n !== img && IM[n]) { img = n; cur ^= 1; const b = bgs[cur]; b.style.backgroundImage = `url(${IM[n].src})`; b.style.backgroundPosition = ({ end5: '50% 50%', story2: '62% 50%', story1: '55% 50%', story3: '36% 50%', story4: '52% 50%', end1: '38% 50%', end2: '44% 50%', end3: '62% 50%', end4: '49% 50%' })[n] || 'center'; b.classList.remove('mv'); void b.offsetWidth; b.classList.add('on', 'mv'); bgs[cur ^ 1].classList.remove('on') } T = setTimeout(line, 700) };
   storyRun.stop = () => { over = true; clearTimeout(T); box.onpointerdown = null };
   box.onpointerdown = e => { if (e.target.closest('button') || over || !T) return; clearTimeout(T); if (l < pages[p][1].length) line(); else page() }; page()
@@ -1453,7 +1501,7 @@ function update(dt, t) {
     if (!P.entered && P.x > 7.65 && P.z > 0 && !P.warned) { P.warned = 1; tip('The round is not finished yet.', 3) }
     P3.x = P.x; P3.z = P.z; dt60 = dt; const an = G.an; if (an && an.update) an.update(S, dt);
     for (const tc of W.touch) if (tc.on && Math.hypot(P.x - tc.x, P.z - tc.z) < tc.r + .22) { die(tc.kind); break }
-  updateGirl(dt, t);
+  updateGirl(dt, t); if (PRO) updatePro(dt);
     { const lv = an && an.danger ? dangerLevel() : 0; P.roll = Math.sin(t * 1.3) * .012 * lv; if (lv > .55 && Math.random() < dt * 3 * lv) { const l = W.lights.filter(l => l.v > 0 && Math.abs(l.z - P.z) < 7)[0]; if (l) { const v0 = l.v; l.set(.05); setTimeout(() => { if (l.v < .1) l.set(v0) }, rnd(60, 160)); if (AC) SFX.crackle(spatial(l.x, l.z).pan) } } }
     if (an && an.danger && AC) { const lv = dangerLevel(); if (lv > .2) { heartT -= dt; if (heartT <= 0) { SFX.heart(lv); heartT = lerp(1.1, .42, lv) } } }
   }
@@ -1553,26 +1601,46 @@ function drawScare(t, w, h) {
 }
 
 /* ================= 画面遷移 ================= */
+/* 一回目の見回り：守衛とすれ違い、角を曲がると、物語のつづきへ */
+let PRO = null;
+function prologue() {
+  G.endless = false; G.daily = null; G.count = G.lastCount = G.loops = G.fails = G.deaths = G.f0 = G.time = G.total = 0; G.missed = ''; G.marks = ''; G.letter = 0; G.seen.clear(); G.first = true; G.learn = true;
+  show(null); $('hud').classList.add('show'); $('pSkip').style.display = 'block'; fade = 1; newLoop(); G.first = true; if (!G.clears) ctlHint(); awake(); PRO = null; loadCast().then(() => { if (G.learn && CAST.ok && !PRO) { const m = person('guard'); m.position.set(.8, 0, -9.5); world.add(m); PRO = { m, x: .8, z: -9.5, a: 0, sh: shadowBlob(.8, -9.5, .55, .45, .55) }; world.add(PRO.sh) } })
+}
+function updatePro(dt) {
+  const q = PRO, m = q.m; if (!G.learn || !m.parent) { PRO = null; return } const d = Math.hypot(P.x - q.x, P.z - q.z), stop = q.said && q.w < 3.4; let v = 0;
+  if (P.entered && P.z < 1.2 && !stop) { v = .95; if (q.z < HW) { q.z += v * dt; if (!q.said && d < 5) q.x += clamp((P.x > 0 ? -.95 : .95) - q.x, -dt * .7, dt * .7) } else q.x += v * dt; if (q.x > 9.5) { m.visible = false; q.sh.visible = false; PRO = null; return } }
+  if (!q.said && P.entered && d < 2.7) { q.said = 1; q.w = 0; const vo = VO.v16 ? playVoice('v16', { pan: spatial(q.x, q.z).pan * .6, wet: .2, vol: 1.2 }) : 0; tip('“Evening. ...Don’t fall asleep tonight.”', Math.max(4.2, vo + .8)) } if (q.said) q.w += dt;
+  if (v) { q.a += v * dt; if (q.a > .62) { q.a = 0; if (AC) { const s = spatial(q.x, q.z); SFX.step(.9 * s.vol, s.pan) } } }
+  const want = stop ? Math.atan2(P.x - q.x, P.z - q.z) * .55 : q.z >= HW ? Math.PI / 2 : 0; q.y = (q.y || 0) + clamp(want - (q.y || 0), -dt * 2, dt * 2); m.position.set(q.x, 0, q.z); q.sh.position.x = q.x; q.sh.position.z = q.z; m.rotation.set(0, q.y, 0); m.updateMatrixWorld(true); m.tick(dt, { move: v, look: d < 4.5 && !(q.said && q.w > 3.4), jaw: q.said && q.w < 2.6 ? .04 + Math.abs(Math.sin(q.w * 9)) * .08 : 0 })
+}
+function prologueStop() { G.learn = false; PRO = null; $('pSkip').style.display = 'none'; $('hud').classList.remove('show'); tip('', 0); ambOn(false); clr(); if (document.pointerLockElement) document.exitPointerLock() }
+function memoShow() { G.state = 'story'; fade = 0; fadeT = 0; show('memo'); if (AC) SFX.pen() }
+function prologueEnd() {
+  G.state = 'trans'; fadeT = 1; $('pSkip').style.display = 'none'; setTimeout(() => {
+    if (!G.learn) return; prologueStop(); G.state = 'story'; fade = 0; fadeT = 0; show('story'); storyRun('story', [
+      ['story3', ['Nothing unusual. Now I just go down the stairs.', 'Around the corner was the same hallway again.', 'I turned back. The same hallway.', 'However often I check, it is still 11 PM.']],
+      ['story4', ['A patrol card hangs on the wall, with my name on it.', 'Tucked behind it was an old note.']]], memoShow)
+  }, 1100)
+}
 function show(id) { ['title', 'story', 'memo', 'note', 'end', 'over', 'set', 'how'].forEach(s => $(s).classList.toggle('show', s === id)) }
 let musicT = null;
 function titleMusic(on) { if (musicT) { clearInterval(musicT); musicT = null } if (!on || !AC) return; const mel = [76, 72, 74, 67, 0, 69, 72, 71, 64, 0, 76, 79, 77, 74, 0, 72, 71, 69, 0, 0]; let i = 0; const play = () => { const n = mel[i % mel.length]; i++; if (!n) return; const f = 440 * Math.pow(2, (n - 69) / 12), t = AC.currentTime; tone(t, 1.6, { f, vol: .05, a: .002, wet: .7 }); tone(t, .9, { f: f * 2.01, vol: .012, a: .002, wet: .7 }) }; play(); musicT = setInterval(play, 520) }
 function titleScene() { buildWorld({ L: 22, count: 0, side: -1 }); world.add(GIRL.mesh); setGirl('girl_stare', 1.6); GIRL.mesh.position.set(.1, 0, -15); gatherLights(); P.x = .15; P.z = 1.0; P.yaw = 0; P.pitch = .02; P.bob = 0 }
-function toTitle() { titleScene(); G.state = 'title'; if (IM.title) { $('title').style.background = `#000 url(${IM.title.src}) center/cover no-repeat` } show('title'); $('hud').classList.remove('show'); ambOn(false); titleMusic(true); fade = 0; fadeT = 0; fadeCol = '0,0,0'; const L = ANOM; $('bNote').textContent = `Notes ${L.filter(a => G.found.has(a.id)).length}/${ANOM.length}`;
+function toTitle() { if (G.learn) prologueStop(); titleScene(); G.state = 'title'; if (IM.title) { $('title').style.background = `#000 url(${IM.title.src}) center/cover no-repeat` } show('title'); $('hud').classList.remove('show'); ambOn(false); titleMusic(true); fade = 0; fadeT = 0; fadeCol = '0,0,0'; const L = ANOM; $('bNote').textContent = `Notes ${L.filter(a => G.found.has(a.id)).length}/${ANOM.length}`;
   const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `Best clear  <b>${fmtT(b)}</b>` : '', d ? `Tonight’s best  <b>${fmtT(d)}</b>` : '', STORE.get('nk_true', 0) ? 'True ending reached' : ''].filter(Boolean).join('<i>／</i>'); const open = dayOpen(); $('bDaily').classList.toggle('lock', !open); $('bDaily').querySelector('small').innerHTML = open ? `${jst().slice(5).replace('-', '/')} · same for everyone` : '🔒 Clear once to unlock'; const eb = STORE.get('nk_endless', 0); $('bEndless').classList.toggle('lock', !open); $('bEndless').querySelector('small').innerHTML = open ? (eb ? `Longest: ${eb} h` : 'Until you make a mistake') : '🔒 Clear once to unlock' }
 const dayOpen = () => G.clears > 0 || STORE.get('nk_best', 0) > 0;
 $('bStart').onclick = () => {
-  initAudio(); titleMusic(false); show('story'); G.state = 'story'; storyRun('story', [
+  initAudio(); titleMusic(false); loadCast(); show('story'); G.state = 'story'; storyRun('story', [
     ['story1', ['Shimomizaka, a student dormitory on a snowy hill.', 'A night of snow. Only the second-floor hallway is lit.']],
-    ['story2', ['I am Saki Honjo, the part-time night guard.', 'My job is to walk the floor once every hour.', 'From 11 PM until 6 in the morning.', '...Tonight, I am terribly sleepy.']],
-    ['story3', ['I finished the 11 PM round and headed for the stairs.', 'Around the corner was the same hallway again.', 'I turned back. The same hallway.', 'However often I check, it is still 11 PM.']],
-    ['story4', ['A patrol card hangs on the wall, with my name on it.', 'Tucked behind it was an old note.']]], () => { show('memo'); if (AC) SFX.pen() })
+    ['story2', ['I am Saki Honjo, the part-time night guard.', 'My job is to walk the floor once every hour.', 'From 11 PM until 6 in the morning.', '...Tonight, I am terribly sleepy.']]], prologue)
 };
-function startRun(daily, endless) { G.endless = !!endless; G.total = 0; G.letter = 0; G.missed = ''; show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`Tonight’s Floor ${daily.slice(5).replace('-', '/')}. Everyone walks the same hallway.`, 5); if (endless) tip('A night without morning. It lasts until you make a mistake.', 5) }
+function startRun(daily, endless) { G.learn = false; $('pSkip').style.display = 'none'; loadCast(); G.endless = !!endless; G.total = 0; G.letter = 0; G.missed = ''; show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`Tonight’s Floor ${daily.slice(5).replace('-', '/')}. Everyone walks the same hallway.`, 5); if (endless) tip('A night without morning. It lasts until you make a mistake.', 5) }
 const goSound = m => { SET.mute = m; try { if (navigator.audioSession) navigator.audioSession.type = m ? 'ambient' : 'playback' } catch (e) { } initAudio(); applySet(); startRun() };
 $('bGo').onclick = () => goSound(false); $('bGoMute').onclick = () => goSound(true);
 $('bEndless').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bEndless'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); startRun(null, true) };
-$('bDaily').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bDaily'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); const t = $('bDaily').firstChild, o = t.textContent; t.textContent = 'Loading...'; try { await Promise.all([VP, PHP]) } catch (e) { } t.textContent = o; startRun(jst()) };
-$('bSkip').onclick = () => { storyRun.stop && storyRun.stop(); show('memo') };
+$('bDaily').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bDaily'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); const t = $('bDaily').firstChild, o = t.textContent; t.textContent = 'Loading...'; try { await Promise.all([VP, PHP, loadCast()]) } catch (e) { } t.textContent = o; startRun(jst()) };
+$('bSkip').onclick = () => { storyRun.stop && storyRun.stop(); memoShow() }; $('pSkip').onclick = () => { if (!G.learn) return; prologueStop(); memoShow() };
 $('bHow').onclick = () => { initAudio(); show('how') }; $('bHowClose').onclick = () => show('title');
 $('bShare').onclick = () => share(true); $('bOverShare').onclick = () => share(false);
 $('bNote').onclick = () => { const L = ANOM; $('noteCnt').textContent = `Found ${L.filter(a => G.found.has(a.id)).length} / ${ANOM.length} · ${rankOf(L.filter(a => G.found.has(a.id)).length, ANOM.length)} · Escapes: ${G.clears}`; $('letters').innerHTML = LETTERS.map((q, i) => foundN() >= letterAt(i) ? `<div class="lt">${q[1].replace(/\n/g, '<br>')}</div>` : i === lettersOpen() ? `<div class="lt no">Next letter from Sayo: find ${letterAt(i) - foundN()} more</div>` : '').join(''); $('noteList').innerHTML = L.map(a => G.found.has(a.id) ? `<li>${a.name}</li>` : '<li class="no">???</li>').join(''); show('note') };
@@ -1585,7 +1653,7 @@ $('bEnd').onclick = () => { $('endBtns').style.display = 'none'; $('endStat').te
 const nImg = OPT.length; let nDone = 0; await Promise.all(NEED.concat(OPT).map(n => loadImg(n).then(() => { $('load').textContent = `Loading  ${++nDone / nImg * 100 | 0}%` })));
 makeTextures(); useAITextures(); makeMats(); await loadHuman(); GIRL.mesh = person('girl');
 if (IM.title) $('title').style.backgroundImage = `url(${IM.title.src})`;
-$('load').style.display = 'none'; toTitle(); requestAnimationFrame(frame); (async () => { for (const n of LATE.slice(0, 4)) await loadImg(n) })(); PHP = Promise.all(PHV.map(loadImg));
+$('load').style.display = 'none'; toTitle(); requestAnimationFrame(frame); (async () => { for (const n of LATE.slice(0, 4)) await loadImg(n) })(); PHP = Promise.all(PHV.map(loadImg)); setTimeout(loadCast, 2500);
 let endReq = false; function loadEnd() { if (endReq) return; endReq = true; LATE.slice(4).forEach(loadImg) }
 cv.addEventListener('webglcontextlost', e => { e.preventDefault(); $('load').innerHTML = 'The display has stopped.<br>Please reload the page.'; $('load').style.display = 'flex' });
 
