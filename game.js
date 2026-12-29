@@ -1256,6 +1256,8 @@ function updateDeath(dt) {
 }
 /* 応援（投げ銭）ページ。URLを入れると、クリア画面とタイトルにボタンが出る */
 const SUPPORT_URL = 'https://ofuse.me/yorumame';
+const YT_URL = 'https://www.youtube.com/@orirarenai_nikai';
+for (const e of document.querySelectorAll('.yt')) e.onclick = () => window.open(YT_URL, '_blank', 'noopener');
 for (const e of document.querySelectorAll('.sup')) { e.style.display = SUPPORT_URL ? '' : 'none'; e.onclick = () => window.open(SUPPORT_URL, '_blank', 'noopener') }
 const SHARE_URL = 'https://orirarenai-nikai.github.io/';
 const foundN = () => ANOM.filter(a => G.found.has(a.id)).length;
