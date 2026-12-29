@@ -1,0 +1,1 @@
+{"name": "No Way Down", "short_name": "No Way Down", "start_url": "./en", "scope": "./", "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "orientation": "any", "background_color": "#000000", "theme_color": "#000000", "lang": "en", "icons": [{"src": "icon.png", "sizes": "256x256", "type": "image/png"}]}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#000">
+<title>No Way Down | Free browser anomaly horror game</title>
+<meta name="description" content="If something is wrong, turn back. Survive the night shift on the second floor of a Japanese dormitory until 6 AM. A free 3D anomaly-spotting horror game for phone and PC browsers.">
+<link rel="alternate" hreflang="ja" href="https://orirarenai-nikai.github.io/"><link rel="alternate" hreflang="en" href="https://orirarenai-nikai.github.io/en"><link rel="alternate" hreflang="x-default" href="https://orirarenai-nikai.github.io/en"><link rel="canonical" href="https://orirarenai-nikai.github.io/en">
+<meta property="og:type" content="website"><meta property="og:site_name" content="No Way Down"><meta property="og:locale" content="en_US">
+<meta property="og:title" content="No Way Down"><meta property="og:description" content="If something is wrong, turn back. Survive the night shift on the second floor of a Japanese dormitory until 6 AM. A free 3D anomaly-spotting horror game for phone and PC browsers.">
+<meta property="og:url" content="https://orirarenai-nikai.github.io/en"><meta property="og:image" content="https://orirarenai-nikai.github.io/ogp_en.jpg?v=eb48e347"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="No Way Down"><meta name="twitter:description" content="If something is wrong, turn back. Survive the night shift on the second floor of a Japanese dormitory until 6 AM. A free 3D anomaly-spotting horror game for phone and PC browsers."><meta name="twitter:image" content="https://orirarenai-nikai.github.io/ogp_en.jpg?v=eb48e347">
+<link rel="manifest" href="manifest.en.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><meta name="apple-mobile-web-app-title" content="No Way Down">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#000;color:#ddd;overflow:hidden;
+ font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP",serif;
+ -webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.scr{position:fixed;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:10;padding:6%}
+.scr.show{display:flex}
+#title{background:transparent}
+#title .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,.25),rgba(0,0,0,.88))}
+#title .in{position:relative}
+#title .sub{font-size:clamp(10px,2.4vw,13px);letter-spacing:.35em;color:#8d8d8d}
+#title h1{font-size:clamp(34px,9vw,76px);margin:.15em 0 .25em;letter-spacing:.16em;font-weight:600;color:#ece8e1;text-shadow:0 0 20px #000}
+#title .lead{font-size:clamp(12px,3vw,15px);line-height:2;color:#bcbcbc;margin:0 0 1.6em}
+.mbtn{display:block;margin:10px auto;min-width:240px;border:1px solid #555;background:rgba(0,0,0,.6);color:#e3e3e3;
+ font:inherit;font-size:17px;letter-spacing:.25em;padding:13px 18px;border-radius:6px;cursor:pointer}
+.mbtn:active{background:#222}.mbtn.dim{font-size:14px;border-color:#333;color:#999}
+.lnk{background:none;border:0;color:#d8c48a;font:inherit;padding:6px 10px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;pointer-events:auto}#title .foot{line-height:1.7;position:absolute;bottom:4%;left:0;right:0;font-size:11px;color:#666;letter-spacing:.12em}
+#best{font-size:13px;letter-spacing:.1em;color:#b7a67a;min-height:1.5em;margin-bottom:.4em}#best b{color:#f0dfae;font-weight:600}#best i{color:#555;font-style:normal;margin:0 .6em}
+.mbtn.day{border-color:#7a2a22;padding:9px 18px;color:#f0d9d2}.mbtn.day small{display:block;font-size:10.5px;letter-spacing:.06em;color:#b08a82;margin-top:3px}
+.mbtn.day.lock{border-color:#3a3230;color:#8d8380}.mbtn.day.lock small{color:#857772}.mbtn.nope{animation:nope .35s}@keyframes nope{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.duo{display:flex;gap:10px;justify-content:center}.duo .mbtn{min-width:0!important;flex:1;padding:9px 8px!important;letter-spacing:.06em;white-space:nowrap}.duo .mbtn small{white-space:nowrap;letter-spacing:0}#tip b{color:#ffb09c;font-weight:600}
+#letters{width:min(600px,98%);margin:0 auto 14px}.lt{background:#d9cda9;color:#241a10;padding:14px 18px;margin:0 0 8px;font-size:15px;line-height:1.9;text-align:left;border-radius:2px;box-shadow:0 2px 10px #000}.lt.no{background:none;box-shadow:none;border:1px dashed #5a4b34;color:#a8946a;text-align:center;font-size:13px;padding:9px}
+.row{display:flex;gap:8px;justify-content:center}.row .mbtn{min-width:0;margin:4px 0;padding:11px 14px;letter-spacing:.1em;font-size:13px;white-space:nowrap;color:#b5b5b5;border-color:#444}
+#end::before{content:'';position:absolute;inset:0;background:#000;opacity:0;transition:opacity 1.5s;z-index:1;pointer-events:none}#end.dim::before{opacity:.62}#endBtns{display:none;gap:12px;margin-top:18px;position:relative;z-index:2;flex-wrap:wrap;justify-content:center}#endBtns .mbtn{min-width:180px;margin:0}
+#bSkip{position:absolute;right:calc(16px + env(safe-area-inset-right));top:calc(14px + env(safe-area-inset-top));z-index:3;background:rgba(0,0,0,.4);border:1px solid #555;color:#ccc;font:inherit;font-size:13px;padding:9px 14px;border-radius:20px}
+#how{background:rgba(0,0,0,.92);padding:3vh 5%}#how h2{letter-spacing:.3em;font-weight:500;margin:0 0 .5em}.hb{overflow-y:auto;touch-action:pan-y;-webkit-overflow-scrolling:touch;max-width:680px;width:100%;text-align:left;font-size:14.5px;line-height:1.75;color:#cfcfcf}.hb b{color:#f0dfae;font-weight:600}.goal{text-align:center;font-size:16px;margin:.2em 0 .9em}.hc{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hc section{border:1px solid #333;border-radius:8px;padding:10px;text-align:center;background:#0b0d0c}.hc h3{margin:.2em 0 0;font-size:16px;font-weight:600}.hc p{margin:.1em 0 0}.hc svg{width:100%;max-width:220px}
+.w{fill:none;stroke:#5a625d;stroke-width:2}.g{fill:none;stroke:#5fbf87;stroke-width:3;stroke-dasharray:6 5}.gf{fill:#5fbf87}.r{fill:none;stroke:#d9574a;stroke-width:3;stroke-dasharray:6 5}.rf{fill:#d9574a}.p{fill:#e8e4da}.x{fill:#3a0f0c;stroke:#d9574a;stroke-width:2}.q{fill:#ff9c8f;font-size:16px;text-anchor:middle}.hb ul{padding-left:1.3em;margin:.9em 0}.hb table{border-collapse:collapse;width:100%;font-size:13.5px}.hb th,.hb td{border-bottom:1px solid #2a2a2a;padding:5px 8px;font-weight:400}.hb th{color:#8d8d8d}.tipz{color:#a9a9a9;font-size:13.5px}
+@media (max-height:660px) and (orientation:portrait){#title .lead{margin-bottom:.5em;line-height:1.7}#title h1{font-size:34px;letter-spacing:.08em}#title .foot{font-size:9px;line-height:1.5;bottom:1.5%}#title .in{margin-bottom:46px}}
+@media (min-width:760px) and (min-height:661px){#title .in{margin-bottom:84px}#title .foot{bottom:2%}#title .lead{font-size:18px}#title .sub{font-size:15px}.mbtn{font-size:20px;min-width:300px}.mbtn.dim{font-size:16px}.mbtn.day small{font-size:13px}.row .mbtn{font-size:16px;padding:13px 20px}#best{font-size:16px}#title .foot{font-size:12.5px}#shr .mbtn{font-size:18px;padding:14px 24px}.paper{font-size:18px;width:min(92%,600px)}.hb{font-size:17px;max-width:820px}#story .txt,#end .txt{font-size:22px}#end .txt{max-width:820px}#end .stat{font-size:16px}#tip{font-size:18px}#ctl{font-size:17px!important}body:not(.kb) #turn{width:92px;height:92px;font-size:16px;bottom:calc(56px + env(safe-area-inset-bottom))}body:not(.kb) #run{width:84px;height:84px;font-size:16px;right:calc(126px + env(safe-area-inset-right));bottom:calc(40px + env(safe-area-inset-bottom))}#set label{font-size:18px}#note li{font-size:15px}}
+@media (max-height:660px) and (orientation:landscape){#title .sub{display:none}#title .lead{margin-bottom:.3em;line-height:1.55}#title h1{font-size:38px}.mbtn{padding:8px 16px;margin:5px auto}.main{display:flex;gap:12px;justify-content:center;align-items:stretch}.main .mbtn{margin:0}.row{margin-top:8px}#title .in{margin-bottom:40px}#title .foot{font-size:9px;line-height:1.5;bottom:1.5%}.hb{font-size:13px}#how{padding:1.5vh 5%}#how h2{font-size:17px}.hc svg{max-width:130px}}
+#story{background:#000;justify-content:flex-end;padding-bottom:9vh;overflow:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.4s}.bg.on{opacity:1}.bg.mv{animation:kb 16s ease-out forwards}@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.11)}}
+#story::after,#end::after{z-index:1;content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.1) 30%,rgba(0,0,0,.86));pointer-events:none}
+.txt,#endStat,#bEnd{position:relative;z-index:2}.ln{animation:ln .9s both}@keyframes ln{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+#set{background:rgba(0,0,0,.9);gap:4px}#set h2{letter-spacing:.3em;font-weight:500;margin:0 0 .6em}#set label{display:flex;align-items:center;justify-content:space-between;gap:20px;width:min(92%,430px);padding:11px 0;border-bottom:1px solid #262626;font-size:15px;color:#ccc}#set input[type=range]{width:180px;height:30px;accent-color:#c9b27a}#set input[type=checkbox]{width:26px;height:26px;accent-color:#c9b27a}
+#tip{box-sizing:border-box;padding-left:66px!important;padding-right:66px!important}
+#gear{position:fixed;right:calc(14px + env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top));width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.3);color:#bbb;font-size:20px;pointer-events:auto;touch-action:none}
+#joy{transition:opacity .25s;opacity:.55}#joy.act{opacity:1}#joy.push{border-color:rgba(255,226,160,.8)}
+body.lefty #joy{left:auto;right:calc(18px + env(safe-area-inset-right))}body.lefty #turn{right:auto;left:calc(18px + env(safe-area-inset-left))}body.lefty #run{right:auto;left:calc(104px + env(safe-area-inset-left))}
+#story .txt{text-shadow:0 1px 8px #000,0 0 3px #000;max-width:720px;font-size:clamp(14px,3.6vw,19px);line-height:2.2;color:#eee;white-space:pre-line;min-height:8.8em}
+#memo .duo .mbtn{font-size:15px;letter-spacing:0}#memo{background:rgba(0,0,0,.85)}
+.paper{background:#e6e0d1;color:#2a2622;width:min(92%,480px);padding:22px 24px 18px;text-align:left;box-shadow:0 8px 40px #000;
+ transform:rotate(-1.4deg);font-size:clamp(13px,3.3vw,16px);line-height:1.9;font-family:"Klee One","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif}
+.paper h3{margin:0 0 .5em;font-size:1.1em;letter-spacing:.12em;border-bottom:1px solid #9b9384;padding-bottom:.3em}
+.paper ol{margin:0;padding-left:1.3em}.paper li{margin:.2em 0}
+.paper .sig{text-align:right;margin-top:.6em;font-size:.9em;color:#5c554a}
+.paper b{color:#8a1b12}
+#note{touch-action:pan-y;background:rgba(0,0,0,.93);overflow:auto;justify-content:flex-start}
+#note h2{letter-spacing:.3em;font-weight:500;margin:.4em 0 .2em}
+#note .cnt{color:#888;font-size:13px;margin-bottom:12px}
+#note ul{list-style:none;padding:0;margin:0 auto 16px;width:min(600px,98%);display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#note li{border:1px solid #2c2c2c;padding:8px 6px;font-size:13px;color:#bbb;border-radius:4px}
+#note li.no{color:#444}
+#end{background:#000;overflow:hidden;justify-content:flex-end;padding-bottom:7vh}#end .txt{text-shadow:0 1px 8px #000,0 0 4px #000}#end #endStat{text-shadow:0 1px 6px #000;color:#ddd!important}
+#over{background:rgba(0,0,0,.88)}#over .txt{color:#d33}#over .stat{margin-top:1em;font-size:14px;color:#999}
+#end .txt{max-width:620px;font-size:clamp(14px,3.4vw,18px);line-height:2.3;white-space:pre-line;color:#ccc}
+#end .stat{margin-top:1.4em;font-size:13px;color:#888;line-height:1.9}
+#hud{position:fixed;inset:0;pointer-events:none;z-index:5;display:none}
+#hud.show{display:block}
+#joy{position:fixed;left:calc(18px + env(safe-area-inset-left));bottom:calc(22px + env(safe-area-inset-bottom));width:130px;height:130px;border-radius:50%;
+ border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.04);pointer-events:auto;touch-action:none}
+#knob{position:absolute;left:40px;top:40px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3)}
+#turn{position:fixed;right:calc(18px + env(safe-area-inset-right));bottom:calc(40px + env(safe-area-inset-bottom));width:74px;height:74px;border-radius:50%;
+ border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.35);color:#ccc;font:inherit;font-size:13px;pointer-events:auto;letter-spacing:.05em;line-height:1.3}
+#turn:active{background:rgba(255,255,255,.12)}
+#run{position:fixed;right:calc(104px + env(safe-area-inset-right));bottom:calc(30px + env(safe-area-inset-bottom));width:66px;height:66px;border-radius:50%;
+ border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.35);color:#ccc;font:inherit;font-size:13px;pointer-events:auto;touch-action:none}
+#run.on{background:rgba(255,255,255,.18);color:#fff}
+#stamBox{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));width:120px;height:3px;margin-left:-60px;background:rgba(255,255,255,.12);opacity:0;transition:opacity .4s}
+#stam{height:100%;width:100%;background:rgba(220,220,220,.7)}
+#tip{position:fixed;left:0;right:0;top:calc(14px + env(safe-area-inset-top));text-align:center;font-size:clamp(12px,3vw,15px);color:#ccc;
+ text-shadow:0 0 6px #000,0 0 2px #000;pointer-events:none;z-index:6;transition:opacity .8s;opacity:0;padding:0 8%}
+#load{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;color:#666;font-size:13px;letter-spacing:.3em;z-index:20;background:#000}
+body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;height:40px}
+#ctl{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);max-width:92vw;background:rgba(0,0,0,.62);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:9px 16px;color:#cfcfcf;font-size:14px;line-height:1.8;text-align:center;opacity:0;transition:opacity .8s;pointer-events:none}#ctl span{display:inline-block;white-space:nowrap}#ctl b{color:#f0dfae;font-weight:600}#ctl.on{opacity:1}body:not(.kb) #ctl{bottom:calc(172px + env(safe-area-inset-bottom));font-size:13px}
+@media (max-height:520px){body:not(.kb) #ctl{bottom:calc(20px + env(safe-area-inset-bottom));max-width:44vw}}
+#shr{background:rgba(0,0,0,.94);z-index:12;padding:calc(12px + env(safe-area-inset-top)) 16px calc(12px + env(safe-area-inset-bottom));gap:10px}#shrImg{max-width:min(92vw,560px);max-height:58vh;border-radius:6px;box-shadow:0 0 0 1px #333,0 10px 50px #000;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto;pointer-events:auto}#shrImg:not([src]){display:none}#shrMsg{min-height:1.6em;font-size:13px;color:#c9b27a}#shr .bt{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#shr .mbtn{min-width:0;margin:0;padding:12px 18px;font-size:15px;letter-spacing:.08em}#shrGo{background:#7a1d14;border-color:#b3392b}
+@media (max-height:520px){#shr{flex-direction:row;flex-wrap:wrap}#shrImg{max-height:84vh;max-width:46vw}#shr .side{max-width:46vw}}
+@media (max-width:480px){#title .foot{letter-spacing:.02em}}@media (max-height:480px){#title .foot .lnk{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:6px;z-index:2}#title .foot .lnk+br{display:none}}
+</style>
+<style>.mbtn{letter-spacing:.06em}.row .mbtn{letter-spacing:.02em}#title h1{letter-spacing:.06em}#title .sub{letter-spacing:.12em}#title .foot{letter-spacing:.03em}#how h2,#set h2,#note h2{letter-spacing:.12em}#overHead{letter-spacing:.1em!important}.paper{font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive;line-height:1.6}#story .txt,#end .txt{line-height:1.75}#load{letter-spacing:.15em}#endBtns .mbtn{min-width:0;padding:11px 16px;font-size:15px}@media (max-width:480px){#title .foot{font-size:9.5px;line-height:1.45}}</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<canvas id="fx"></canvas>
+<div id="tip"></div>
+<div id="hud"><div id="joy"><div id="knob"></div></div><button id="turn">Turn<br>back</button><button id="run">Run</button><button id="gear" aria-label="Settings">≡</button><div id="ctl"></div><div id="stamBox"><div id="stam"></div></div></div>
+<div id="title" class="scr">
+ <div class="shade"></div>
+ <div class="in">
+  <div class="sub">降りられない二階 · Shimomizaka Girls’ Dormitory</div>
+  <h1>No Way Down</h1>
+  <div class="lead">Every corner leads to the same hallway.<br>Seven rounds until morning.</div>
+  <div id="best"></div>
+  <div class="main"><button class="mbtn" id="bStart">Start</button>
+  <div class="duo"><button class="mbtn day" id="bDaily"><span>Tonight’s Floor</span><small></small></button><button class="mbtn day" id="bEndless"><span>Endless Night</span><small></small></button></div></div>
+  <div class="row"><button class="mbtn dim" id="bHow">How to play</button><button class="mbtn dim" id="bNote">Notes</button><button class="mbtn dim" id="bSet">Settings</button></div>
+ </div>
+ <div class="foot"><button class="sup lnk" style="display:none">Made by Yorumame Works (support us)</button><br>Headphones recommended / Contains loud sounds and jump scares. Voices are in Japanese.<br>This story is fiction. Any resemblance to real people, groups or buildings is coincidental.<br>3D human models: Microsoft Rocketbox (MIT License)</div>
+</div>
+<div id="story" class="scr"><div class="txt" id="storyTxt"></div><button id="bSkip">Skip ≫</button></div>
+<div id="memo" class="scr">
+ <div class="paper">
+  <h3>If you cannot get down from the second floor</h3>
+  <ol>
+   <li>Walk the hallway. Look for anything <b>different</b> from usual.</li>
+   <li>If something is different, <b>turn back</b> at once.</li>
+   <li>If nothing is wrong, go on <b>around the far corner</b>.</li>
+   <li>Each correct round earns <b>one stamp</b> on your card. One mistake sends you back to <b>11 PM</b>.</li>
+   <li>After seven rounds, at <b>6 AM</b>, you may go home.</li>
+   <li>If you are wrong, your card will be <b>torn</b>.</li>
+   <li>You will pass the girl from Room 208. <b>Do not speak to her.</b></li>
+  </ol>
+  <div class="sig">From the last night guard</div>
+ </div>
+ <div class="duo" style="margin-top:14px;width:min(92%,520px)"><button class="mbtn" id="bGo">🔊 Start with sound</button><button class="mbtn dim" id="bGoMute">🔇 Start muted</button></div>
+</div>
+<div id="note" class="scr"><h2>Anomaly Notes</h2><div class="cnt" id="noteCnt"></div><div id="letters"></div><ul id="noteList"></ul><button class="mbtn" id="bNoteClose">Back</button></div>
+<div id="over" class="scr"><div class="txt" id="overHead" style="font-size:22px;letter-spacing:.2em">PATROL FAILED</div><div class="stat" id="overMsg"></div><button class="mbtn" id="bRetry" style="margin-top:24px">Retry</button><button class="mbtn" id="bOverTitle" style="margin-top:12px">Title</button><button class="mbtn dim" id="bOverShare">Share result</button></div>
+<div id="end" class="scr"><div class="txt" id="endTxt"></div><div class="stat" id="endStat"></div><div id="endBtns"><button class="mbtn" id="bShare">Share result</button><button class="mbtn sup" style="display:none">Support the maker</button><button class="mbtn" id="bEnd">Title</button></div></div>
+<div id="how" class="scr"><h2>How to play</h2><div class="hb">
+ <p class="goal">Find what is <b>different (an anomaly)</b> and patrol the second floor until <b>6 AM</b>.</p>
+ <div class="hc"><section><svg viewBox="0 0 200 96"><path d="M10 74H150V18" class="w"/><path d="M10 88H164V18" class="w"/><path d="M24 81H157V34" class="g"/><path d="M150 42l7-12 7 12z" class="gf"/><circle cx="24" cy="81" r="6" class="p"/></svg><h3>Nothing wrong</h3><p>Go <b>around the far corner</b></p></section>
+ <section><svg viewBox="0 0 200 96"><path d="M10 40H190M10 84H190" class="w"/><circle cx="150" cy="62" r="13" class="x"/><text x="150" y="68" class="q">?</text><path d="M118 72C92 86 66 82 44 64" class="r"/><path d="M50 58l-12 0 6 11z" class="rf"/><circle cx="122" cy="66" r="6" class="p"/></svg><h3>Something wrong</h3><p><b>Turn back</b> at once</p></section></div>
+ <ul><li>Right: <b>one stamp</b> on your card, and one hour passes.</li><li>Wrong: your card is torn and you start over from <b>11 PM</b>. (A torn card is not an anomaly.)</li><li>Collect seven stamps to reach <b>6 AM</b> and go home.</li><li>Some anomalies attack, and they are <b>fast</b>. Spot them from far away and run back.</li><li>The girl from Room 208 is always in the hallway. <b>If she looks different, she is an anomaly.</b></li></ul>
+ <table><tr><th></th><th>Phone / tablet</th><th>Computer</th></tr><tr><td>Walk</td><td>Drag on the left side</td><td>W A S D</td></tr><tr><td>Look</td><td>Drag on the right side</td><td>Mouse / ← →</td></tr><tr><td>Run</td><td>Push the stick far / “Run”</td><td>Shift</td></tr><tr><td>Turn around</td><td>“Turn back”</td><td>Q</td></tr><tr><td>Settings</td><td>≡ at top right</td><td>P</td></tr></table>
+ <p class="tipz"><b>Tonight’s Floor</b> changes every day at midnight Japan time. <b>Clear the game once</b> to unlock it. Everyone faces the same anomalies in the same order.<br><b>Endless Night</b> goes on until your first mistake. It also unlocks after one clear.<br>As you find anomalies, <b>letters from Sayo</b> arrive in your Notes.<br>And if you reach morning without ever being sent back...<br>Your best time and Notes are saved automatically in this browser.</p></div><button class="mbtn" id="bHowClose">Back</button></div>
+<div id="shr" class="scr"><img id="shrImg" alt="Patrol result"><div class="side"><div id="shrMsg"></div><div class="bt"><button class="mbtn" id="shrGo">Share with image</button><button class="mbtn" id="shrX">Post on X</button><button class="mbtn" id="shrSave">Save image</button><button class="mbtn dim" id="shrClose">Close</button></div></div></div>
+<div id="set" class="scr"><h2>Settings</h2>
+ <label>Look speed<input type="range" id="sSens" min="0.4" max="2.4" step="0.1"></label>
+ <label>Volume<input type="range" id="sVol" min="0" max="1.4" step="0.1"></label>
+ <label>Camera sway<input type="range" id="sBob" min="0" max="1" step="0.1"></label>
+ <label>Push the stick far to run<input type="checkbox" id="sPush"></label>
+ <label>Left-handed layout<input type="checkbox" id="sLeft"></label>
+ <label>Invert up / down<input type="checkbox" id="sInv"></label>
+ <label>Play muted (no sound-only anomalies)<input type="checkbox" id="sMute"></label>
+ <label>Tell me which anomaly I missed<input type="checkbox" id="sTell"></label>
+ <button class="mbtn dim" id="bFull" style="margin-top:16px">Fullscreen on / off</button><button class="mbtn" id="bResume" style="margin-top:8px">Back</button><button class="mbtn dim" id="bQuit">Title</button></div>
+<a id="lang" href="./" style="position:fixed;left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));z-index:11;color:#cfcfcf;background:rgba(0,0,0,.55);border:1px solid #555;border-radius:18px;padding:8px 14px;font:14px sans-serif;text-decoration:none">日本語</a><script>(function(){var a=document.getElementById("lang"),t=document.getElementById("title");a.onclick=function(){try{localStorage.setItem("nk_lang",'"ja"')}catch(e){}};new MutationObserver(function(){a.style.display=t.classList.contains("show")?"":"none"}).observe(t,{attributes:true,attributeFilter:["class"]});a.style.display="none"})()</script>
+<div id="load">Loading</div>
+<script>try{var m=/^#k=(.+)$/.exec(location.hash);if(m){history.replaceState(null,'',location.pathname);var k=JSON.parse(decodeURIComponent(m[1])),S=localStorage;if(!S.getItem('nk_best')&&!S.getItem('nk_found')){['nk_best','nk_clears','nk_true'].forEach(function(n){if(typeof k[n]==='number'&&isFinite(k[n])&&k[n]>0)S.setItem(n,JSON.stringify(k[n]))});if(Array.isArray(k.nk_found))S.setItem('nk_found',JSON.stringify(k.nk_found.filter(function(x){return typeof x==='string'&&/^[a-z0-9_]{1,24}$/.test(x)}).slice(0,200)))}}}catch(e){}addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')document.getElementById('load').innerHTML='The site is busy.<br>Please try again in a moment.'},true);if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
+<script type="module" src="game.en.js?v=f3393547"></script>
+</body>
+</html>
