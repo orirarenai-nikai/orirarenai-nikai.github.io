@@ -1062,7 +1062,7 @@ const ANOM = [
   { id: 'vm_blood', name: 'Every drink is dark red', tier: 2, cfg(C) { C.vendO = { mode: 'blood' } } },
   { id: 'vm_gone', name: 'The vending machine is gone', tier: 2, setup() { W.vend.g.visible = false; W.vend.L.intensity = 0 } },
   { id: 'vm_turn', name: 'The vending machine faces the wall', tier: 1, setup() { const g = W.vend.g; g.rotation.y = Math.PI / 2; g.position.x -= .78; W.vend.L.intensity = .5; W.vend.L.position.z = .8; W.vend.pool.visible = false } },
-  { id: 'vm_drop', name: 'A can drops, but no one bought it', tier: 2, setup(S) { S.t = -1 }, update(S, dt) { const d = Math.hypot(P.x - 1.2 - DX, P.z + 4.03); if (S.t < 0) { if (d < 2.6 && P.entered) { S.t = 0; if (AC) SFX.gatan(1, spatial(1.2 + DX, -4.03).pan); S.c = new THREE.Mesh(VG.can, VG.m01 || new THREE.MeshLambertMaterial({ color: 0x6e1f16 })); S.c.userData.shared = true; S.c.rotation.x = Math.PI / 2; S.c.visible = false; world.add(S.c) } return } S.t += dt; W.vend.flap.rotation.x = -.06 - Math.max(0, Math.sin(clamp((S.t - .2) * 3, 0, Math.PI))) * .7; const k = clamp((S.t - .5) / 1.6, 0, 1); S.c.visible = k > 0; S.c.position.set(1.22 + DX - (1 - (1 - k) ** 2) * .9, .16 - Math.min(1, k * 6) * .13, -4.0); S.c.rotation.y = -k * 14 } },
+  { id: 'vm_drop', name: 'A can drops, but no one bought it', tier: 2, setup(S) { S.t = -1 }, update(S, dt) { const d = Math.hypot(P.x - 1.2 - DX, P.z + 4.03); if (S.t < 0) { if (d < 2.6 && P.entered) { S.t = 0; if (AC) SFX.gatan(1.7, spatial(1.2 + DX, -4.03).pan); S.c = new THREE.Mesh(VG.can, VG.m01 || new THREE.MeshLambertMaterial({ color: 0x6e1f16 })); S.c.userData.shared = true; S.c.rotation.x = Math.PI / 2; S.c.visible = false; world.add(S.c) } return } S.t += dt; W.vend.flap.rotation.x = -.06 - Math.max(0, Math.sin(clamp((S.t - .2) * 3, 0, Math.PI))) * .7; const k = clamp((S.t - .5) / 1.6, 0, 1); S.c.visible = k > 0; S.c.position.set(1.22 + DX - (1 - (1 - k) ** 2) * .9, .16 - Math.min(1, k * 6) * .13, -4.0); S.c.rotation.y = -k * 14 } },
   { id: 'vm_face', name: 'Someone is inside the vending machine', tier: 1, danger: 'vend', cfg(C) { C.vendO = { inside: 1 } }, setup(S) { S.m = new Human('girl_stare'); S.m.lookAtP = P3; S.m.position.set(0, -.36, .4); W.vend.g.add(S.m); touchable(1.1 + DX, -4.03, .72, 'vend') }, update(S, dt) { S.m.updateMatrixWorld(true); S.m.tick(dt, { look: 1 }); const d = Math.hypot(P.x - 1.1 - DX, P.z + 4.03); if (d < 3 && S.m.v !== 'girl_smile') { S.m.setLook('girl_smile'); if (AC) SFX.crackle(spatial(1.2 + DX, -4).pan) } } },
   { id: 'vm_hand', name: 'An arm sticks out of the vending machine', tier: 1, danger: 'vend', setup(S) { S.m = new Human('girl_reach'); S.m.position.set(.12, -1.06, .57); W.vend.g.add(S.m); W.vend.flap.rotation.x = -1.15; touchable(1.0 + DX, -4.03, .8, 'vend') }, update(S, dt) { const m = S.m, b = Math.sin(m.t * 1.6) * .1; m.updateMatrixWorld(true); m.tick(dt, {}); m.aim('R UpperArm', 'R Forearm', .1, -.16, 1); m.aim('R Forearm', 'R Hand', .1 + b, .34, 1); m.aim('R Hand', 'R Finger2', b * 2, .5, 1); m.claw('R', .25 + Math.sin(m.t * 5) * .2); m.aim('L UpperArm', 'L Forearm', .1, -1, 0); m.aim('L Forearm', 'L Hand', 0, -1, 0) } },
   { id: 'vm_side', name: 'Someone stands in the gap beside the vending machine', tier: 1, danger: 'vend', girl: { absent: true }, setup(S) { W.vend.bin.visible = false; S.m = new Human('girl_wall'); S.m.lookAtP = P3; S.m.position.set(.74, 0, .34); S.m.rotation.y = Math.PI; W.vend.g.add(S.m); touchable(1.15 + DX, -3.29, .8, 'vend') }, update(S, dt) { S.m.updateMatrixWorld(true); S.m.tick(dt, { pose: 'wall' }) } },
@@ -1175,15 +1175,19 @@ const jst = () => new Date(Date.now() + 324e5).toISOString().slice(0, 10);
 G.rnd = Math.random;
 function seedRnd() { if (!G.daily) { G.rnd = Math.random; return } let a = (+G.daily.replace(/-/g, '') * 97 + G.loops * 7919) | 0; G.rnd = () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }; G.rnd() }
 const fmtT = t => { const m = t / 60 | 0, s = t - m * 60; return (m ? m + 'm ' : '') + (s < 10 && m ? '0' : '') + s.toFixed(1) + 's' };
+/* まだ一度もクリアしていない人には、序盤だけ手加減する：見て分かる異変だけ。三回つづけて戻されたら、大きな異変だけ */
+const novice = () => !G.daily && !G.endless && !G.clears && !G.final;
+function easeIn(L) { if (!novice() || G.count > 1) return L; const E = L.filter(a => !HEAR.has(a.id) && a.tier <= (G.count === 0 && G.fails + G.deaths >= 3 ? 1 : 2)); return E.length ? E : L }
 function pickAnom() {
-  const L = activeAnoms(); let pool = L.filter(a => !G.seen.has(a.id)); if (!pool.length) { G.seen.clear(); pool = L }
+  const L = easeIn(activeAnoms()); let pool = L.filter(a => !G.seen.has(a.id)); if (!pool.length) { G.seen.clear(); pool = L }
   const c = G.endless ? Math.min(6, G.total >> 1) : G.daily ? Math.min(6, G.loops - 1) : G.count, w = a => a.tier === 1 ? (c < 2 ? 2.5 : c < 4 ? 1.2 : .7) : a.tier === 2 ? (c < 2 ? 1.3 : 2) : (c < 2 ? .5 : c < 4 ? 1.3 : 2.4);
   const W_ = a => w(a) * (a.fav || 1); let s = 0; pool.forEach(a => s += W_(a)); let r = G.rnd() * s; for (const a of pool) { r -= W_(a); if (r <= 0) return a } return pool[0]
 }
 function newLoop(mode = 'start') {
   const h0 = mode === 'fwd' ? W.hallF : mode === 'back' ? W.hallB : null, hop = h0 && (([x, z]) => ({ x, z, phi: h0.userData.phi }))(h0.toLocal(P.x, P.z)), side = mode === 'back' ? -W.side : -1;
   G.loops = (G.loops || 0) + 1; if (G.endless && G.count >= GOAL) { G.count = 0; G.lastCount = 0 } G.final = !G.endless && G.count >= GOAL; G.an = null; seedRnd(); if (G.count >= 3) loadEnd();
-  if (!G.final && G.rnd() < .58) { G.an = pickAnom(); G.seen.add(G.an.id) }
+  const learn = G.first && novice(); /* 初めての人の一周目は、必ずふつうの廊下 */
+  if (!G.final && !learn && G.rnd() < .58) { G.an = pickAnom(); G.seen.add(G.an.id) }
   const an = G.an; const cfg = { L: 22, count: G.count, final: G.final, stairs: G.final, side, erased: G.count === 0 && G.lastCount > 0, fresh: G.count > 0 && mode !== 'start' }; if (an && an.cfg) an.cfg(cfg);
   buildWorld(cfg); S = {}; if (an && an.setup) an.setup(S); gatherLights();
   /* 寮生 */
@@ -1195,7 +1199,8 @@ function newLoop(mode = 'start') {
   P.entered = false; P.warned = 0;
   ambOn(true, an && an.id === 'dim' ? .4 : 1); if (AC) droneG.gain.setTargetAtTime(G.final ? 0 : Math.min(.045, G.count * .006), AC.currentTime, 2);
   G.state = 'play'; if (mode === 'start') fadeT = 0;
-  if (G.first) tip('See anything wrong? Turn back. If not, go around the far corner.', 6);
+  if (learn) tip('This is the normal hallway. Look closely and remember it.<br>Then go around the far corner.', 8);
+  else if (G.first) tip('See anything wrong? Turn back. If not, go around the far corner.', 6);
   else if (G.endless && mode !== 'start') tip(`Hour ${G.total}`, 2.6);
   else if (G.count > 0 && mode !== 'start') tip(`${HRS[G.count]}`, 2.6);
   else if (G.count === 0 && G.lastCount > 0 && mode !== 'start') tip('Your patrol card went back to 11 PM.' + (G.missed ? `<br><b>${G.missed}</b>` : ''), 5.5);
