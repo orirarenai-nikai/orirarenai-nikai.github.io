@@ -1,4 +1,4 @@
-const VER={"i_c_ryo_b.webp": "4524db34", "i_c_ryo_bn.webp": "2a664288", "i_c_ryo_h.webp": "8ee351e3", "i_c_ryo_hn.webp": "d0f15ee8", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_end7.webp": "eb8440ff", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "09ea7387", "i_h_head_m.webp": "b78d48ee", "i_h_head_s.webp": "820cc82f", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_office.webp": "b4b52c84", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "s_v16.mp3": "db3e4ae7", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "s_v19.mp3": "07b440dc", "s_v20.mp3": "f16f429b", "s_v21.mp3": "0854965e", "girl3d.bin": "37a1e2b1", "cast3d.bin": "ab90037a", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
+const VER={"i_c_ryo_b.webp": "4524db34", "i_c_ryo_bn.webp": "2a664288", "i_c_ryo_h.webp": "8ee351e3", "i_c_ryo_hn.webp": "d0f15ee8", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "7fa98582", "i_end10.webp": "156ee7bf", "i_end11.webp": "99494f11", "i_end12.webp": "d2f6c552", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "09c24cd3", "i_end6.webp": "2cd92842", "i_end7.webp": "e3d823f3", "i_end8.webp": "a18f4161", "i_end9.webp": "f3271299", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "09ea7387", "i_h_head_m.webp": "b78d48ee", "i_h_head_s.webp": "820cc82f", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_m_desk.webp": "03a66e39", "i_m_land.webp": "03c90177", "i_m_ryo.webp": "0495a5be", "i_m_sayo.webp": "7ade6d90", "i_m_spill.webp": "419748ed", "i_office.webp": "b4b52c84", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "75d02bb3", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_day.webp": "d66a0bf5", "i_win_face.webp": "c582f078", "i_win_night.webp": "5cfde5f1", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "94a547ff", "s_v14.mp3": "63344a4e", "s_v15.mp3": "d8effdbe", "s_v16.mp3": "db3e4ae7", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "s_v19.mp3": "07b440dc", "s_v20.mp3": "f16f429b", "s_v21.mp3": "0854965e", "s_v22.mp3": "2bfcc66e", "s_v23.mp3": "efb34ad3", "s_v24.mp3": "14b0c667", "s_v25.mp3": "dcf3e6ad", "s_v26.mp3": "f71d9945", "s_v27.mp3": "7015a894", "s_v28.mp3": "b978b33a", "s_v29.mp3": "896ad518", "s_v30.mp3": "ec5bf45a", "s_v31.mp3": "f25ff421", "girl3d.bin": "37a1e2b1", "cast3d.bin": "ab90037a", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
   ? await import(URL.createObjectURL(new Blob([window.THREE_SRC], { type: 'text/javascript' })))
@@ -15,15 +15,15 @@ const MINCHO = '"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif', GOTH 
 const IM = {};
 const NEED = [];
 const PHV = ['photo_dark', 'photo_back', 'photo_gone', 'photo_two', 'photo_empty']; let PHP = null;
-const LATE = ['story1', 'story2', 'story3', 'story4', 'end1', 'end2', 'end3', 'end4', 'end5', 'end6', 'end7'];
-const OPT = ['h_body', 'h_head', 'h_head_s', 'h_head_m', 'h_bodyn', 'h_headn', 'h_lash', 'doll', 'photo1', 'hand', 'win_face', 'tex_wall', 'tex_floor', 'tex_ceil', 'tex_door', 'poster1', 'poster2', 'poster3', 'poster1_x', 'poster2_x', 'poster3_x', 'title'];
+const LATE = ['story1', 'story2', 'story3', 'story4', 'end1', 'end2', 'end3', 'end4', 'end5', 'end6', 'end7', 'end8', 'end9', 'end10', 'end11', 'end12', 'm_desk', 'm_spill', 'm_land', 'm_ryo', 'm_sayo', 'office'];
+const OPT = ['h_body', 'h_head', 'h_head_s', 'h_head_m', 'win_day', 'win_night', 'h_bodyn', 'h_headn', 'h_lash', 'doll', 'photo1', 'hand', 'win_face', 'tex_wall', 'tex_floor', 'tex_ceil', 'tex_door', 'poster1', 'poster2', 'poster3', 'poster1_x', 'poster2_x', 'poster3_x', 'title'];
 function loadImg(n) {
   return new Promise(r => {
     const src = IMGDATA ? IMGDATA[n] : ('i_' + n + '.webp?v=' + VER['i_' + n + '.webp']); if (!src) return r();
     let k = 0; const go = () => { const i = new Image(); i.onload = () => { IM[n] = i; r() }; i.onerror = () => { if (IMGDATA || ++k > 3) r(); else setTimeout(go, 600 * k * k) }; i.src = src }; go();
   })
 }
-let VP = null; const VO = {}; const VLIST = ['v02', 'v03', 'v04', 'v05', 'v06', 'v07', 'v08', 'v09', 'v10', 'v11', 'v12', 'v13', 'v14', 'v15', 'v16', 'v17', 'v18', 'v19', 'v20', 'v21'];
+let VP = null; const VO = {}; const VLIST = ['v02', 'v03', 'v04', 'v05', 'v06', 'v07', 'v08', 'v09', 'v10', 'v11', 'v12', 'v13', 'v14', 'v15', 'v16', 'v17', 'v18', 'v19', 'v20', 'v21', 'v22', 'v23', 'v24', 'v25', 'v26', 'v27', 'v28', 'v29', 'v30', 'v31'];
 async function loadVoices() {
   await Promise.all(VLIST.map(async v => {
     try {
@@ -520,13 +520,62 @@ function makeVending(x, z, state = 'on', o = {}) {
   for (const k in V) if (V[k] && V[k].isMaterial) V[k].userData.keep = 1;
   return { g, L, pool, bin, flap: fp, sign: hd }
 }
-function makeWindow(z) {
-  const g = new THREE.Group(); g.position.set(-HW, 0, z); g.rotation.y = Math.PI / 2;
-  const outside = plane(1.0, .95, MAT.win, 0, 1.55, .006); g.add(outside);
-  const glass = plane(1.0, .95, new THREE.MeshBasicMaterial({ color: 0x8899aa, transparent: true, opacity: .08, depthWrite: false }), 0, 1.55, .014); g.add(glass);
-  const F = MAT.frameLight; g.add(box(1.1, .05, .06, F, 0, 2.05, .02)); g.add(box(1.1, .05, .06, F, 0, 1.05, .02)); g.add(box(.05, 1.05, .06, F, -.53, 1.55, .02)); g.add(box(.05, 1.05, .06, F, .53, 1.55, .02)); g.add(box(.03, .95, .05, F, 0, 1.55, .02));
-  g.add(box(1.2, .04, .14, MAT.frameLight, 0, 1.02, .06));
+/* 窓の外の景色。見る角度で奥が動く「視差」つきの写真。夜は雪が降り、窓の下には雪が積もる */
+const VIEWS = []; function viewMat(day, o = {}) {
+  const k = day ? 'win_day' : 'win_night', key = 'v_' + k; if (!TX[key]) { const src = IM[k] || dawnTex(day).image, x = new THREE.Texture(src); x.colorSpace = THREE.SRGBColorSpace; x.wrapS = x.wrapT = THREE.MirroredRepeatWrapping; x.anisotropy = 8; x.generateMipmaps = true; x.needsUpdate = true; TX[key] = x }
+  const m = new THREE.ShaderMaterial({ ...DECAL,
+    uniforms: { map: { value: TX[key] }, t: { value: 0 }, dep: { value: o.dep || 5 }, img: { value: new THREE.Vector2(o.w || 7.6, o.h || 5.7) }, gain: { value: new THREE.Vector3(...(o.gain || (day ? [1.5, 1.28, 1.04] : [.78, .86, 1.0]))) }, half: { value: new THREE.Vector2(o.hw || .5, o.hh || .475) }, day: { value: day ? 1 : 0 }, off: { value: o.off || 0 } },
+    vertexShader: 'varying vec3 vP, vD; void main(){ vP = position; vec3 lc = ( inverse( modelMatrix ) * vec4( cameraPosition, 1. ) ).xyz; vD = position - lc; gl_Position = projectionMatrix * modelViewMatrix * vec4( position, 1. ); }',
+    fragmentShader: `uniform sampler2D map; uniform float t, dep, day, off; uniform vec2 img, half_; uniform vec3 gain; varying vec3 vP, vD;
+      float h1( vec2 p ){ return fract( sin( dot( p, vec2( 127.1, 311.7 ) ) ) * 43758.5453 ); }
+      void main(){ vec2 s = vD.xy / max( .08, abs( vD.z ) ); s /= 1. + length( s ) * .5; vec2 q = vP.xy + s * dep; vec2 u = .5 + q / img; u.y += off; vec3 c = texture2D( map, u ).rgb * gain;
+        vec2 e = abs( vP.xy ) / half_; 
+        for ( int i = 0; i < 4; i ++ ) { float f = float( i ), z = 3.2 + f * 2.6; vec2 p = ( vP.xy + s * ( .3 + f * .55 ) ) * z; p.y += t * ( .55 + f * .22 ); p.x += sin( t * .35 + f * 2. + p.y * .6 ) * .28; vec2 id = floor( p ), g = fract( p ) - .5; float r = h1( id + f * 17. ); vec2 o = vec2( r - .5, h1( id + 9. + f ) - .5 ) * .6; float d = length( g - o ); c += ( day > .5 ? vec3( .5, .42, .34 ) : vec3( .30, .36, .46 ) ) * smoothstep( .085, .02, d ) * step( day > .5 ? .72 : .42, r ) * ( 1. - f * .16 ); }
+        float x = vP.x / half_.x, sn = -half_.y + half_.y * ( .13 + .035 * sin( x * 5.3 ) + .02 * sin( x * 13. + 1. ) + .05 * x * x ); float k = smoothstep( .012, -.012, vP.y - sn ); vec3 sc = day > .5 ? mix( vec3( .55, .52, .62 ), vec3( 1.35, 1.12, .92 ), smoothstep( -half_.y, sn, vP.y ) ) : mix( vec3( .02, .03, .05 ), vec3( .13, .17, .24 ), smoothstep( -half_.y, sn, vP.y ) ); c = mix( c, sc, k );
+        c *= mix( 1., day > .5 ? .74 : .45, smoothstep( .55, 1.02, max( e.x, e.y ) ) ); gl_FragColor = vec4( c, 1. );
+        #include <tonemapping_fragment>
+        #include <colorspace_fragment>
+      }`.replace(/half_/g, 'hfs')
+  }); m.uniforms.hfs = m.uniforms.half; m.userData.view = 1; VIEWS.push(m); if (VIEWS.length > 8) VIEWS.shift(); return m
+}
+/* ガラス：四すみの霜、下のほうの結露、部屋の明かりの映りこみ */
+function frostTex() {
+  return TX.frost || (TX.frost = ctex(512, 512, (g, w, h) => {
+    const edge = (x, y, r, a) => { const q = g.createRadialGradient(x, y, 0, x, y, r); q.addColorStop(0, `rgba(226,236,246,${a})`); q.addColorStop(.55, `rgba(214,226,240,${a * .35})`); q.addColorStop(1, 'rgba(210,222,236,0)'); g.fillStyle = q; g.fillRect(0, 0, w, h) };
+    edge(0, h, 210, .5); edge(w, h, 230, .55); edge(0, 0, 120, .28); edge(w, 0, 110, .25); const b = g.createLinearGradient(0, h, 0, h * .66); b.addColorStop(0, 'rgba(220,230,240,.42)'); b.addColorStop(1, 'rgba(220,230,240,0)'); g.fillStyle = b; g.fillRect(0, 0, w, h);
+    g.lineCap = 'round'; const fern = (x, y, a, l, d) => { if (d < 0 || l < 4) return; const x2 = x + Math.cos(a) * l, y2 = y + Math.sin(a) * l; g.strokeStyle = `rgba(240,247,255,${.1 + d * .06})`; g.lineWidth = .6 + d * .4; g.beginPath(); g.moveTo(x, y); g.lineTo(x2, y2); g.stroke(); for (let i = 1; i < 6; i++) { const k = i / 6; fern(lerp(x, x2, k), lerp(y, y2, k), a + .75, l * .36 * (1.1 - k), d - 1); fern(lerp(x, x2, k), lerp(y, y2, k), a - .75, l * .36 * (1.1 - k), d - 1) } };
+    for (let i = 0; i < 26; i++) { const s = i % 2; fern(s ? w - rnd(0, 30) : rnd(0, 30), h - rnd(0, 190), s ? Math.PI + rnd(-.9, .6) : rnd(-.6, .9) - .3, rnd(40, 120), 2); fern(rnd(0, w), h, -Math.PI / 2 + rnd(-.8, .8), rnd(20, 66), 2) }
+    for (let i = 0; i < 130; i++) { const x = rnd(0, w), y = h - Math.abs(rnd(-1, 1) * rnd(0, 1)) * h * .5; g.fillStyle = `rgba(235,243,252,${rnd(.1, .4)})`; g.beginPath(); g.arc(x, y, rnd(.7, 2.3), 0, 7); g.fill(); if (i % 13 === 0) { g.fillStyle = 'rgba(180,196,214,.2)'; g.fillRect(x - .8, y, 1.6, rnd(20, 80)) } }
+    g.fillStyle = 'rgba(255,255,255,.05)'; g.beginPath(); g.moveTo(w * .1, 0); g.lineTo(w * .34, 0); g.lineTo(w * .12, h); g.lineTo(-w * .12, h); g.fill(); g.beginPath(); g.moveTo(w * .6, 0); g.lineTo(w * .68, 0); g.lineTo(w * .46, h); g.lineTo(w * .38, h); g.fill()
+  }))
+}
+/* 窓の形に落ちる光。桟の影つき */
+function paneLight(nx = 2) { const k = 'pane' + nx; return TX[k] || (TX[k] = ctex(256, 256, (g, w, h) => { g.fillStyle = '#000'; g.fillRect(0, 0, w, h); const m = 26, W_ = w - m * 2, H_ = h - m * 2; g.globalCompositeOperation = 'lighter'; for (let i = 0; i < nx; i++) for (const [a, b] of [[0, .35], [.39, 1]]) for (let q = 0; q < 14; q++) { const e = 13 - q * 1.6, x = m + W_ * i / nx + 6 - e, y = m + H_ * a + 2 - e; g.fillStyle = 'rgb(18,18,18)'; g.beginPath(); g.roundRect ? g.roundRect(x, y, W_ / nx - 12 + e * 2, H_ * (b - a) - 4 + e * 2, Math.max(1, e + 4)) : g.rect(x, y, W_ / nx - 12 + e * 2, H_ * (b - a) - 4 + e * 2); g.fill() } g.globalCompositeOperation = 'source-over' })) }
+function lightPatch(w, h, x, y, z, rx, ry, col, op, nx) { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: paneLight(nx), color: col, transparent: true, opacity: op, blending: THREE.AdditiveBlending, depthWrite: false, ...DECAL })); m.rotation.set(rx, ry, 0, 'YXZ'); m.position.set(x, y, z); return m }
+function makeWindow(z, day) {
+  const g = new THREE.Group(); g.position.set(-HW, 0, z); g.rotation.y = Math.PI / 2; if (!MAT.sash) { MAT.sash = new THREE.MeshStandardMaterial({ color: 0x8b8475, roughness: .62 }); MAT.sashD = new THREE.MeshStandardMaterial({ color: 0x5d574b, roughness: .8 }) }
+  const outside = plane(1.0, .95, viewMat(day), 0, 0, 0), og = new THREE.Group(); outside.position.set(0, 1.55, .004); g.add(outside);
+  const glass = plane(1.0, .95, new THREE.MeshBasicMaterial({ map: frostTex(), color: day ? 0xfff0dc : 0x7d8da2, transparent: true, opacity: day ? .62 : .5, depthWrite: false }), 0, 1.55, .012); g.add(glass);
+  const F = MAT.sash, D = MAT.sashD, B = (w, h, d, x, y, zz, m = F) => { const b = box(w, h, d, m, x, y, zz); g.add(b); return b };
+  /* 外枠（壁より手前に出た額縁）と、内側の影 */
+  B(1.24, .075, .085, 0, 2.065, .03); B(.075, 1.04, .085, -.5825, 1.55, .03); B(.075, 1.04, .085, .5825, 1.55, .03); B(1.09, .03, .05, 0, 2.02, .02, D); B(.03, .95, .05, -.53, 1.55, .02, D); B(.03, .95, .05, .53, 1.55, .02, D);
+  /* 引き違いの障子二枚。手前と奥で段差がある */
+  for (const [x0, zz] of [[-.255, .034], [.255, .02]]) { B(.034, .94, .02, x0 - .24, 1.55, zz); B(.034, .94, .02, x0 + .24, 1.55, zz); B(.5, .036, .02, x0, 2.0, zz); B(.5, .055, .02, x0, 1.1, zz); B(.47, .018, .016, x0, 1.71, zz) }
+  const lk = new THREE.Mesh(new THREE.CylinderGeometry(.014, .014, .03, 14), MAT.metal); lk.rotation.x = Math.PI / 2; lk.position.set(-.012, 1.5, .056); g.add(lk); B(.012, .05, .01, .004, 1.52, .07, MAT.metal);
+  /* 下枠（膳板）と、その下の影 */
+  B(1.36, .038, .17, 0, 1.03, .075); B(1.28, .05, .03, 0, .99, .02, D); const sh = plane(1.4, .22, new THREE.MeshBasicMaterial({ color: 0, transparent: true, opacity: .28, depthWrite: false, map: TX.blob, ...DECAL }), 0, .92, .004); g.add(sh);
   return { g, outside, glass, z }
+}
+/* 朝の光：窓から廊下をななめに横切る筋と、床・向かいの壁に落ちる窓の形 */
+function dawnBeam(w, z) {
+  const add = m => { m.renderOrder = 3; w.add(m); return m }, warm = 0xffc27c;
+  const l = new VLight(0xffcf98, 4.4, 8, 1.35); l.position.set(-1.0, 1.7, z); w.add(l); const l2 = new VLight(0xffb878, 2.6, 6, 1.5); l2.position.set(1.1, .9, z - 1.1); w.add(l2);
+  add(lightPatch(1.5, 1.25, HW - .012, .92, z - 1.35, 0, -Math.PI / 2, 0xffbd74, .62, 2)); const f = add(lightPatch(1.55, 1.9, .55, .012, z - .85, -Math.PI / 2, 0, 0xffc78a, .34, 2)); f.rotation.z = -.5;
+  const h = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX.halo, color: 0xffd9a4, blending: THREE.AdditiveBlending, depthWrite: false, opacity: .13 })); h.scale.set(3.2, 2.6, 1); h.position.set(-HW + .22, 1.55, z); add(h);
+  if (!TX.ray2) TX.ray2 = ctex(256, 128, (q, a, b) => { q.fillStyle = '#000'; q.fillRect(0, 0, a, b); const r = q.createLinearGradient(0, 0, a, 0); r.addColorStop(0, '#000'); r.addColorStop(.14, '#4d3a22'); r.addColorStop(.7, '#2c2114'); r.addColorStop(1, '#000'); q.fillStyle = r; q.fillRect(0, 0, a, b); const v = q.createLinearGradient(0, 0, 0, b); v.addColorStop(0, '#000'); v.addColorStop(.3, 'rgba(0,0,0,0)'); v.addColorStop(.7, 'rgba(0,0,0,0)'); v.addColorStop(1, '#000'); q.fillStyle = v; q.fillRect(0, 0, a, b) });
+  const rays = []; for (let i = 0; i < 6; i++) { const m = new THREE.MeshBasicMaterial({ map: TX.ray2, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide, opacity: .3, fog: false }), o = (i - 2.5) * .165; add(quad([-HW + .06, 1.12, z + o], [HW, .3, z - 1.35 + o * 1.35], [HW, 1.45, z - 1.35 + o * 1.35], [-HW + .06, 1.98, z + o], m, 1, 1)); rays.push(m) }
+  const N = 90, ps = new Float32Array(N * 3); for (let i = 0; i < N; i++) { const u = Math.random(); ps[i * 3] = lerp(-HW, HW, u); ps[i * 3 + 1] = lerp(1.55, .9, u) + rnd(-.5, .5); ps[i * 3 + 2] = z - 1.35 * u + rnd(-.5, .5) } const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(ps, 3)); add(new THREE.Points(pg, new THREE.PointsMaterial({ map: TX.halo, color: 0xffdca8, size: .02, transparent: true, opacity: .8, depthWrite: false, blending: THREE.AdditiveBlending })));
+  return (dt, t) => { for (let i = 0; i < N; i++) { ps[i * 3 + 1] += Math.sin(t * .3 + i) * .025 * dt; ps[i * 3] += Math.cos(t * .21 + i * 1.7) * .04 * dt } pg.attributes.position.needsUpdate = true; rays.forEach((m, i) => m.opacity = .27 + Math.sin(t * .4 + i * 1.3) * .06) }
 }
 function makeBoard(z, cfg) {
   const g = new THREE.Group(); g.position.set(-HW, 0, z); g.rotation.y = Math.PI / 2;
@@ -582,9 +631,9 @@ function makeStairs(x0, dir, z0, z1, H, final) {
   g.add(plane(1.5, wd, tiled(MAT.ceil, 1.2, 2), x0 - .75, H, zc, 0, Math.PI / 2)); g.add(plane(x0 - 1.5 - x2, wd, tiled(MAT.ceil, 3.4, 2), (x0 - 1.5 + x2) / 2, H, zc, 0, Math.PI / 2));
   /* 突き当たりの壁と大きな窓 */
   const ww = 2.3, wh = 1.7, wy = 1.02 - D, wz = zc; const E = (z, w, y, h) => g.add(plane(w, h, W_(w / k, h / k), x2, y, z, Math.PI / 2)); E(z0 + (wd - ww) / 4, (wd - ww) / 2, (H - D) / 2, H + D); E(z1 - (wd - ww) / 4, (wd - ww) / 2, (H - D) / 2, H + D); E(zc, ww, (wy + wh + H) / 2, H - wy - wh); E(zc, ww, (wy - D) / 2, wy + D);
-  if (!TX['dawn' + !!final]) TX['dawn' + !!final] = dawnTex(final); const sky = plane(4.6, 3.4, new THREE.MeshBasicMaterial({ map: TX['dawn' + !!final], color: final ? 0xffffff : 0x9aa4b0, fog: false }), x2 - .7, wy + wh / 2 + .1, wz, Math.PI / 2); if (final) sky.material.color.setScalar(1.12); g.add(sky);
+  const sky = plane(ww, wh, viewMat(final, { hw: ww / 2, hh: wh / 2, dep: 9, w: 13.5, h: 10.2 }), 0, 0, 0, Math.PI / 2); sky.position.set(x2 - .004, wy + wh / 2, wz); g.add(sky);
   const fm = MAT.frameLight; for (const [w, h, y, z] of [[ww + .1, .06, wy, 0], [ww + .1, .06, wy + wh, 0], [.06, wh, wy + wh / 2, -ww / 2], [.06, wh, wy + wh / 2, ww / 2], [.045, wh, wy + wh / 2, 0], [ww, .035, wy + wh * .62, 0]]) g.add(box(.09, h, w, fm, x2, y, wz + z)); g.add(box(.2, .035, ww + .16, fm, x2 + .07, wy - .03, wz));
-  const fl = new THREE.MeshBasicMaterial({ color: final ? 0xffe9c4 : 0x24303c, transparent: true, opacity: final ? .16 : .3, depthWrite: false }); g.add(plane(ww, wh, fl, x2 + .004, wy + wh / 2, wz, Math.PI / 2));
+  const fl = new THREE.MeshBasicMaterial({ map: frostTex(), color: final ? 0xfff0dc : 0x7d8da2, transparent: true, opacity: final ? .6 : .5, depthWrite: false }); g.add(plane(ww, wh, fl, x2 + .004, wy + wh / 2, wz, Math.PI / 2));
   /* 一階への口：数段先に当番室の明かり */
   const oc = (opA + opB) / 2, ow = opA - opB; for (const X of [opA, opB]) g.add(box(.05, opH, .1, MAT.frame, X, opH / 2 - D, z0)); g.add(box(ow + .1, .05, .1, MAT.frame, oc, opH - D, z0));
   { const n2 = ST.n2, r2 = ST.run2, len2 = n2 * r2, D2 = n2 * rise, zE = z0 - len2, zF = zE - 2.2, bot = -D - D2;
@@ -693,8 +742,8 @@ function buildWorld(cfg) {
   /* 掲示板・窓・消火器・非常ベル・ゴミ箱・サンダル */
   if (!cfg.boardFallen) { W.board = makeBoard(-5.75, cfg); w.add(W.board.g) }
   else { const b = makeBoard(0, cfg); b.g.position.set(-1.35, .02, -5.9); b.g.rotation.set(-Math.PI / 2, 0, .3); b.g.position.y = -1.53 + .03; w.add(b.g) }
-  W.winZ = -11.25; W.win = makeWindow(W.winZ); w.add(W.win.g);
-  if (cfg.final) { if (!TX.dawntrue) TX.dawntrue = dawnTex(true); W.win.outside.material = new THREE.MeshBasicMaterial({ map: TX.dawntrue, color: new THREE.Color(1.5, 1.5, 1.5) }); const l = new VLight(0xffcf9a, 4.5, 7, 1.5); l.position.set(-1.35, 1.6, W.winZ); w.add(l); const p = floorDecal(TX.pool, 2.3, 1.9, -.5, W.winZ, .5, 0, 0xffc890); p.material.blending = THREE.AdditiveBlending; w.add(p); const b = W.bow = person('girl'); b.position.set(BOW.x, 0, BOW.z); b.rotation.y = -.35; w.add(b); w.add(shadowBlob(BOW.x, BOW.z, .55, .45, .55)); W.bowK = 0 }
+  W.winZ = -11.25; W.win = makeWindow(W.winZ, !!cfg.final); w.add(W.win.g); if (!cfg.final) w.add(lightPatch(1.25, 1.35, -.85, .011, W.winZ - .1, -Math.PI / 2, 0, 0x5f7fb0, .075, 2));
+  if (cfg.final) { W.beam = dawnBeam(w, W.winZ); { const l = new VLight(0xffd8a8, 2.3, 6.5, 1.4); l.position.set(-.7, 1.5, BOW.z + 1.6); w.add(l) } const b = W.bow = person('girl'); b.position.set(BOW.x, 0, BOW.z); b.rotation.y = -.35; w.add(b); w.add(shadowBlob(BOW.x, BOW.z, .55, .45, .55)); W.bowK = 0 }
   W.ext = new THREE.Group(); W.ext.position.set(1.07 + DX, 0, -8.35); w.add(W.ext);
   const cyl = new THREE.Mesh(new THREE.CylinderGeometry(.085, .085, .46, 16), MAT.red); cyl.position.y = .25; W.ext.add(cyl);
   const capm = new THREE.Mesh(new THREE.CylinderGeometry(.04, .06, .06, 12), MAT.dark); capm.position.y = .51; W.ext.add(capm);
@@ -778,6 +827,7 @@ async function loadHuman() {
     if (k === 'opacity') for (let i = 0; i < p.n; i++) { uv[i * 2] = uv[i * 2] * 1024 / 280; uv[i * 2 + 1] = (uv[i * 2 + 1] * 1024 - 850) / 174 }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); g.setAttribute('normal', new THREE.BufferAttribute(nor, 3)); g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
     g.setAttribute('skinIndex', new THREE.BufferAttribute(new Uint8Array(raw, o0 + p.j, p.n * 4), 4)); g.setAttribute('skinWeight', new THREE.BufferAttribute(new Uint8Array(raw, o0 + p.w, p.n * 4), 4, true)); g.setIndex(new THREE.BufferAttribute(new Uint16Array(raw, o0 + p.i, p.ic), 1)); HU.geo[k] = g;
+    if (k === 'body') { /* 上着の内がわと腰の上はしは、背中から突き出て見えるので取りのぞく */ const ix = g.index.array, o = []; for (let t = 0; t < ix.length; t += 3) { const m = c => (uv[ix[t] * 2 + c] + uv[ix[t + 1] * 2 + c] + uv[ix[t + 2] * 2 + c]) / 3, u = m(0), v = m(1), y = (pos[ix[t] * 3 + 1] + pos[ix[t + 1] * 3 + 1] + pos[ix[t + 2] * 3 + 1]) / 3; if (v > .59 && v < .79 && (u > .33 && u < .35 || u > .65 && u < .672) || v > .54 && v < .6 && y > .985 && (u < .325 || u > .675)) continue; o.push(ix[t], ix[t + 1], ix[t + 2]) } g.setIndex(o) }
     if (k === 'head') { /* 元のモデルにある結び髪は使わない */ const ix = g.index.array, o = [], pt = v => uv[v * 2] > .4 && uv[v * 2 + 1] > .645 && pos[v * 3 + 2] < -.11 && pos[v * 3 + 1] < 1.553; for (let t = 0; t < ix.length; t += 3) if (!(pt(ix[t]) && pt(ix[t + 1]) && pt(ix[t + 2]))) o.push(ix[t], ix[t + 1], ix[t + 2]); HU.cut = (ix.length - o.length) / 3; g.setIndex(o) }
   }
   HU.bones = M.bones; HU.root = M.root; HU.body = M.body; HU.bi = {}; M.bones.forEach((b, i) => HU.bi[b[0]] = i);
@@ -829,7 +879,8 @@ function hairGeo(style) { const bob = style === 'bob';
   const P_ = [], N_ = [], U_ = [], J_ = [], W_ = [], I_ = [], H_ = HU.bi['Head'], K_ = HU.bi['Neck'], S_ = HU.bi['Spine2'];
   let seed = 7; const R = (a, b) => { seed = (seed * 16807) % 2147483647; return a + (b - a) * seed / 2147483647 };
   const C = { x: 0, y: 1.628, z: -.052 }, rx = .088, ry = .119, rz = .118;
-  const strip = (phi, lay, endY, wd, front) => {
+  const sayo = style === 'normal' || style === 'curtain';
+  const strip = (phi, lay, endY, wd, front, tip = 0) => {
     const n = 13, base = P_.length / 3, k = 1.02 + lay * .03 + R(-.006, .022), sp = Math.sin(phi), cp = Math.cos(phi), jx = R(-.012, .012), jz = R(-.008, .008), uo = R(0, .5), side = Math.sign(sp) || 1;
     for (let i = 0; i <= n; i++) {
       const s = i / n; let x, y, z, ce = 1, se = 0; const topArc = .42;
@@ -838,11 +889,11 @@ function hairGeo(style) { const bob = style === 'bob';
         const u = (s - topArc) / (1 - topArc); x = sp * rx * k * (1 + .1 * Math.sin(u * 2.2)); z = C.z + cp * rz * k; y = lerp(C.y, endY, u);
         if (style !== 'up') {
           const d = clamp((1.5 - y) / .1, 0, 1); /* 肩から下は体の前か後ろへ逃がす */
-          if (front) { z = lerp(z, .098 + lay * .01, d); x = lerp(x, side * clamp(Math.abs(x), .045, .1), d) } else { z = lerp(z, Math.min(z, -.142 - lay * .012), d); x *= 1 + d * .22 }
+          if (front) { z = lerp(z, .1 + lay * .011, d); x = lerp(x, side * clamp(Math.abs(x) * (sayo ? 1.12 : 1), .045, sayo ? .142 : .1), d) } else { z = lerp(z, Math.min(z, -.142 - lay * .012), d); x *= 1 + d * .22 }
           x += jx * u; z += jz * u
         } else { x *= 1 - u * .35; z = C.z + (z - C.z) * (1 - u * .35); x += jx * u * 2; z += jz * u * 2 }
       }
-      const tx = cp, tz = -sp, ww = wd * (s < .1 ? .35 + s * 6.5 : 1) * (1 - Math.max(0, s - .75) * 1.3) / 2;
+      const tx = cp, tz = -sp, ww = wd * (s < .1 ? .35 + s * 6.5 : 1) * (tip ? 1 - Math.max(0, (s - .62) / .38) ** 1.5 * tip : 1 - Math.max(0, s - .75) * (sayo && !front ? 1.5 : sayo ? 2.4 : 1.3)) / 2;
       for (const q of [-1, 1]) {
         P_.push(x + tx * ww * q, y, z + tz * ww * q); { const a = sp * ce + tx * q * .3, b = se, c = cp * ce + tz * q * .3, nl = Math.hypot(a, b, c) || 1; N_.push(a / nl, b / nl, c / nl) }; U_.push(uo + (q > 0 ? .5 : 0), 1 - s);
         const a = style === 'up' ? 1 : clamp((y - 1.42) / .12, 0, 1), b = clamp((y - 1.26) / .16, 0, 1); J_.push(H_, K_, S_, 0); W_.push(a, (1 - a) * b, (1 - a) * (1 - b), 0)
@@ -852,10 +903,13 @@ function hairGeo(style) { const bob = style === 'bob';
   };
   if (style === 'up') for (let l = 0; l < 3; l++) for (let i = 0; i < 26; i++) strip(i / 26 * Math.PI * 2 + l * .1, l, R(1.98, 2.2), .05);
   else {
-    for (let l = 0; l < 3; l++) for (let i = 0; i < 23; i++) { const f = .33 * Math.PI + i / 22 * 1.34 * Math.PI; const fr = i < 3 || i > 19; strip(f + R(-.05, .05), l, bob ? R(1.47, 1.495) : fr ? R(1.27, 1.36) : R(1.17, 1.28), fr ? .046 : .062, fr) }
+    for (let l = 0; l < 3; l++) for (let i = 0; i < 23; i++) { const f = .33 * Math.PI + i / 22 * 1.34 * Math.PI; const fr = bob ? i < 3 || i > 19 : i < 5 || i > 17; strip(f + R(-.05, .05), l, bob ? R(1.47, 1.495) : fr ? R(1.2, 1.3) : R(1.16, 1.25), fr ? bob ? .056 : .05 : .064, fr) }
     if (style === 'curtain') for (let l = 0; l < 3; l++) for (let i = 0; i < 9; i++) strip((i / 8 - .5) * 2.2 + R(-.04, .04), l + .6, R(1.25, 1.36), .036, true);
-    else for (let l = 0; l < 2; l++) for (let i = 0; i < 9; i++) { const f = (i / 8 - .5) * 1.75; strip(f + R(-.04, .04), l * .8 + .1, Math.abs(f) > .7 ? R(1.545, 1.6) : R(1.614, 1.624), .034, true) }
-    if (style === 'normal' || bob) for (let i = 0; i < 22; i++) strip((i / 21 - .5) * 1.5 + R(-.03, .03), 1.15 + R(0, .3), R(1.606, 1.62), R(.004, .008), true)
+    else { /* 前髪：写真と同じ、すき間のある薄い前髪。まゆの下で不ぞろいに終わり、こめかみへ長くなる */
+      for (let i = 0; i < 17; i++) { const f = (i / 16 - .5) * 1.8, e = Math.abs(f); strip(f + R(-.03, .03), .1, e > .72 ? R(1.55, 1.585) : R(1.618, 1.627), R(.015, .022), true, .92) }
+      for (let i = 0; i < 24; i++) { const f = (i / 23 - .5) * 1.7, e = Math.abs(f); strip(f + R(-.04, .04), .5 + R(0, .5), e > .7 ? R(1.53, 1.58) : e > .4 ? R(1.6, 1.62) : R(1.606, 1.625), R(.006, .013), true, .95) }
+      for (const q of [-1, 1]) for (let i = 0; i < 5; i++) strip(q * (.86 + i * .07), .4 + i * .1, bob ? R(1.5, 1.54) : R(1.42, 1.5), R(.012, .02), true, .9)
+    }
     if (!bob) for (let i = 0; i < 26; i++) { const f = .3 * Math.PI + R(0, 1.4) * Math.PI; strip(f, 2.2 + R(0, .8), R(1.14, 1.34), R(.004, .009), false) }
   }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P_, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N_, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U_, 2)); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J_, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(W_, 4)); g.setIndex(I_); return HU.hair[style] = g
@@ -884,17 +938,18 @@ function humanTex(v) {
   const pale = (g, x, y, w, h, a) => { g.globalAlpha = a; mul(g, '#808080', x, y, w, h, 'saturation'); mul(g, '#8f9698', x, y, w, h, 'soft-light'); g.globalAlpha = 1 };
   const body = texFrom('h_body', (g, w, h) => {
     { /* 編み目と、裾・袖口のリブ */
-      const reg = [[0, h * .235, w, h * .287], [w * .335, 0, w * .33, h * .235], [w * .345, h * .522, w * .31, h * .27]]; for (const [x, y, a, b] of reg) { g.save(); g.beginPath(); g.rect(x, y, a, b); g.clip(); g.globalAlpha = .84; g.fillStyle = '#96999e'; g.fillRect(x, y, a, b); g.globalAlpha = 1; for (let q = y; q < y + b; q += 4) { g.fillStyle = 'rgba(20,24,30,.05)'; g.fillRect(x, q, a, 1.3); g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x, q + 2, a, 1) } for (let q = x; q < x + a; q += 5) { g.fillStyle = 'rgba(20,24,30,.035)'; g.fillRect(q, y, 1.2, b) } g.restore() }
+      const reg = [[0, h * .235, w, h * .287], [w * .335, 0, w * .33, h * .235], [w * .314, h * .522, w * .372, h * .298]]; for (const [x, y, a, b] of reg) { g.save(); g.beginPath(); g.rect(x, y, a, b); g.clip(); g.globalAlpha = y > h * .5 ? .94 : .86; g.fillStyle = '#96999e'; g.fillRect(x, y, a, b); g.globalAlpha = 1; for (let q = y; q < y + b; q += 4) { g.fillStyle = 'rgba(20,24,30,.05)'; g.fillRect(x, q, a, 1.3); g.fillStyle = 'rgba(255,255,255,.03)'; g.fillRect(x, q + 2, a, 1) } for (let q = x; q < x + a; q += 5) { g.fillStyle = 'rgba(20,24,30,.035)'; g.fillRect(q, y, 1.2, b) } g.restore() }
     }
     if (L.lift) mul(g, '#8d8d8d', 0, h * .52, w * .325, h * .48, 'screen'), mul(g, '#8d8d8d', w * .675, h * .52, w * .325, h * .48, 'screen'), mul(g, '#666', 0, h * .232, w, h * .293, 'screen'), mul(g, '#666', w * .33, 0, w * .34, h * .232, 'screen'), mul(g, '#666', w * .31, h * .525, w * .38, h * .32, 'screen');
     if (L.top) mul(g, L.top, 0, h * .232, w, h * .293), mul(g, L.top, w * .33, 0, w * .34, h * .232), mul(g, L.top, w * .325, h * .525, w * .35, h * .32);
     if (L.pants) mul(g, L.pants, 0, h * .525, w * .325, h * .475), mul(g, L.pants, w * .675, h * .525, w * .325, h * .475);
+    { /* すその下からのぞく腰まわりを、上着と同じ色に */ const c = L.pants ? .034 : .078; for (const x of [0, w * .675]) { g.fillStyle = '#8f9297'; g.fillRect(x, h * .52, w * .325, h * c); if (L.top) mul(g, L.top, x, h * .52, w * .325, h * c) } }
     if (L.tint) pale(g, 0, 0, w * .24, h * .23, .75), pale(g, w * .76, 0, w * .24, h * .23, .75), mul(g, L.tint, 0, 0, w, h); if (L.wet) { mul(g, 'rgba(20,34,46,.45)', 0, 0, w, h) }
   });
   const fk = 'h_head_' + (L.face || ''), head = texFrom(IM[fk] ? fk : 'h_head', (g, w, h) => {
     const X = x => x * w, Y = y => y * h, eye = [[.433, .283], [.567, .283]];
     g.save();
-    { const col = L.bun ? '#5d5248' : L.top ? '#b9b2a2' : '#96999e', yy = x => .665 - Math.abs(x - .5) * .16; g.fillStyle = col; g.beginPath(); g.moveTo(0, Y(yy(0))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(w, Y(yy(1))); g.lineTo(w, Y(.6)); g.lineTo(X(1), Y(.84)); g.lineTo(X(.17), Y(.84)); g.lineTo(X(.17), Y(.615)); g.lineTo(0, Y(.615)); g.fill(); if (L.top) for (const [q, r] of [[0, .165], [.86, 1]]) { /* 背中側は上着の色 */ g.save(); g.beginPath(); g.rect(X(q), Y(.6), X(r - q), Y(.12)); g.clip(); g.beginPath(); g.moveTo(X(q), Y(yy(q))); g.lineTo(X(r), Y(yy(r))); g.lineTo(X(r), Y(.72)); g.lineTo(X(q), Y(.72)); g.closePath(); g.fillStyle = '#a4a7ac'; g.fill(); g.globalCompositeOperation = 'multiply'; g.fillStyle = L.top; g.fill(); g.restore() } g.strokeStyle = 'rgba(40,42,48,.55)'; g.lineWidth = X(.006); g.beginPath(); g.moveTo(X(.17), Y(yy(.17) + .02)); g.lineTo(X(.5), Y(yy(.5) + .02)); g.lineTo(X(.86), Y(yy(.86) + .02)); g.stroke(); g.strokeStyle = 'rgba(0,0,0,.4)'; g.lineWidth = X(.008); g.beginPath(); g.moveTo(X(.17), Y(yy(.17))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(X(.86), Y(yy(.86))); g.stroke() }
+    { const col = L.bun ? '#5d5248' : L.top ? '#b9b2a2' : '#96999e', yy = x => .665 - Math.abs(x - .5) * .16; g.fillStyle = col; g.beginPath(); g.moveTo(0, Y(yy(0))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(w, Y(yy(1))); g.lineTo(w, Y(.6)); g.lineTo(X(1), Y(.84)); g.lineTo(X(.17), Y(.84)); g.lineTo(X(.17), Y(.615)); g.lineTo(0, Y(.615)); g.fill(); if (L.top && !L.bun) { /* 前は、白い襟だけを残して上着の色に */ g.save(); g.beginPath(); g.moveTo(X(.17), Y(yy(.17) + .012)); g.lineTo(X(.34), Y(yy(.34) + .03)); g.lineTo(X(.5), Y(yy(.5) + .07)); g.lineTo(X(.66), Y(yy(.66) + .03)); g.lineTo(X(.86), Y(yy(.86) + .012)); g.lineTo(X(.86), Y(.84)); g.lineTo(X(.17), Y(.84)); g.closePath(); g.fillStyle = '#a4a7ac'; g.fill(); g.globalCompositeOperation = 'multiply'; g.fillStyle = L.top; g.fill(); g.globalCompositeOperation = 'source-over'; g.strokeStyle = 'rgba(0,0,0,.35)'; g.lineWidth = X(.005); g.beginPath(); g.moveTo(X(.34), Y(yy(.34) + .03)); g.lineTo(X(.5), Y(yy(.5) + .07)); g.lineTo(X(.66), Y(yy(.66) + .03)); g.stroke(); g.restore() } if (L.top) for (const [q, r] of [[0, .165], [.86, 1]]) { /* 背中側は上着の色 */ g.save(); g.beginPath(); g.rect(X(q), Y(.6), X(r - q), Y(.12)); g.clip(); g.beginPath(); g.moveTo(X(q), Y(yy(q))); g.lineTo(X(r), Y(yy(r))); g.lineTo(X(r), Y(.72)); g.lineTo(X(q), Y(.72)); g.closePath(); g.fillStyle = '#a4a7ac'; g.fill(); g.globalCompositeOperation = 'multiply'; g.fillStyle = L.top; g.fill(); g.restore() } g.strokeStyle = 'rgba(40,42,48,.55)'; g.lineWidth = X(.006); g.beginPath(); g.moveTo(X(.17), Y(yy(.17) + .02)); g.lineTo(X(.5), Y(yy(.5) + .02)); g.lineTo(X(.86), Y(yy(.86) + .02)); g.stroke(); g.strokeStyle = 'rgba(0,0,0,.4)'; g.lineWidth = X(.008); g.beginPath(); g.moveTo(X(.17), Y(yy(.17))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(X(.86), Y(yy(.86))); g.stroke() }
     if (L.noface) { for (const [cx, cy, rx, ry] of [[.5, .285, .2, .07], [.5, .35, .1, .07], [.5, .41, .13, .05]]) for (let i = 16; i > 0; i--) { g.fillStyle = 'rgba(208,166,146,.22)'; g.beginPath(); g.ellipse(X(cx), Y(cy), X(rx) * i / 16, Y(ry) * i / 16, 0, 0, 7); g.fill() } }
     if (!L.bun) { /* 若い肌：明るく、頬と唇にわずかな血色、黒目を大きく */
       const soft = (x, y, rx, ry, c, a, op) => { g.save(); g.globalCompositeOperation = op; g.translate(X(x), Y(y)); g.scale(1, Y(ry) / X(rx)); const r = g.createRadialGradient(0, 0, 0, 0, 0, X(rx)); r.addColorStop(0, `rgba(${c},${a})`); r.addColorStop(.6, `rgba(${c},${a * .55})`); r.addColorStop(1, `rgba(${c},0)`); g.fillStyle = r; g.fillRect(-X(rx), -X(rx), X(rx) * 2, X(rx) * 2); g.restore() };
@@ -916,7 +971,7 @@ function humanMats(v) {
   const L = LOOKS[v] || {}, S = THREE.SkinnedMesh; if (L.rig && CAST.ok) return castMats(v); if (L.black) { const b = new THREE.MeshBasicMaterial({ color: 0x010101 }); return { body: b, head: b, lash: b, hair: new THREE.MeshBasicMaterial({ color: 0, map: hairTex(), alphaTest: .4, side: THREE.DoubleSide }) } }
   const t = humanTex(v); if (!HU.tex.n) { const n = k => { const x = new THREE.Texture(IM[k]); x.flipY = false; x.needsUpdate = true; return x }; HU.tex.n = { b: n('h_bodyn'), h: n('h_headn') }; const l = new THREE.Texture(IM.h_lash); l.flipY = false; l.colorSpace = THREE.SRGBColorSpace; l.needsUpdate = true; HU.tex.lash = l }
   const M = o => new THREE.MeshStandardMaterial({ metalness: 0, ...o });
-  return { body: fx3(M({ side: THREE.DoubleSide, map: t.body, normalMap: HU.tex.n.b, normalScale: new THREE.Vector2(.6, .6), roughness: L.wet ? .35 : .85, emissive: 0xffffff, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ side: THREE.DoubleSide, map: t.head, normalMap: HU.tex.n.h, roughness: L.wet ? .3 : .58, emissive: 0xffffff, emissiveMap: t.head, emissiveIntensity: .07 }), 'skin'), lash: M({ map: HU.tex.lash, alphaTest: .35, side: THREE.DoubleSide, roughness: .8 }), hair: fx3(M({ color: 0xb5aca8, map: hairTex(), alphaTest: .42, side: THREE.DoubleSide, roughness: L.wet ? .3 : .72 }), 'hair') }
+  return { body: fx3(M({ side: THREE.DoubleSide, map: t.body, normalMap: HU.tex.n.b, normalScale: new THREE.Vector2(.6, .6), roughness: L.wet ? .35 : .85, emissive: 0xffffff, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ side: THREE.DoubleSide, map: t.head, normalMap: HU.tex.n.h, roughness: L.wet ? .3 : .58, emissive: 0xffffff, emissiveMap: t.head, emissiveIntensity: .07 }), 'skin'), lash: M({ map: HU.tex.lash, alphaTest: .35, side: THREE.DoubleSide, roughness: .8 }), hair: fx3(M({ color: 0xb5aca8, map: hairTex(), alphaTest: .42, alphaToCoverage: true, side: THREE.DoubleSide, roughness: L.wet ? .3 : .72 }), 'hair') }
 }
 /* ---- 1体つくる。原点は足もと、正面は +Z ---- */
 const _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion(), _q3 = new THREE.Quaternion(), _v = new THREE.Vector3(), _v2 = new THREE.Vector3();
@@ -972,6 +1027,13 @@ class Human extends THREE.Group {
     this.updateMatrixWorld(true); const jaw = Math.max(L.jaw || 0, o.jaw || 0); if (jaw) { this.turn('MJaw', [1, 0, 0], jaw); }
     if (L.smile) { this.shift('LMouthCorner', .012 * L.smile, .009 * L.smile, -.002); this.shift('RMouthCorner', -.012 * L.smile, .009 * L.smile, -.002) }
     const wide = L.eyes === 'wide' || L.eyes === 'white' || o.jaw; this.blinkT -= dt; if (this.blinkT < -.12) this.blinkT = rnd(2, 5); if (wide) { this.shift('LEyeBlinkTop', 0, .0025, 0); this.shift('REyeBlinkTop', 0, .0025, 0) } else if (this.blinkT < 0 && !L.eyes && !L.noface) { this.shift('LEyeBlinkTop', 0, -.008, .002); this.shift('REyeBlinkTop', 0, -.008, .002) }
+  }
+  /* お辞儀：腰から曲げ、首はまっすぐ。両手は体の前で重ねたまま */
+  bow(b) {
+    /* この骨組みは脚が背骨の下についているので、曲げたぶん脚を戻し、足を床に残す */
+    this.updateMatrixWorld(true); if (b > 0) { const f0 = this.B['L Foot'].getWorldPosition(new THREE.Vector3()); this.turn('Spine', [1, 0, 0], b * .36); for (const k of ['L Thigh', 'R Thigh']) if (this.B[k].parent.name !== 'Pelvis') this.turn(k, [1, 0, 0], -b * .36); const f1 = this.B['L Foot'].getWorldPosition(new THREE.Vector3()); this.hip.position.y += (f0.y - f1.y) / this.scale.y; this.updateMatrixWorld(true) }
+    this.turn('Spine1', [1, 0, 0], b * .24); this.turn('Spine2', [1, 0, 0], b * .12); this.turn('Neck', [1, 0, 0], b * .12); this.turn('Head', [1, 0, 0], b * .1);
+    for (const [k, q] of [['L', 1], ['R', -1]]) { this.aim(k + ' UpperArm', k + ' Forearm', q * .13, -1, .1 + b * .28); this.aim(k + ' Forearm', k + ' Hand', -q * .66, -.95, .78 - b * .16); this.aim(k + ' Hand', k + ' Finger2', -q * .45, -1, .1) }
   }
   makePhone() {
     const hd = this.B['R Hand'], a = hd.getWorldPosition(new THREE.Vector3()), b = this.B['R Finger2'].getWorldPosition(new THREE.Vector3()), e = this.B['Head'].getWorldPosition(new THREE.Vector3());
@@ -1243,7 +1305,7 @@ function pickAnom() {
 }
 function newLoop(mode = 'start') {
   const h0 = mode === 'fwd' ? W.hallF : mode === 'back' ? W.hallB : null, hop = h0 && (([x, z]) => ({ x, z, phi: h0.userData.phi }))(h0.toLocal(P.x, P.z)), side = mode === 'back' ? -W.side : -1;
-  G.loops = (G.loops || 0) + 1; if (G.endless && G.count >= GOAL) { G.count = 0; G.lastCount = 0 } G.final = !G.endless && G.count >= GOAL; G.an = null; seedRnd(); if (G.count >= 3) loadEnd();
+  G.loops = (G.loops || 0) + 1; if (G.endless && G.count >= GOAL) { G.count = 0; G.lastCount = 0 } G.final = !G.endless && G.count >= GOAL; G.an = null; G.endK = null; seedRnd(); if (G.count >= 3) loadEnd();
   const learn = G.learn; /* 物語の中の、一回目の見回り。必ずふつうの廊下で、回数には数えない */
   if (!G.final && !learn && G.rnd() < .58) { G.an = pickAnom(); G.seen.add(G.an.id) }
   const an = G.an; const cfg = { L: 22, count: G.count, final: G.final, stairs: G.final, side, erased: G.count === 0 && G.lastCount > 0, fresh: G.count > 0 && mode !== 'start' }; if (an && an.cfg) an.cfg(cfg);
@@ -1371,48 +1433,104 @@ $('shrX').onclick = () => { let cp = null; const fine = !matchMedia('(pointer:co
 $('shrSave').onclick = () => { const a = document.createElement('a'); a.href = shr.url; a.download = 'orirarenai-nikai.png'; document.body.append(a); a.click(); a.remove(); shrNote('保存できないときは、上の画像を長押ししてください。') };
 $('shrClose').onclick = () => $('shr').classList.remove('show');
 function rankOf(n, all) { return n >= all ? '二階の主' : n >= 80 ? '寮監' : n >= 45 ? '主任当番' : n >= 15 ? '夜間当番' : '見習い当番' }
+/* ================= 結末 =================
+   真相：昭和六十一年の冬の夜。一階の当番室で、さきは眠ってしまった。小夜はココアを持って起こしに行く途中、二階の廊下で倒れた。
+   朝六時に小夜を見つけたさきは、知らせに走って階段で落ちた。「もう一度、二十三時から」と願ったさきと、「冷めるまえに起こしにいく」と願った小夜。
+   ふたつの願いが、二階の夜を閉じた。寮長は、二人を一人で行かせたことを悔やみ、四十年、一階で明かりをつけて待っていた。
+   やり直しの回数＝さきがどこまで思い出せるか。クリア時間＝ココアが冷めるまえに、まにあったか。 */
+const ENDKEYS = ['a', 'b', 'c', 'd', 'e', 'f'];
+const ENDS = {
+  a: { t: '結末　一「冷めたココア」', h: '四回以上やり直して、それでも朝を迎える' }, b: { t: '結末　二「当番の学生」', h: 'やり直しは三回まで。時間をかけて、朝を迎える' }, c: { t: '結末　三「起こしにきたよ」', h: 'やり直しは三回まで。十分以内に、朝を迎える' },
+  d: { t: '結末　四「一階の明かり」', h: '一度もやり直さず、時間をかけて、朝を迎える' }, e: { t: '真・結末「名前を呼んで」', h: '一度もやり直さず、七分以内に、朝を迎える' }, f: { t: '大団円「降りられた二階」', h: 'ほかの五つの結末を見たあとで、もう一度、朝を迎える' }
+};
+/* 廊下のつきあたりで、小夜が言うことば：[声, 字幕, 長さ] */
+const BOWSAY = { a: ['v22', '「……ずっと、歩いてくれてたんだね」', 2.9], b: ['v13', '「……ありがとう」', 1.1], c: ['v23', '「ココア、冷めないうちに……ね」', 3.3], d: ['v24', '「もう、眠くない？　……さき」', 3.3], e: ['v25', '「……やっと、こっちを見てくれた」', 3.3], f: ['v26', '「さき。……いっしょに、降りよう」', 2.5] };
+/* さきの記憶：朝を迎えるたびに、ひとつずつ思い出す */
+const MEM = [
+  ['photo1', ['雪の日に、みんなで撮った写真。', '「もっと寄って」と言われて、小夜が腕を組んできた。', '「来年も、ここで撮ろうね」']],
+  ['m_desk', ['はじめての当番の夜、わたしは机で眠ってしまった。', '頬に熱い缶があたって、飛びおきた。', '「寝てたら、いつでも起こしてあげる」　小夜の、約束。']],
+  ['m_sayo', ['小夜は、胸が弱かった。', '「みんなには、内緒ね」', 'わたしは、うなずいた。寮長にも、言わなかった。']],
+  ['office', ['あの夜、寮長は膝をさすっていた。', '見回りは、二人でするのが決まりだった。', '「一人で平気です」と言ったのは、わたしだ。']],
+  ['m_spill', ['二十三時。天井で、ことん、と音がした。', '缶の落ちる音だった。', '夢の中で、たしかに聞いた。なのに、起きられなかった。']],
+  ['m_land', ['朝の六時。廊下のつきあたりで、小夜を見つけた。', 'だれか。だれか。――階段を、走った。', '手から離れた懐中電灯だけが、いつまでも、ついていた。']]
+];
+const endSeen = () => { const v = STORE.get('nk_ends', null); if (v) return v; return STORE.get('nk_true', 0) ? ['e'] : [] }, memN = () => Math.min(MEM.length, STORE.get('nk_mem', 0));
+function endKey() { const s = endSeen(), n = G.fails + G.deaths; if (['a', 'b', 'c', 'd', 'e'].every(k => s.includes(k))) return 'f'; return n >= 4 ? 'a' : n ? (G.time <= 600 ? 'c' : 'b') : G.time <= 420 ? 'e' : 'd' }
+const ENDPAGES = {
+  a: [
+    ['end1', ['七つめの判を、ようやく押した。', '何度、二十三時からやり直しただろう。', '踊り場の窓は、もう朝だった。']],
+    ['end3', ['一階の当番室には、誰もいなかった。', '机も、椅子も、真っ白にほこりをかぶっている。', '壁の貼り紙。『旧・霜見坂寮　解体のお知らせ　令和八年』', '……令和って、なに？']],
+    ['end2', ['引き出しの中に、巡回カードの束があった。', '当番の名前は、どれも「本城さき」。', '昭和六十一年の冬から、一晩も欠けずに、四十年分。']],
+    ['end6', ['机の上に、古い集合写真と、缶のココア。', '缶は、氷のように冷たい。', '写真の中で、わたしと腕を組んで笑っている子。', '……この子の名前が、出てこない。', '背中のすぐうしろで、その子が言った。']]],
+  b: [
+    ['end1', ['七つめの判を押して、階段を降りた。', '踊り場の窓の外は、もう朝だった。']],
+    ['end6', ['当番室の机に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の――', '……小夜。そうだ。小夜だ。']],
+    ['end6', ['写真の下に、黄ばんだ新聞の切り抜き。', '『女子学生、寮の廊下で倒れ死亡　七時間、気づかれず』', '『当番の学生も、知らせに走り　階段で転落死』']],
+    ['m_land', ['「当番の学生」。……それは、わたしだ。', 'あの朝、わたしはこの階段を、走って降りた。', 'いちばん下までは、降りられなかった。']],
+    ['end4', ['だから、わたしは二階にいる。', '朝になるたび、ぜんぶ忘れて、また見回りをはじめる。', '背中のすぐうしろで、小夜が言った。']]],
+  c: [
+    ['end1', ['七つめの判を押して、階段を駆けおりた。', 'まだ、まにあう気がした。……なにに？']],
+    ['end10', ['窓ぎわに、缶のココアがふたつ。', 'ひとつは冷たく、ひとつは、まだ湯気をたてている。']],
+    ['m_desk', ['――思い出した。', '当番の夜は、いつも小夜がココアを持ってきてくれた。', '「寝てたら起こすのが、わたしの当番」', 'そう言って、熱い缶を頬にあてて、笑うのだ。']],
+    ['m_spill', ['あの夜も、小夜は来ようとしていた。', '二階の自動販売機で、ココアを買って。', '階段まで、あと少しのところで、倒れた。']],
+    ['end4', ['四十年、小夜が廊下を歩いているのは、', '眠っているわたしを、起こしにいくためだ。', '冷めないうちに、渡したくて。', '背中のすぐうしろで、小夜が言った。']]],
+  d: [
+    ['end1', ['七つめの判を押した。カードに、乱れはひとつもない。', 'ゆっくりと、階段を降りた。']],
+    ['end7', ['当番室の机に、たたまれた割烹着と、古い眼鏡。', '湯のみの下に、小さな紙きれがはさんである。', '『二人とも。もう、降りておいで』', '……寮長の字だ。']],
+    ['office', ['日誌の、いちばん古いページ。', '『見回りは、二人でするのが決まり。あの晩だけ、一人で行かせた』', '『膝が痛むと言って。わたしが、代わってやればよかった』']],
+    ['m_ryo', ['寮が閉まったあとも、寮長は、ここを離れなかった。', '二十三時に明かりをつけ、ココアをふたつ、机にならべて。', '天井の足音を、朝まで聞いていた。', '上がりたくても、二階へは、もう上がれなかったから。']],
+    ['office', ['日誌の最後のページは、去年の冬。', '『今夜も、足音がする。二人とも、寒くないだろうか』', '――その先は、白いままだった。']],
+    ['end5', ['玄関の戸が、あいている。外は、雪の朝。', 'けれど、足が、前に出ない。', '小夜を、まだ、二階においてきたままだ。', '背中のすぐうしろで、声がした。']]],
+  e: [
+    ['end1', ['七つめの判を押した。カードに、乱れはひとつもない。', 'まだ、まにあう。なぜか、そう思った。']],
+    ['end2', ['引き出しには、四十年分の巡回カード。', 'その上に、今夜の一枚をかさねる。', '――余白に、知っている丸い字。『まちがい、なし』']],
+    ['m_land', ['あの朝。階段を落ちながら、わたしは願った。', '『もう一度、二十三時から。今度は、眠らないから』']],
+    ['m_spill', ['あの夜。廊下で倒れながら、小夜も願った。', '『冷めるまえに、さきを起こしにいかなくちゃ』']],
+    ['story3', ['ふたつの願いが、二階の夜を閉じてしまった。', 'わたしは見回りをつづけ、小夜は、わたしを探しつづけた。', '毎晩、すれちがいながら。名前も、呼ばずに。']],
+    ['end5', ['玄関の前で、わたしは足をとめて、ふりむいた。', '「――小夜」', '四十年ぶりに、名前を呼んだ。']],
+    ['end8', ['すぐとなりで、小夜が笑った。']]],
+  f: [
+    ['end1', ['もう、ぜんぶ思い出した。', '今夜の階段には、足音が、ふたりぶん。']],
+    ['office', ['当番室に、明かりがついている。', '戸口で、寮長が待っていた。']]]
+};
 function ending() {
-  G.state = 'ending'; ambOn(false); fadeCol = '255,248,236'; fadeT = 1; $('hud').classList.remove('show'); G.perfect = G.fails + G.deaths === G.f0;
-  G.clears++; STORE.set('nk_clears', G.clears); if (G.perfect) STORE.set('nk_true', 1 + STORE.get('nk_true', 0));
+  const K = G.endK || endKey(), sn = endSeen(), again = sn.includes(K); G.state = 'ending'; ambOn(false); fadeCol = '255,248,236'; fadeT = 1; $('hud').classList.remove('show'); G.perfect = G.fails + G.deaths === 0;
+  G.clears++; STORE.set('nk_clears', G.clears); if (G.perfect) STORE.set('nk_true', 1 + STORE.get('nk_true', 0)); if (!again) sn.push(K); STORE.set('nk_ends', sn);
+  const mi = K === 'e' || K === 'f' ? -1 : memN() < MEM.length ? memN() : -1; STORE.set('nk_mem', K === 'e' || K === 'f' ? MEM.length : Math.min(MEM.length, memN() + 1));
   const key = G.daily ? 'nk_day_' + G.daily : 'nk_best', old = STORE.get(key, 0), rec = !old || G.time < old; if (rec) STORE.set(key, G.time); const best = rec ? G.time : old;
   setTimeout(() => AC && SFX.bird(), 900); setTimeout(() => AC && SFX.bird(), 2400);
-  const say = (t, st) => { const e = document.createElement('div'); e.className = 'ln'; e.style.cssText = st || ''; e.textContent = t; $('endTxt').append(e) };
-  const finish = (ttl) => {
-    const L = ANOM, n = L.filter(a => G.found.has(a.id)).length;
-    $('endStat').innerHTML = `—— ${ttl} ——<br><br><span style="font-size:1.35em;color:#fff">クリア時間　${fmtT(G.time)}</span>${rec ? '<span style="color:#e8b45a">　自己最速！</span>' : `<br>最速　${fmtT(best)}`}<br>失敗：${G.fails}回　襲われた：${G.deaths}回<br>見つけた異変：${n} / ${ANOM.length}（${rankOf(n, ANOM.length)}）` + (G.perfect ? '' : '<br><br><span style="color:#c9b27a">一度も二十三時に戻されずに朝を迎えると、別の結末がある。</span>');
+  const say = (t, st) => { const e = document.createElement('div'); e.className = 'ln'; e.style.cssText = st || ''; e.textContent = t; $('endTxt').append(e) }, clear = () => { $('endTxt').textContent = '' };
+  const voice = (v, d) => VO[v] ? playVoice(v, { wet: .12, vol: 1.3 }) || d : d;
+  const finish = () => {
+    if (G.state !== 'ending') return; $('eSkip').style.display = 'none'; const L = ANOM, n = L.filter(a => G.found.has(a.id)).length, nx = ENDKEYS.find(k => !sn.includes(k));
+    $('endStat').innerHTML = `—— ${ENDS[K].t} ——${again ? '' : '<span style="color:#e8b45a">　NEW</span>'}<br><span style="color:#cbbf9f">見た結末　${sn.length} / ${ENDKEYS.length}　　さきの記憶　${memN()} / ${MEM.length}</span><br><br><span style="font-size:1.35em;color:#fff">クリア時間　${fmtT(G.time)}</span>${rec ? '<span style="color:#e8b45a">　自己最速！</span>' : `<br>最速　${fmtT(best)}`}<br>戻された：${G.fails}回　襲われた：${G.deaths}回<br>見つけた異変：${n} / ${ANOM.length}（${rankOf(n, ANOM.length)}）` + (nx ? `<br><br><span style="color:#c9b27a">まだ見ていない結末がある。<br>手がかり：${ENDS[nx].h}</span>` : '<br><br><span style="color:#c9b27a">すべての結末を見た。おつかれさまでした。</span>');
     $('endBtns').style.display = 'flex'; $('end').classList.add('dim')
   };
-  setTimeout(() => {
-    show('end'); $('end').classList.remove('dim'); $('endTxt').textContent = '';
-    if (G.perfect) return storyRun('end', [
-      ['end1', ['七つめの判を押して、階段を降りた。', 'カードには、ひとつの乱れもない。']],
-      ['end2', ['引き出しには、四十年分の巡回カード。どれも、わたしの名前。', 'その上に、今夜の一枚をかさねる。', '――余白に、知っている丸い字。『まちがい、なし』']],
-      ['end6', ['束の下に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の、小夜。', '裏に、おなじ丸い字。『さきへ。当番おつかれさま。ココア、持っていくね』']],
-      ['end7', ['机のすみに、寮長の書き置き。', '『二人とも。もう、降りておいで』', '――うん。いま、降りてきたよ。']],
-      ['end5', ['玄関の戸が、あいていた。', '四十年ぶりの、雪の朝。', '手の中の缶が、まだ、あたたかい。', '背中のすぐうしろで、小夜が言った。']]], () => {
-        say('「おつかれさま。……もう、帰ろう」', 'color:#ffe9c4'); const d = VO.v15 ? playVoice('v15', { wet: .12, vol: 1.3 }) || 3 : 2.6;
-        setTimeout(() => { $('endTxt').textContent = ''; say('新しい雪の上に、足あとが、ふたりぶん。'); if (AC) SFX.bird() }, (d + 1.8) * 1000); setTimeout(() => say('二階の明かりが、消えた。'), (d + 4.6) * 1000); setTimeout(() => finish('真・結末「降りられた二階」'), (d + 7.4) * 1000)
-      }, true);
-    storyRun('end', [
-      ['end1', ['七つめの判を押して、階段を降りた。', '踊り場の窓の外は、もう朝だった。']],
-      ['end3', ['当番室には、誰もいなかった。', '机も、椅子も、真っ白にほこりをかぶっている。', '壁に、一枚の貼り紙。『旧・霜見坂寮　解体のお知らせ　令和八年』', '……令和って、なに？']],
-      ['end2', ['引き出しの中に、巡回カードの束があった。', 'どのカードも、当番は「本城さき」。', '昭和六十一年の冬から、一晩も欠けることなく、四十年分。']],
-      ['end6', ['いちばん下に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の、小夜。', '裏に、丸い字。『さきへ。当番おつかれさま。ココア、持っていくね』']],
-      ['end6', ['写真の下に、黄ばんだ新聞の切り抜き。', '『女子学生、寮の廊下で死亡　七時間、気づかれず』', '『居眠りの当番、知らせに走り　階段で転落死』']],
-      ['end7', ['机のすみに、たたまれた割烹着と、古い眼鏡。', '切り抜きの裏に、寮長の字。', '『あの晩、わたしが代わってやればよかった』', '『二人とも。もう、降りておいで』']],
-      ['end4', ['――ああ、そうか。', 'あの夜、わたしは眠ってしまった。七回の見回りを、一度もしないまま。', 'だから毎晩、小夜は二階を歩いている。わたしに渡す、冷めないココアを持って。', '背中のすぐうしろで、小夜が言った。']]], () => {
-        say('「ありがとう。……今夜も、おねがいね」', 'color:#e9d9c0'); const d = VO.v14 ? playVoice('v14', { wet: .12, vol: 1.3 }) || 3 : 2.4;
-        setTimeout(() => { if (AC) SFX.chime(); $('endTxt').textContent = ''; say('二十三時。', 'font-size:1.5em;letter-spacing:.3em;color:#c33') }, (d + 1.6) * 1000);
-        setTimeout(() => { playVoice('v09', { wet: .25 }); finish('降りられない二階　おわり') }, (d + 4.6) * 1000)
-      }, true)
-  }, 2600)
+  /* ことばを順に出す：[待つ秒, すること] */
+  const seq = (L, i = 0) => { if (i >= L.length) return; seq.T = setTimeout(() => { if (G.state !== 'ending') return; L[i][1](); seq(L, i + 1) }, L[i][0] * 1000) };
+  const pic = (n) => storyRun.pic && storyRun.pic(n);
+  const night = () => { if (AC) SFX.chime(); clear(); say('二十三時。', 'font-size:1.5em;letter-spacing:.3em;color:#c33') };
+  /* 眠りに落ちるまえに、記憶がひとつ戻る */
+  const memory = done => mi < 0 ? done() : storyRun('end', [[MEM[mi][0], ['―― さきの記憶　' + '一二三四五六'[mi] + ' ――', ...MEM[mi][1]]]], done);
+  const loop = (v, t, d0, after) => { say(t, 'color:#e9d9c0'); const d = voice(v, d0); seq([[d + 1.6, () => { clear(); if (after) after.forEach(x => say(x)) }], [after ? 2.2 + after.join('').length * .09 : .1, () => memory(() => { night(); seq([[2.8, () => { if (K === 'b') voice('v09', 1); finish() }]]) })]]) };
+  const TAIL = {
+    a: () => loop('v27', '「……また、冷めちゃったね」', 2.6), b: () => loop('v14', '「ありがとう。……今夜も、おねがいね」', 2.6), c: () => loop('v28', '「遅くなって、ごめんね。……起こしに、きたよ」', 3.4, ['ふりむいて、手をのばした。', '指が缶にふれたところで、朝が、ほどけた。']),
+    d: () => loop('v29', '「寮長さん、待ってるよ。……ずっと」', 3, ['わたしは、もう一度、階段を上がった。', '今度は、小夜をむかえに。']),
+    e: () => { say('「おつかれさま。……もう、帰ろう」', 'color:#ffe9c4'); const d = voice('v15', 2.6); seq([[d + 1.8, () => { clear(); say('わたされたココアは、まだ、あたたかかった。') }], [3.4, () => say('新しい雪の上に、足あとが、ふたりぶん、ならんだ。')], [4, () => { pic('end11'); clear(); say('ふりかえると、二階の明かりが、消えていた。'); if (AC) SFX.bird() }], [3.8, finish]]) },
+    f: () => { clear(); say('寮長「おかえり。二人とも、よく降りてきたね」', 'color:#ffe9c4'); const d = voice('v30', 4); seq([[d + 1.6, () => { pic('end9'); clear(); say('「膝は、もういいんですか」と、小夜がきいた。') }], [3.2, () => say('寮長は笑って、ココアをみっつ、ならべてみせた。')], [3.4, () => say('三人でストーブにあたりながら、朝を待った。')], [3.2, () => say('四十年ぶんの話をするには、一晩では、足りなかった。')], [4.6, () => { pic('photo1'); clear(); say('廊下の集合写真は、外して、持っていくことにした。') }], [3.6, () => { say('小夜「来年も、いっしょに撮ろうね」', 'color:#ffe9c4'); voice('v31', 2.6) }], [4.6, () => { pic('end12'); clear(); say('春。坂の上に、もう、寮はない。'); if (AC) SFX.bird() }], [3.4, () => say('石段のいちばん上に、缶のココアが、みっつ。')], [3.4, () => say('降りられない二階は、もう、どこにもない。')], [3.6, finish]]) }
+  };
+  $('eSkip').style.display = 'none'; $('eSkip').onclick = () => { storyRun.stop && storyRun.stop(); clearTimeout(seq.T); clear(); $('end').querySelectorAll('.bg').forEach((b, i) => { }); finish() };
+  setTimeout(() => { show('end'); $('end').classList.remove('dim'); clear(); if (again) $('eSkip').style.display = 'block'; storyRun('end', ENDPAGES[K], TAIL[K], true) }, 2600)
 }
+/* 縦長の画面で、絵のどこを見せるか */
+const PICPOS = { end5: '45% 50%', end7: '46% 50%', story2: '62% 50%', story1: '55% 50%', story3: '36% 50%', story4: '52% 50%', end1: '38% 50%', end2: '44% 50%', end3: '62% 50%', end4: '49% 50%', end8: '50% 50%', end9: '66% 50%', end10: '62% 50%', end11: '56% 50%', end12: '62% 50%', end6: '56% 50%', m_desk: '52% 50%', m_spill: '60% 50%', m_land: '40% 50%', m_ryo: '58% 50%', m_sayo: '36% 50%', office: '62% 50%', photo1: '50% 30%' };
 /* 絵を切り替えながら読ませる。画面に触れると先へ進む */
 function storyRun(id, pages, done, keep) {
   const box = $(id), el = $(id + 'Txt'); let bgs = box.querySelectorAll('.bg'); if (!bgs.length) { for (let i = 0; i < 2; i++) { const d = document.createElement('div'); d.className = 'bg'; box.prepend(d) } bgs = box.querySelectorAll('.bg') }
-  let p = -1, l = 0, T = 0, cur = 0, img = null, over = false; bgs.forEach(b => b.classList.remove('on')); el.textContent = '';
+  let p = -1, l = 0, T = 0, cur = storyRun.cur ^ 1 || 0, img = null, over = false; bgs.forEach(b => b.classList.remove('on')); el.textContent = '';
   const line = () => { T = 0; if (over) return; const L = pages[p][1]; if (l < L.length) { const s = document.createElement('div'); s.className = 'ln'; s.textContent = L[l++]; el.append(s); if (AC) SFX.pen(); T = setTimeout(line, 900 + L[l - 1].length * (/[a-z]{2}/.test(L[l - 1]) ? 40 : 95)) } else T = setTimeout(page, 1500) };
-  const page = () => { T = 0; if (++p >= pages.length) { over = true; box.onpointerdown = null; done(); return } if (!(keep && p === pages.length)) el.textContent = ''; l = 0; const n = pages[p][0]; if (n !== img && IM[n]) { img = n; cur ^= 1; const b = bgs[cur]; b.style.backgroundImage = `url(${IM[n].src})`; b.style.backgroundPosition = ({ end5: '50% 50%', end7: '50% 42%', story2: '62% 50%', story1: '55% 50%', story3: '36% 50%', story4: '52% 50%', end1: '38% 50%', end2: '44% 50%', end3: '62% 50%', end4: '49% 50%' })[n] || 'center'; b.classList.remove('mv'); void b.offsetWidth; b.classList.add('on', 'mv'); bgs[cur ^ 1].classList.remove('on') } T = setTimeout(line, 700) };
+  const pic = storyRun.pic = n => { if (n === img || !IM[n]) return; img = n; cur ^= 1; storyRun.cur = cur; const b = bgs[cur]; b.style.backgroundImage = `url(${IM[n].src})`; b.style.backgroundPosition = PICPOS[n] || 'center'; b.classList.remove('mv'); void b.offsetWidth; b.classList.add('on', 'mv'); bgs[cur ^ 1].classList.remove('on') };
+  const page = () => { T = 0; if (++p >= pages.length) { over = true; box.onpointerdown = null; done(); return } if (!(keep && p === pages.length)) el.textContent = ''; l = 0; pic(pages[p][0]); T = setTimeout(line, 700) };
   storyRun.stop = () => { over = true; clearTimeout(T); box.onpointerdown = null };
   box.onpointerdown = e => { if (e.target.closest('button') || over || !T) return; clearTimeout(T); if (l < pages[p][1].length) line(); else page() }; page()
 }
@@ -1506,10 +1624,11 @@ function update(dt, t) {
     if (P.z < -1) P.entered = true;
     if (P.z < -W.L - .3) { if (W.stairW) { if (P.z < -W.L - CW - 1.7) judge('fwd', true) } else if (P.z < -W.L - CW && W.hallF && W.hallF.toLocal(P.x, P.z)[0] < HALL.x) judge('fwd') }
     if (P.entered && P.x > 8 && W.hallB.toLocal(P.x, P.z)[0] < HALL.x) judge('back');
-    updateTally(dt); if (W.stairW) W.stairW.userData.tick(dt, t);
-    if (W.bow) { /* 近づくと顔を上げ、礼を言って、深く頭を下げる */
-      const d = Math.hypot(P.x - BOW.x, P.z - BOW.z), b0 = W.bow; if (d < 3.4 && !W.said) { W.said = 1; W.bowT = 0; const s = spatial(BOW.x, BOW.z); if (VO.v13) playVoice('v13', { pan: s.pan * .6, wet: .22, vol: 1.25, delay: .5 }); setTimeout(() => G.state === 'play' && tip('「……ありがとう」', 4.5), 500) }
-      if (W.said) W.bowT += dt; const q = clamp(((W.bowT || 0) - 2.4) / 2.6, 0, 1), b = Math.sin(q * Math.PI); b0.rotation.y += clamp(Math.atan2(P.x - BOW.x, P.z - BOW.z) - b0.rotation.y, -dt * 1.2, dt * 1.2) * (d < 5 ? 1 : 0); b0.updateMatrixWorld(true); b0.tick(dt, { look: d < 6 && b < .1, jaw: W.said && W.bowT > .5 && W.bowT < 1.9 ? .05 + Math.abs(Math.sin(W.bowT * 9)) * .07 : 0 }); b0.turn('Spine', [1, 0, 0], b * .5); b0.turn('Neck', [1, 0, 0], b * .3) }
+    updateTally(dt); if (W.beam) W.beam(dt, t); if (W.stairW) W.stairW.userData.tick(dt, t);
+    if (W.bow) { /* 近づくとこちらを向き、ひとこと言って、両手を前にそろえて頭を下げる */
+      const d = Math.hypot(P.x - BOW.x, P.z - BOW.z), b0 = W.bow; if (d < 3.6 && !W.said) { W.said = 1; W.bowT = 0; const E = G.endK ||= endKey(), q = BOWSAY[E], s = spatial(BOW.x, BOW.z), v = VO[q[0]] ? q[0] : 'v13'; W.sayD = q[2]; if (VO[v]) playVoice(v, { pan: s.pan * .6, wet: .22, vol: 1.25, delay: .5 }); setTimeout(() => G.state === 'play' && tip(q[1], q[2] + 1.6), 500) }
+      if (W.said) W.bowT += dt; const D = (W.sayD || 2) + .9, u = (W.bowT || 0) - D, b = !W.said ? 0 : u < 0 ? 0 : u < 1.1 ? ez(u / 1.1) : u < 2.5 ? 1 : 1 - ez((u - 2.5) / 1.5);
+      b0.rotation.y += clamp(Math.atan2(P.x - BOW.x, P.z - BOW.z) - b0.rotation.y, -dt * 1.2, dt * 1.2) * (d < 5.5 && b < .02 ? 1 : 0); b0.updateMatrixWorld(true); b0.tick(dt, { look: d < 6.5 && b < .02, lookMax: .5, jaw: W.said && W.bowT > .55 && W.bowT < (W.sayD || 2) + .3 ? .03 + Math.abs(Math.sin(W.bowT * 9)) * .06 : 0 }); b0.bow(b) }
     if (!P.entered && P.x > 7.65 && P.z > 0 && !P.warned) { P.warned = 1; tip('まだ見回りが終わっていない。', 3) }
     }
     P3.x = P.x; P3.z = P.z; dt60 = dt; const an = G.an; if (an && an.update) an.update(S, dt);
@@ -1532,6 +1651,7 @@ function girlSteps(dt, gc) { GIRL.stepAcc += GIRL.speed * dt; if (GIRL.stepAcc >
    異変があってもなくても同じように出るので、答えの手がかりにはならない */
 const TALK = [['v19', 3.9, [[0, 'さき「ねえ、もう消灯、すぎてるよー。<br>部屋に戻ってー」']]], ['v20', 2.7, [[0, 'さき「あれ？　聞こえてないのー？」']]], ['v21', 4.9, [[0, 'さき「ねえ、どこ行くのー」'], [2.7, 'さき「……そのココア、だれの？」']]]];
 const THINK = { 2: '（……また、あの子だ）', 4: '（だれかを、探しているみたい）', 6: '（わたし、あの子を、知っている気がする）' };
+const think = c => c === 6 && endSeen().some(k => k !== 'a') ? '（……小夜。あの子は、小夜だ）' : THINK[c];
 function sakiTalk(dt, dist) {
   if (G.learn) {
     G.tkT = (G.tkT || 0) - dt; const i = G.tk || 0, q = TALK[i]; if (!q || G.tkT > 0 || !P.entered) return;
@@ -1540,7 +1660,7 @@ function sakiTalk(dt, dist) {
     q[2].forEach(([t, s], k) => { const show = () => G.learn && G.state === 'play' && tip(s, (q[2][k + 1] ? q[2][k + 1][0] : q[1]) - t + .5); t ? setTimeout(show, t * 1000) : show() }); return
   }
   G.th ||= new Set(); if (G.endless || G.daily || G.final || !P.entered || dist > 6.5 || G.th.has(G.count) || !(G.count === 0 || THINK[G.count])) return;
-  G.th.add(G.count); tip(G.count ? THINK[G.count] : G.talked ? '（……話しかけないこと。<br>もう、話しかけてしまった）' : '（あの子には、話しかけないこと）', 4)
+  G.th.add(G.count); tip(G.count ? think(G.count) : G.talked ? '（……話しかけないこと。<br>もう、話しかけてしまった）' : '（あの子には、話しかけないこと）', 4)
 }
 function updateGirl(dt, t) {
   const gc = GIRL.cfg, m = GIRL.mesh; if (GIRL.state === 'none') { m.visible = false; if (GIRL.mesh2) GIRL.mesh2.visible = false; return }
@@ -1595,6 +1715,7 @@ function updateGirl(dt, t) {
   if (GIRL.mesh2) { const n = GIRL.mesh2; n.visible = m.visible; n.position.set(-GIRL.x * .9, 0, GIRL.z - 1.4); n.rotation.y = GIRL.yaw; n.phase = m.phase + .5; n.updateMatrixWorld(true); n.tick(dt, { move: .0001 + GIRL.speed * .0001, pose: 'phone' }); if (Math.hypot(P.x + GIRL.x * .9, P.z - GIRL.z + 1.4) < .45) die('girl') }
 }
 function render(t) {
+  for (const v of VIEWS) v.uniforms.t.value = t;
   if (W && G.state === 'title' && !IM.title) { camera.position.set(P.x + Math.sin(t * .23) * .08, 1.56, P.z); camera.rotation.set(.02 + Math.sin(t * .31) * .01, Math.sin(t * .17) * .04, 0); renderer.render(scene, camera); fc.clearRect(0, 0, fx.width, fx.height); return }
   if (W && (G.state === 'play' || G.state === 'pause' || G.state === 'trans' || G.state === 'death' || G.state === 'ending')) {
     const sk = shake * .05; camera.position.set(P.x + (Math.random() - .5) * sk, 1.56 + stairY(P.x, P.z) + P.bob + (P.heave || 0) + (Math.random() - .5) * sk, P.z); camera.rotation.set(P.pitch + (Math.random() - .5) * sk * .5, P.yaw + (Math.random() - .5) * sk * .5, P.roll || 0);
@@ -1718,7 +1839,7 @@ let musicT = null;
 function titleMusic(on) { if (musicT) { clearInterval(musicT); musicT = null } if (!on || !AC) return; const mel = [76, 72, 74, 67, 0, 69, 72, 71, 64, 0, 76, 79, 77, 74, 0, 72, 71, 69, 0, 0]; let i = 0; const play = () => { const n = mel[i % mel.length]; i++; if (!n) return; const f = 440 * Math.pow(2, (n - 69) / 12), t = AC.currentTime; tone(t, 1.6, { f, vol: .05, a: .002, wet: .7 }); tone(t, .9, { f: f * 2.01, vol: .012, a: .002, wet: .7 }) }; play(); musicT = setInterval(play, 520) }
 function titleScene() { buildWorld({ L: 22, count: 0, side: -1 }); world.add(GIRL.mesh); setGirl('girl_stare', 1.6); GIRL.mesh.position.set(.1, 0, -15); gatherLights(); P.x = .15; P.z = 1.0; P.yaw = 0; P.pitch = .02; P.bob = 0 }
 function toTitle() { if (G.learn) prologueStop(); titleScene(); G.state = 'title'; if (IM.title) { $('title').style.background = `#000 url(${IM.title.src}) center/cover no-repeat` } show('title'); $('hud').classList.remove('show'); ambOn(false); titleMusic(true); fade = 0; fadeT = 0; fadeCol = '0,0,0'; const L = ANOM; $('bNote').textContent = `異変ノート ${L.filter(a => G.found.has(a.id)).length}/${ANOM.length}`;
-  const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `最速クリア　<b>${fmtT(b)}</b>` : '', d ? `今夜の最速　<b>${fmtT(d)}</b>` : '', STORE.get('nk_true', 0) ? '真・結末　到達' : ''].filter(Boolean).join('<i>／</i>'); const open = dayOpen(); $('bDaily').classList.toggle('lock', !open); $('bDaily').querySelector('small').innerHTML = open ? `${jst().slice(5).replace('-', '/')}　全員おなじ廊下` : '🔒 一度クリアで解放'; const eb = STORE.get('nk_endless', 0); $('bEndless').classList.toggle('lock', !open); $('bEndless').querySelector('small').innerHTML = open ? (eb ? `最長　${eb}時間` : '間違えるまで続く') : '🔒 一度クリアで解放' }
+  const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `最速クリア　<b>${fmtT(b)}</b>` : '', d ? `今夜の最速　<b>${fmtT(d)}</b>` : '', endSeen().length ? `結末　<b>${endSeen().length} / ${ENDKEYS.length}</b>` : ''].filter(Boolean).join('<i>／</i>'); const open = dayOpen(); $('bDaily').classList.toggle('lock', !open); $('bDaily').querySelector('small').innerHTML = open ? `${jst().slice(5).replace('-', '/')}　全員おなじ廊下` : '🔒 一度クリアで解放'; const eb = STORE.get('nk_endless', 0); $('bEndless').classList.toggle('lock', !open); $('bEndless').querySelector('small').innerHTML = open ? (eb ? `最長　${eb}時間` : '間違えるまで続く') : '🔒 一度クリアで解放' }
 const dayOpen = () => G.clears > 0 || STORE.get('nk_best', 0) > 0;
 $('bStart').onclick = () => {
   initAudio(); titleMusic(false); loadCast(); show('story'); G.state = 'story'; storyRun('story', [
@@ -1733,7 +1854,7 @@ $('bDaily').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.c
 $('bSkip').onclick = () => { storyRun.stop && storyRun.stop(); memoShow() }; $('pSkip').onclick = () => { if (!G.learn) return; prologueStop(); memoShow() };
 $('bHow').onclick = () => { initAudio(); show('how') }; $('bHowClose').onclick = () => show('title');
 $('bShare').onclick = () => share(true); $('bOverShare').onclick = () => share(false);
-$('bNote').onclick = () => { const L = ANOM; $('noteCnt').textContent = `見つけた異変 ${L.filter(a => G.found.has(a.id)).length} / ${ANOM.length}　　${rankOf(L.filter(a => G.found.has(a.id)).length, ANOM.length)}　　脱出 ${G.clears}回`; $('letters').innerHTML = LETTERS.map((q, i) => foundN() >= letterAt(i) ? `<div class="lt">${q[1].replace(/\n/g, '<br>')}</div>` : i === lettersOpen() ? `<div class="lt no">小夜の手紙　あと${letterAt(i) - foundN()}種で届く</div>` : '').join(''); $('noteList').innerHTML = L.map(a => G.found.has(a.id) ? `<li>${a.name}</li>` : '<li class="no">？？？</li>').join(''); show('note') };
+$('bNote').onclick = () => { const L = ANOM; $('noteCnt').textContent = `見つけた異変 ${L.filter(a => G.found.has(a.id)).length} / ${ANOM.length}　　${rankOf(L.filter(a => G.found.has(a.id)).length, ANOM.length)}　　脱出 ${G.clears}回`; $('letters').innerHTML = LETTERS.map((q, i) => foundN() >= letterAt(i) ? `<div class="lt">${q[1].replace(/\n/g, '<br>')}</div>` : i === lettersOpen() ? `<div class="lt no">小夜の手紙　あと${letterAt(i) - foundN()}種で届く</div>` : '').join(''); { const sn = endSeen(), m = memN(); $('endings').innerHTML = `<div class="nh">結末　${sn.length} / ${ENDKEYS.length}</div>` + ENDKEYS.map(k => sn.includes(k) ? `<div class="en">${ENDS[k].t}</div>` : `<div class="en no">？？？<small>${ENDS[k].h}</small></div>`).join('') + `<div class="nh">さきの記憶　${m} / ${MEM.length}</div>` + MEM.map((q, i) => i < m ? `<div class="lt">${q[1].join('<br>')}</div>` : i === m ? '<div class="lt no">朝を迎えるたびに、ひとつ思い出す</div>' : '').join('') + '<div class="nh">小夜の手紙</div>' } $('noteList').innerHTML = L.map(a => G.found.has(a.id) ? `<li>${a.name}</li>` : '<li class="no">？？？</li>').join(''); show('note') };
 $('bNoteClose').onclick = () => show('title');
 $('bRetry').onclick = () => { if (G.endless) return startRun(null, true); show(null); $('hud').classList.add('show'); G.lastCount = G.count; G.count = 0; G.first = false; G.f0 = G.fails + G.deaths; G.time = 0; G.marks = ''; if (G.daily) { G.loops = 0; G.seen.clear() } fade = 1; newLoop('start'); ambOn(true) };
 $('bOverTitle').onclick = () => toTitle();
