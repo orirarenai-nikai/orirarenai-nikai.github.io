@@ -386,6 +386,7 @@ function demTex() { return textTex(360, 500, (g, w, h) => {
 }) }
 function posterTex(kind, i) {
   const key = 'poster' + i + (kind === 'x' ? '_x' : '');
+  if (IM[key]) return ctex(360, 500, (g, w, h) => g.drawImage(IM[key], 0, 0, w, h));
   return textTex(360, 500, (g, w, h) => {
     g.fillStyle = '#e8e3d6'; g.fillRect(0, 0, w, h); grime(g, w, h, 60, .05);
     const T = [['TRASH RULES', ['Burnable: Mon Thu', 'Recycling: Wed', 'Out by 8 AM']], ['CURFEW', ['Doors 10 PM', 'Lights 11 PM', 'Quiet in halls']], ['LAUNDRY ROOM', ['After 10 PM:', 'do not use', 'Dorm Warden']]][i - 1];
