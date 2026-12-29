@@ -1,4 +1,4 @@
-const VER={"i_c_ryo_b.webp": "4524db34", "i_c_ryo_bn.webp": "2a664288", "i_c_ryo_h.webp": "8ee351e3", "i_c_ryo_hn.webp": "d0f15ee8", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_end7.webp": "eb8440ff", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_office.webp": "b4b52c84", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "s_v16.mp3": "db3e4ae7", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "girl3d.bin": "37a1e2b1", "cast3d.bin": "ab90037a", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
+const VER={"i_c_ryo_b.webp": "4524db34", "i_c_ryo_bn.webp": "2a664288", "i_c_ryo_h.webp": "8ee351e3", "i_c_ryo_hn.webp": "d0f15ee8", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_end7.webp": "eb8440ff", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_office.webp": "b4b52c84", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "s_v16.mp3": "db3e4ae7", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "s_v19.mp3": "07b440dc", "s_v20.mp3": "f16f429b", "s_v21.mp3": "0854965e", "girl3d.bin": "37a1e2b1", "cast3d.bin": "ab90037a", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
   ? await import(URL.createObjectURL(new Blob([window.THREE_SRC], { type: 'text/javascript' })))
@@ -23,7 +23,7 @@ function loadImg(n) {
     let k = 0; const go = () => { const i = new Image(); i.onload = () => { IM[n] = i; r() }; i.onerror = () => { if (IMGDATA || ++k > 3) r(); else setTimeout(go, 600 * k * k) }; i.src = src }; go();
   })
 }
-let VP = null; const VO = {}; const VLIST = ['v02', 'v03', 'v04', 'v05', 'v06', 'v07', 'v08', 'v09', 'v10', 'v11', 'v12', 'v13', 'v14', 'v15', 'v16', 'v17', 'v18'];
+let VP = null; const VO = {}; const VLIST = ['v02', 'v03', 'v04', 'v05', 'v06', 'v07', 'v08', 'v09', 'v10', 'v11', 'v12', 'v13', 'v14', 'v15', 'v16', 'v17', 'v18', 'v19', 'v20', 'v21'];
 async function loadVoices() {
   await Promise.all(VLIST.map(async v => {
     try {
@@ -953,7 +953,7 @@ class Human extends THREE.Group {
     else if (o.pose === 'crouch') this.applyClip('crouch', Math.abs((this.t * .12) % 2 - 1) * .9); else this.applyClip('idle', this.t / HU.anim.idle.d);
     this.bones.forEach((b, i) => { if (i >= 14 && i < 42) { const r = this.rest[i]; b.position.set(r[0], r[1], r[2]); b.quaternion.set(r[3], r[4], r[5], r[6]) } });
     this.updateMatrixWorld(true); const p = o.pose;
-    if (p === 'phone') { this.applyClip('phone', Math.abs((this.t * .1) % 2 - 1) * .8, n => /Clavicle|UpperArm|Forearm|Hand|Finger/.test(n)); this.updateMatrixWorld(true); this.turn('Neck', [1, 0, 0], .2); this.turn('Head', [1, 0, 0], .22); if (!this.ph3) this.makePhone(); this.ph3.visible = true } else if (this.ph3) this.ph3.visible = false;
+    if (p === 'phone') { this.applyClip('phone', Math.abs((this.t * .1) % 2 - 1) * .8, n => /Clavicle|UpperArm|Forearm|Hand|Finger/.test(n)); for (let f = 1; f < 5; f++) for (const n of ['', '1', '2']) this.B['R Finger' + f + n]?.rotateZ(.5); this.updateMatrixWorld(true); this.turn('Neck', [1, 0, 0], .2); this.turn('Head', [1, 0, 0], .22); if (!this.ph3) this.makePhone(); this.ph3.visible = true } else if (this.ph3) this.ph3.visible = false;
     if (p === 'reach' || p === 'rush') { const s = Math.sin(this.t * 9) * .08; for (const [k, sg] of [['L', 1], ['R', -1]]) { this.aim(k + ' UpperArm', k + ' Forearm', sg * .22, -.08 + s * sg, 1); this.aim(k + ' Forearm', k + ' Hand', -sg * .08, .1 - s * sg, 1); this.aim(k + ' Hand', k + ' Finger2', 0, .35, 1); this.claw(k, .5) } if (p === 'rush') { this.turn('Spine1', [1, 0, 0], .25); this.turn('Head', [1, 0, 0], -.3) } }
     if (L.old && p !== 'rush') { this.turn('Spine', [1, 0, 0], .2); this.turn('Spine1', [1, 0, 0], .2); this.turn('Neck', [1, 0, 0], .02); this.turn('Head', [1, 0, 0], -.3) }
     if (p === 'crouch') { this.turn('Neck', [1, 0, 0], .45); this.turn('Head', [1, 0, 0], .5) }
@@ -1398,7 +1398,7 @@ function ending() {
       ['end6', ['いちばん下に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の、小夜。', '裏に、丸い字。『さきへ。当番おつかれさま。ココア、持っていくね』']],
       ['end6', ['写真の下に、黄ばんだ新聞の切り抜き。', '『女子学生、寮の廊下で死亡　七時間、気づかれず』', '『居眠りの当番、知らせに走り　階段で転落死』']],
       ['end7', ['机のすみに、たたまれた割烹着と、古い眼鏡。', '切り抜きの裏に、寮長の字。', '『あの晩、わたしが代わってやればよかった』', '『二人とも。もう、降りておいで』']],
-      ['end4', ['――ああ、そうか。', 'あの夜、わたしは眠ってしまった。七回の見回りを、一度もしないまま。', 'だから毎晩、小夜は二階を歩いている。冷めないココアを持って。', '背中のすぐうしろで、小夜が言った。']]], () => {
+      ['end4', ['――ああ、そうか。', 'あの夜、わたしは眠ってしまった。七回の見回りを、一度もしないまま。', 'だから毎晩、小夜は二階を歩いている。わたしに渡す、冷めないココアを持って。', '背中のすぐうしろで、小夜が言った。']]], () => {
         say('「ありがとう。……今夜も、おねがいね」', 'color:#e9d9c0'); const d = VO.v14 ? playVoice('v14', { wet: .12, vol: 1.3 }) || 3 : 2.4;
         setTimeout(() => { if (AC) SFX.chime(); $('endTxt').textContent = ''; say('二十三時。', 'font-size:1.5em;letter-spacing:.3em;color:#c33') }, (d + 1.6) * 1000);
         setTimeout(() => { playVoice('v09', { wet: .25 }); finish('降りられない二階　おわり') }, (d + 4.6) * 1000)
@@ -1526,6 +1526,20 @@ function dangerLevel() {
 }
 function girlAnomalous(gc) { return !!(gc.v || gc.h || gc.speed || gc.two || gc.nododge || gc.backward || gc.fromDoor || gc.stalk || gc.ceiling) }
 function girlSteps(dt, gc) { GIRL.stepAcc += GIRL.speed * dt; if (GIRL.stepAcc > .55) { GIRL.stepAcc = 0; if (AC && !gc.silent) { const s = spatial(GIRL.x, GIRL.z); if (s.d < 14) SFX.slipper(s.vol * .9, s.pan) } } }
+/* すれ違うときの、さきのことば。物語の中では声をかけ、メモを読んだあとは、心の中だけ。
+   異変があってもなくても同じように出るので、答えの手がかりにはならない */
+const TALK = [['v19', 3.9, [[0, 'さき「ねえ、もう消灯、すぎてるよー。<br>部屋に戻ってー」']]], ['v20', 2.7, [[0, 'さき「あれ？　聞こえてないのー？」']]], ['v21', 4.9, [[0, 'さき「ねえ、どこ行くのー」'], [2.7, 'さき「……そのココア、だれの？」']]]];
+const THINK = { 2: '（……また、あの子だ）', 4: '（だれかを、探しているみたい）', 6: '（わたし、あの子を、知っている気がする）' };
+function sakiTalk(dt, dist) {
+  if (G.learn) {
+    G.tkT = (G.tkT || 0) - dt; const i = G.tk || 0, q = TALK[i]; if (!q || G.tkT > 0 || !P.entered) return;
+    if (i === 0 ? dist > 7.5 : i === 1 ? dist > 3.6 && !GIRL.passed : !GIRL.passed || dist < 1) return;
+    G.tk = i + 1; G.tkT = q[1] + .55; G.talked = true; if (VO[q[0]]) playVoice(q[0], { wet: .22, vol: 1.1 });
+    q[2].forEach(([t, s], k) => { const show = () => G.learn && G.state === 'play' && tip(s, (q[2][k + 1] ? q[2][k + 1][0] : q[1]) - t + .5); t ? setTimeout(show, t * 1000) : show() }); return
+  }
+  G.th ||= new Set(); if (G.endless || G.daily || G.final || !P.entered || dist > 6.5 || G.th.has(G.count) || !(G.count === 0 || THINK[G.count])) return;
+  G.th.add(G.count); tip(G.count ? THINK[G.count] : G.talked ? '（……話しかけないこと。<br>もう、話しかけてしまった）' : '（あの子には、話しかけないこと）', 4)
+}
 function updateGirl(dt, t) {
   const gc = GIRL.cfg, m = GIRL.mesh; if (GIRL.state === 'none') { m.visible = false; if (GIRL.mesh2) GIRL.mesh2.visible = false; return }
   if (GIRL.state === 'wait') {
@@ -1537,6 +1551,7 @@ function updateGirl(dt, t) {
   }
   m.visible = true;
   const dist = Math.hypot(P.x - GIRL.x, P.z - GIRL.z);
+  sakiTalk(dt, dist);
   if (GIRL.state === 'enter') { GIRL.x += GIRL.speed * dt; if (GIRL.x > .1) GIRL.z += GIRL.speed * dt; if (GIRL.x >= .7) { GIRL.x = .7; GIRL.state = 'walk' } girlSteps(dt, gc) }
   /* 走ってくる：遠くで気づいて引き返せば間に合う */
   if (GIRL.state === 'walk' || GIRL.state === 'still') { const r = gc.still ? 4.6 : gc.v === 'girl_reach' ? 5.4 : gc.v === 'girl_noface' || gc.v === 'girl_hollow' ? 2.7 : gc.nododge ? 2.5 : 0; if (r && dist < r && !GIRL.passed && P.entered) { GIRL.state = 'rush'; GIRL.rt = gc.v === 'girl_reach' ? .2 : .5; GIRL.rv = r > 4 ? 4.4 : 3.3; if (AC) { SFX.sting(.65); SFX.bang(.3, spatial(GIRL.x, GIRL.z).pan) } if (!gc.v) setGirl('girl_run', GIRL.h) } }
@@ -1683,7 +1698,7 @@ function lobbyTick(dt) {
   if (P.z < LB.z - 2.3) { G.state = 'trans'; fadeT = 1; for (let i = 0; i < 4; i++) setTimeout(() => AC && G.learn && SFX.step(.8 - i * .12, i % 2 * .2 - .1), i * 330); setTimeout(() => { if (!G.learn) return; newLoop(); G.first = true; fade = 1; fadeT = 0; awake() }, 1500) }
 }
 async function prologue() {
-  G.endless = false; G.daily = null; G.count = G.lastCount = G.loops = G.fails = G.deaths = G.f0 = G.time = G.total = 0; G.missed = ''; G.marks = ''; G.letter = 0; G.seen.clear(); G.first = true; G.learn = true;
+  G.endless = false; G.daily = null; G.count = G.lastCount = G.loops = G.fails = G.deaths = G.f0 = G.time = G.total = 0; G.missed = ''; G.marks = ''; G.letter = 0; G.seen.clear(); G.first = true; G.learn = true; G.tk = 0; G.tkT = 0; G.talked = false;
   show(null); fade = 1; fadeT = 1; G.an = null; S = {}; $('pSkip').style.display = 'block'; await Promise.race([loadCast(), new Promise(r => setTimeout(r, 6000))]); if (!G.learn) return;
   $('hud').classList.add('show'); GIRL.state = 'none'; GIRL.mesh.visible = false; buildLobby(); IN.ty = IN.tp = 0; P.x = 0; P.z = -.9; P.yaw = -.12; P.pitch = 0; P.stamina = SMAX; P.tired = false; P.gaspN = 0; P.entered = false; P.warned = 0; ambOn(true); G.state = 'play'; fadeT = 0; tip('霜見坂女子学生寮、一階。<br>当番室の前に、寮長がいる。', 5); if (!G.clears) ctlHint(); awake()
 }
@@ -1708,7 +1723,7 @@ $('bStart').onclick = () => {
     ['story1', ['雪の降る坂の上の学生寮、霜見坂寮。', '雪の夜。二階の廊下に、まだ明かりがついている。']],
     ['story2', ['寮生の、本城さき。今夜は、夜間当番のアルバイト。', '仕事は、一時間ごとの見回り。', '二十三時から、朝の六時まで。', '――今夜は、ひどく眠い。']]], prologue)
 };
-function startRun(daily, endless) { G.learn = false; $('pSkip').style.display = 'none'; loadCast(); G.endless = !!endless; G.total = 0; G.letter = 0; G.missed = ''; show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5); if (endless) tip('朝の来ない夜。間違えるまで、何時間でも。', 5) }
+function startRun(daily, endless) { G.learn = false; G.th = new Set(); $('pSkip').style.display = 'none'; loadCast(); G.endless = !!endless; G.total = 0; G.letter = 0; G.missed = ''; show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5); if (endless) tip('朝の来ない夜。間違えるまで、何時間でも。', 5) }
 const goSound = m => { SET.mute = m; try { if (navigator.audioSession) navigator.audioSession.type = m ? 'ambient' : 'playback' } catch (e) { } initAudio(); applySet(); startRun() };
 $('bGo').onclick = () => goSound(false); $('bGoMute').onclick = () => goSound(true);
 $('bEndless').onclick = async () => { if (!dayOpen()) { initAudio(); if (AC) SFX.click(0); const b = $('bEndless'); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); return } initAudio(); titleMusic(false); startRun(null, true) };
