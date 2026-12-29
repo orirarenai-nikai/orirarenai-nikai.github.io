@@ -728,7 +728,7 @@ const BOW = { x: 1.25, z: -19.0 };
 const HU = { ok: false, tex: {}, geo: {}, hair: {}, anim: {} };
 async function loadHuman() {
   let gz; if (window.HUMANDATA) { const s = atob(window.HUMANDATA); gz = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) gz[i] = s.charCodeAt(i) } else gz = new Uint8Array(await (await fetch('girl3d.bin?v=37a1e2b1')).arrayBuffer());
-  const raw = await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  const raw = gz[0] === 31 && gz[1] === 139 ? await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : gz.buffer;
   const ml = new DataView(raw).getUint32(0, true), M = JSON.parse(new TextDecoder().decode(new Uint8Array(raw, 4, ml))), o0 = 4 + ml + ((4 - (4 + ml) % 4) % 4);
   for (const k in M.parts) {
     const p = M.parts[k], q = new Uint16Array(raw, o0 + p.p, p.n * 4), nn = new Int8Array(raw, o0 + p.nr, p.n * 4), pos = new Float32Array(p.n * 3), nor = new Float32Array(p.n * 3);
