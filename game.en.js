@@ -1186,7 +1186,7 @@ function pickAnom() {
 function newLoop(mode = 'start') {
   const h0 = mode === 'fwd' ? W.hallF : mode === 'back' ? W.hallB : null, hop = h0 && (([x, z]) => ({ x, z, phi: h0.userData.phi }))(h0.toLocal(P.x, P.z)), side = mode === 'back' ? -W.side : -1;
   G.loops = (G.loops || 0) + 1; if (G.endless && G.count >= GOAL) { G.count = 0; G.lastCount = 0 } G.final = !G.endless && G.count >= GOAL; G.an = null; seedRnd(); if (G.count >= 3) loadEnd();
-  const learn = G.first && novice(); /* 初めての人の一周目は、必ずふつうの廊下 */
+  const learn = G.learn = G.first && novice(); /* 初めての人の一周目は、必ずふつうの廊下。見回りには数えない */
   if (!G.final && !learn && G.rnd() < .58) { G.an = pickAnom(); G.seen.add(G.an.id) }
   const an = G.an; const cfg = { L: 22, count: G.count, final: G.final, stairs: G.final, side, erased: G.count === 0 && G.lastCount > 0, fresh: G.count > 0 && mode !== 'start' }; if (an && an.cfg) an.cfg(cfg);
   buildWorld(cfg); S = {}; if (an && an.setup) an.setup(S); gatherLights();
@@ -1199,7 +1199,8 @@ function newLoop(mode = 'start') {
   P.entered = false; P.warned = 0;
   ambOn(true, an && an.id === 'dim' ? .4 : 1); if (AC) droneG.gain.setTargetAtTime(G.final ? 0 : Math.min(.045, G.count * .006), AC.currentTime, 2);
   G.state = 'play'; if (mode === 'start') fadeT = 0;
-  if (learn) tip('This is the normal hallway. Look closely and remember it.<br>Then go around the far corner.', 8);
+  if (learn) tip('This is the normal hallway. Remember it, then go around the far corner.<br>This lap does not count.', 9);
+  else if (G.began) { G.began = false; tip('11 PM. Your patrol starts now.<br>See anything wrong? Turn back. If not, go around the far corner.', 7) }
   else if (G.first) tip('See anything wrong? Turn back. If not, go around the far corner.', 6);
   else if (G.endless && mode !== 'start') tip(`Hour ${G.total}`, 2.6);
   else if (G.count > 0 && mode !== 'start') tip(`${HRS[G.count]}`, 2.6);
@@ -1217,6 +1218,7 @@ function endlessMsg(why) { const b = STORE.get('nk_endless', 0), rec = G.total >
 function endlessOver() { G.state = 'trans'; fadeT = 1; if (AC) { SFX.smear(1, 0); SFX.sting(.5) } setTimeout(() => { G.state = 'over'; $('hud').classList.remove('show'); ambOn(false); overScreen('The night will never end', endlessMsg(G.missed || 'You were wrong.')) }, 1500) }
 function judge(dir, viaStairs) {
   if (G.state !== 'play') return;
+  if (G.learn) { G.learn = false; G.began = true; G.time = 0; return newLoop(dir) }
   if (G.final && dir === 'fwd' && viaStairs) { G.state = 'trans'; fadeT = 1; stepsDown(); setTimeout(ending, 1500); return }
   const ok = (dir === 'back') === (G.an != null); G.lastCount = G.count; if (!G.final) G.marks += ok ? 'o' : 'x';
   G.missed = ok || SET.tell === false ? '' : G.an ? `You missed: ${G.an.name}` : 'Nothing was wrong.';
