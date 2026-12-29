@@ -1,4 +1,4 @@
-const VER={"i_c_ryo_b.webp": "bc8e119d", "i_c_ryo_h.webp": "8ee351e3", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "s_v16.mp3": "1837946a", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "girl3d.bin": "37a1e2b1", "cast3d.bin": "ab90037a", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
+const VER={"i_c_ryo_b.webp": "4524db34", "i_c_ryo_bn.webp": "2a664288", "i_c_ryo_h.webp": "8ee351e3", "i_c_ryo_hn.webp": "d0f15ee8", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "692c1494", "i_end2.webp": "8c2f205e", "i_end3.webp": "0bf1ad9c", "i_end4.webp": "cbb292aa", "i_end5.webp": "14421ab7", "i_end6.webp": "2cd92842", "i_end7.webp": "eb8440ff", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "b78d48ee", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_office.webp": "b4b52c84", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "608f07ef", "i_story2.webp": "04213777", "i_story3.webp": "9b178175", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "3c219bc5", "i_win_face.webp": "c582f078", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "a7fa0461", "s_v14.mp3": "b6d7694c", "s_v15.mp3": "665a855c", "s_v16.mp3": "db3e4ae7", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "girl3d.bin": "37a1e2b1", "cast3d.bin": "ab90037a", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
   ? await import(URL.createObjectURL(new Blob([window.THREE_SRC], { type: 'text/javascript' })))
@@ -15,7 +15,7 @@ const MINCHO = '"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif', GOTH 
 const IM = {};
 const NEED = [];
 const PHV = ['photo_dark', 'photo_back', 'photo_gone', 'photo_two', 'photo_empty']; let PHP = null;
-const LATE = ['story1', 'story2', 'story3', 'story4', 'end1', 'end2', 'end3', 'end4', 'end5', 'end6'];
+const LATE = ['story1', 'story2', 'story3', 'story4', 'end1', 'end2', 'end3', 'end4', 'end5', 'end6', 'end7'];
 const OPT = ['h_body', 'h_head', 'h_bodyn', 'h_headn', 'h_lash', 'doll', 'photo1', 'hand', 'win_face', 'tex_wall', 'tex_floor', 'tex_ceil', 'tex_door', 'poster1', 'poster2', 'poster3', 'poster1_x', 'poster2_x', 'poster3_x', 'title'];
 function loadImg(n) {
   return new Promise(r => {
@@ -556,9 +556,12 @@ function dawnTex(day) {
 }
 function genkanTex() { return ctex(512, 1280, (g, w, h) => { const q = g.createLinearGradient(0, 0, 0, h); q.addColorStop(0, '#6d6a5c'); q.addColorStop(.6, '#a89a7c'); q.addColorStop(1, '#7b6a50'); g.fillStyle = q; g.fillRect(0, 0, w, h); const y0 = h * .3, y1 = h * .86; g.fillStyle = '#4a4e4c'; g.fillRect(56, y0 - 16, w - 112, y1 - y0 + 16); for (const x of [70, w / 2 + 6]) { const ww = w / 2 - 76, r = g.createLinearGradient(0, y0, 0, y1); r.addColorStop(0, '#bcd2df'); r.addColorStop(.55, '#fff0cf'); r.addColorStop(1, '#fdfaf4'); g.fillStyle = r; g.fillRect(x, y0, ww, y1 - y0 - 14); g.fillStyle = 'rgba(120,130,140,.35)'; g.fillRect(x, y0 + (y1 - y0) * .62, ww, 10); g.fillStyle = '#3a3e3d'; g.fillRect(x + (x < w / 2 ? ww - 16 : 6), y0 + (y1 - y0) * .44, 9, 90) } const f = g.createLinearGradient(0, y1, 0, h); f.addColorStop(0, '#e9d5a8'); f.addColorStop(1, '#7c6a4e'); g.fillStyle = f; g.fillRect(0, y1, w, h - y1); const b = g.createRadialGradient(w / 2, h * .55, 10, w / 2, h * .55, 420); b.addColorStop(0, 'rgba(255,240,205,.55)'); b.addColorStop(1, 'rgba(255,240,205,0)'); g.fillStyle = b; g.fillRect(0, 0, w, h) }) }
 const ST = { n: 12, run: .3, rise: .17, land: 2.6, n2: 10, run2: .3 };
+function stMats() {
+  if (!MAT.st) { TX.stone = ctex(512, 256, (q, w, h) => { q.fillStyle = '#8f8f87'; q.fillRect(0, 0, w, h); for (let i = 0; i < 5200; i++) { const v = rnd(0, 1) < .5 ? 40 : 200; q.fillStyle = `rgba(${v},${v},${v - 8},${rnd(.05, .3)})`; q.fillRect(rnd(0, w), rnd(0, h), rnd(1, 3), rnd(1, 3)) } grime(q, w, h, 50, .1) }); MAT.st = new THREE.MeshStandardMaterial({ map: TX.stone, roughness: .62 }); MAT.stR = new THREE.MeshStandardMaterial({ map: TX.stone, color: 0xa8a69c, roughness: .8 }); MAT.slipY = new THREE.MeshStandardMaterial({ color: 0x9c7a2a, roughness: .7 }); MAT.hand = new THREE.MeshStandardMaterial({ color: 0x6b4026, roughness: .38 }); MAT.stW = MAT.wall; MAT.stG = MAT.wain.clone(); MAT.stG.map = TX.wain.clone(); MAT.stG.map.wrapS = MAT.stG.map.wrapT = THREE.RepeatWrapping; TX.stGm = MAT.stG.map }
+}
 function makeStairs(x0, dir, z0, z1, H, final) {
   const g = new THREE.Group(), { n, run, rise, land } = ST, wd = z1 - z0, zc = (z0 + z1) / 2, x1 = x0 - n * run, x2 = x1 - land, D = n * rise, k = 1.3;
-  if (!MAT.st) { TX.stone = ctex(512, 256, (q, w, h) => { q.fillStyle = '#8f8f87'; q.fillRect(0, 0, w, h); for (let i = 0; i < 5200; i++) { const v = rnd(0, 1) < .5 ? 40 : 200; q.fillStyle = `rgba(${v},${v},${v - 8},${rnd(.05, .3)})`; q.fillRect(rnd(0, w), rnd(0, h), rnd(1, 3), rnd(1, 3)) } grime(q, w, h, 50, .1) }); MAT.st = new THREE.MeshStandardMaterial({ map: TX.stone, roughness: .62 }); MAT.stR = new THREE.MeshStandardMaterial({ map: TX.stone, color: 0xa8a69c, roughness: .8 }); MAT.slipY = new THREE.MeshStandardMaterial({ color: 0x9c7a2a, roughness: .7 }); MAT.hand = new THREE.MeshStandardMaterial({ color: 0x6b4026, roughness: .38 }); MAT.stW = MAT.wall; MAT.stG = MAT.wain.clone(); MAT.stG.map = TX.wain.clone(); MAT.stG.map.wrapS = MAT.stG.map.wrapT = THREE.RepeatWrapping; TX.stGm = MAT.stG.map }
+  stMats();
   const W_ = (a, b) => tiled(MAT.stW, a, b);
   /* 段 */
   for (let i = 0; i < n; i++) { const X = x0 - run * i, top = -rise * (i + 1); g.add(plane(wd, rise, MAT.stR, X - .002, top + rise / 2, zc, -Math.PI / 2)); const t = plane(run + .02, wd, MAT.st, X - run / 2, top, zc, 0, -Math.PI / 2); g.add(t); g.add(box(.035, .012, wd - .16, MAT.slipY, X - run + .03, top + .003, zc)); g.add(box(.022, .026, wd, MAT.stR, X - run + .004, top - .012, zc)); g.add(aoStrip(wd, -Math.PI / 2, Math.PI / 2, 0, X - .06, top + .003, zc, .12)) }
@@ -629,7 +632,7 @@ function loopHall(tx, tz, phi, H, cfg) {
   g.toLocal = (x, z) => { const a = x - g.position.x, b = z - g.position.z; return [a * c - b * s, a * s + b * c] }; return g
 }
 /* 階段の高さ。z を渡すと、踊り場から先の二本目の段も計算する */
-function stairY(x, z) { if (W.lobby) return clamp((LB.z - z) / ST.run, 0, ST.n) * ST.rise; if (!W.stairW || x >= -7 || P.z > 0) return 0; let y = -Math.min(-7 - x, ST.n * ST.run) * ST.rise / ST.run; if (z !== undefined && z < -W.L - CW) y -= Math.min(-W.L - CW - z, ST.n2 * ST.run2) * ST.rise / ST.run2; return y }
+function stairY(x, z) { if (W.lobby) return clamp((LB.z - z) / ST.run, 0, LB.n) * ST.rise; if (!W.stairW || x >= -7 || P.z > 0) return 0; let y = -Math.min(-7 - x, ST.n * ST.run) * ST.rise / ST.run; if (z !== undefined && z < -W.L - CW) y -= Math.min(-W.L - CW - z, ST.n2 * ST.run2) * ST.rise / ST.run2; return y }
 function doorList(L) {
   const left = [], right = []; let n = 201;
   for (let z = -3; z > -L + 1; z -= 5.5) { left.push([n, z]); n += 2 }
@@ -730,7 +733,7 @@ function buildWorld(cfg) {
 const BOW = { x: 1.25, z: -19.0 };
 const HU = { ok: false, tex: {}, geo: {}, hair: {}, anim: {} };
 /* ---- 寮長のおばあさん（モデル：Microsoft Rocketbox / MIT License）。骨組みは小夜と同じなので、動きは共用 ---- */
-const CAST = { ok: false, p: null }, CASTIMG = ['c_ryo_b', 'c_ryo_h', 'c_ryo_o'];
+const CAST = { ok: false, p: null }, CASTIMG = ['c_ryo_b', 'c_ryo_h', 'c_ryo_o', 'c_ryo_hn', 'c_ryo_bn', 'office'];
 function loadCast() {
   return CAST.p || (CAST.p = (async () => {
     let gz = new Uint8Array(await (await fetch('cast3d.bin?v=ab90037a')).arrayBuffer());
@@ -761,8 +764,8 @@ function castTex(v) {
   if (!HU.tex.no) HU.tex.no = texFrom('c_ryo_o'); return HU.tex[v] = { body, head }
 }
 function castMats(v) {
-  const L = LOOKS[v], t = castTex(v), M = o => new THREE.MeshStandardMaterial({ metalness: 0, emissive: 0xffffff, ...o });
-  return { body: fx3(M({ map: t.body, roughness: .9, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ map: t.head, roughness: .62, emissiveMap: t.head, emissiveIntensity: .06 }), 'skin'), lash: M({ map: HU.tex.no || null, alphaTest: .4, side: THREE.DoubleSide, roughness: .8, emissiveIntensity: 0 }), hair: new THREE.MeshBasicMaterial() }
+  if (!HU.tex.rn) { const n = k => { const x = new THREE.Texture(IM[k]); x.flipY = false; x.needsUpdate = true; return x }; HU.tex.rn = { h: n('c_ryo_hn'), b: n('c_ryo_bn') } } const L = LOOKS[v], t = castTex(v), M = o => new THREE.MeshStandardMaterial({ metalness: 0, emissive: 0xffffff, ...o });
+  return { body: fx3(M({ map: t.body, normalMap: HU.tex.rn.b, normalScale: new THREE.Vector2(.8, .8), roughness: .9, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ map: t.head, normalMap: HU.tex.rn.h, roughness: .66, emissiveMap: t.head, emissiveIntensity: .06 }), 'skin'), lash: M({ map: HU.tex.no || null, alphaTest: .4, side: THREE.DoubleSide, roughness: .8, emissiveIntensity: 0 }), hair: new THREE.MeshBasicMaterial() }
 }
 async function loadHuman() {
   let gz; if (window.HUMANDATA) { const s = atob(window.HUMANDATA); gz = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) gz[i] = s.charCodeAt(i) } else gz = new Uint8Array(await (await fetch('girl3d.bin?v=37a1e2b1')).arrayBuffer());
@@ -1383,6 +1386,7 @@ function ending() {
       ['end1', ['七つめの判を押して、階段を降りた。', 'カードには、ひとつの乱れもない。']],
       ['end2', ['引き出しには、四十年分の巡回カード。どれも、わたしの名前。', 'その上に、今夜の一枚をかさねる。', '――余白に、知っている丸い字。『まちがい、なし』']],
       ['end6', ['束の下に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の、小夜。', '裏に、おなじ丸い字。『さきへ。当番おつかれさま。ココア、持っていくね』']],
+      ['end7', ['机のすみに、寮長の書き置き。', '『二人とも。もう、降りておいで』', '――うん。いま、降りてきたよ。']],
       ['end5', ['玄関の戸が、あいていた。', '四十年ぶりの、雪の朝。', '手の中の缶が、まだ、あたたかい。', '背中のすぐうしろで、小夜が言った。']]], () => {
         say('「おつかれさま。……もう、帰ろう」', 'color:#ffe9c4'); const d = VO.v15 ? playVoice('v15', { wet: .12, vol: 1.3 }) || 3 : 2.6;
         setTimeout(() => { $('endTxt').textContent = ''; say('新しい雪の上に、足あとが、ふたりぶん。'); if (AC) SFX.bird() }, (d + 1.8) * 1000); setTimeout(() => say('二階の明かりが、消えた。'), (d + 4.6) * 1000); setTimeout(() => finish('真・結末「降りられた二階」'), (d + 7.4) * 1000)
@@ -1393,7 +1397,7 @@ function ending() {
       ['end2', ['引き出しの中に、巡回カードの束があった。', 'どのカードも、当番は「本城さき」。', '昭和六十一年の冬から、一晩も欠けることなく、四十年分。']],
       ['end6', ['いちばん下に、廊下と同じ集合写真。', 'わたしと腕を組んで笑っているのは、208号室の、小夜。', '裏に、丸い字。『さきへ。当番おつかれさま。ココア、持っていくね』']],
       ['end6', ['写真の下に、黄ばんだ新聞の切り抜き。', '『女子学生、寮の廊下で死亡　七時間、気づかれず』', '『居眠りの当番、知らせに走り　階段で転落死』']],
-      ['end2', ['切り抜きの裏に、寮長の字。', '『あの晩、わたしが代わってやればよかった』', '『二人とも。もう、降りておいで』']],
+      ['end7', ['机のすみに、たたまれた割烹着と、古い眼鏡。', '切り抜きの裏に、寮長の字。', '『あの晩、わたしが代わってやればよかった』', '『二人とも。もう、降りておいで』']],
       ['end4', ['――ああ、そうか。', 'あの夜、わたしは眠ってしまった。七回の見回りを、一度もしないまま。', 'だから毎晩、小夜は二階を歩いている。冷めないココアを持って。', '背中のすぐうしろで、小夜が言った。']]], () => {
         say('「ありがとう。……今夜も、おねがいね」', 'color:#e9d9c0'); const d = VO.v14 ? playVoice('v14', { wet: .12, vol: 1.3 }) || 3 : 2.4;
         setTimeout(() => { if (AC) SFX.chime(); $('endTxt').textContent = ''; say('二十三時。', 'font-size:1.5em;letter-spacing:.3em;color:#c33') }, (d + 1.6) * 1000);
@@ -1406,7 +1410,7 @@ function storyRun(id, pages, done, keep) {
   const box = $(id), el = $(id + 'Txt'); let bgs = box.querySelectorAll('.bg'); if (!bgs.length) { for (let i = 0; i < 2; i++) { const d = document.createElement('div'); d.className = 'bg'; box.prepend(d) } bgs = box.querySelectorAll('.bg') }
   let p = -1, l = 0, T = 0, cur = 0, img = null, over = false; bgs.forEach(b => b.classList.remove('on')); el.textContent = '';
   const line = () => { T = 0; if (over) return; const L = pages[p][1]; if (l < L.length) { const s = document.createElement('div'); s.className = 'ln'; s.textContent = L[l++]; el.append(s); if (AC) SFX.pen(); T = setTimeout(line, 900 + L[l - 1].length * (/[a-z]{2}/.test(L[l - 1]) ? 40 : 95)) } else T = setTimeout(page, 1500) };
-  const page = () => { T = 0; if (++p >= pages.length) { over = true; box.onpointerdown = null; done(); return } if (!(keep && p === pages.length)) el.textContent = ''; l = 0; const n = pages[p][0]; if (n !== img && IM[n]) { img = n; cur ^= 1; const b = bgs[cur]; b.style.backgroundImage = `url(${IM[n].src})`; b.style.backgroundPosition = ({ end5: '50% 50%', story2: '62% 50%', story1: '55% 50%', story3: '36% 50%', story4: '52% 50%', end1: '38% 50%', end2: '44% 50%', end3: '62% 50%', end4: '49% 50%' })[n] || 'center'; b.classList.remove('mv'); void b.offsetWidth; b.classList.add('on', 'mv'); bgs[cur ^ 1].classList.remove('on') } T = setTimeout(line, 700) };
+  const page = () => { T = 0; if (++p >= pages.length) { over = true; box.onpointerdown = null; done(); return } if (!(keep && p === pages.length)) el.textContent = ''; l = 0; const n = pages[p][0]; if (n !== img && IM[n]) { img = n; cur ^= 1; const b = bgs[cur]; b.style.backgroundImage = `url(${IM[n].src})`; b.style.backgroundPosition = ({ end5: '50% 50%', end7: '50% 42%', story2: '62% 50%', story1: '55% 50%', story3: '36% 50%', story4: '52% 50%', end1: '38% 50%', end2: '44% 50%', end3: '62% 50%', end4: '49% 50%' })[n] || 'center'; b.classList.remove('mv'); void b.offsetWidth; b.classList.add('on', 'mv'); bgs[cur ^ 1].classList.remove('on') } T = setTimeout(line, 700) };
   storyRun.stop = () => { over = true; clearTimeout(T); box.onpointerdown = null };
   box.onpointerdown = e => { if (e.target.closest('button') || over || !T) return; clearTimeout(T); if (l < pages[p][1].length) line(); else page() }; page()
 }
@@ -1609,51 +1613,73 @@ function drawScare(t, w, h) {
 
 /* ================= 画面遷移 ================= */
 /* 物語のはじまり：一階の当番室の前で寮長と話し、階段を上がって、二階の一回目の見回りへ */
-const LB = { x: 3.4, z: -7.2, s0: -3.2, s1: -1.25 };
+const LB = { x: 3.4, z: -7.2, s0: -3.2, s1: -1.2, n: 10 };
 function lobbyIn(x, z) {
-  if (z <= LB.z + .3) return x > LB.s0 + .28 && x < LB.s1 - .28 && z > LB.z - 4.6;
-  if (z > -.35 || x > LB.x - .32 || x < -LB.x + .3 || (x < -LB.x + .75 && z > -4.6 && z < -.9)) return false;
-  return !(W.old && Math.hypot(x - W.old.x, z - W.old.z) < .62)
+  if (z <= LB.z + .3) return x > LB.s0 + .28 && x < LB.s1 - .28 && z > LB.z - 4;
+  if (z > -.35 || x > LB.x - .32 || x < -LB.x + .3 || (x > LB.x - .78 && z > -3.1)) return false;
+  return !(W.old && Math.hypot(x - W.old.x, z - W.old.z) < .62 || Math.hypot(x + 2.75, z + 3.3) < .5)
 }
 function buildLobby() {
-  clearWorld(); const H = 2.6, w = world, X = LB.x, Z = LB.z; W = { L: 22, H, doors: [], lights: [], cfg: {}, decals: [], touch: [], lobby: 1, side: -1 };
+  clearWorld(); stMats(); const H = 2.6, w = world, X = LB.x, Z = LB.z; W = { L: 22, H, doors: [], lights: [], cfg: {}, decals: [], touch: [], lobby: 1, side: -1 };
   slab(w, -X, X, Z, 0, H); w.add(wallX(-X, Z, 0, 1, H)); w.add(wallZ(Z, LB.s1, X, 1, H)); w.add(wallZ(Z, -X, LB.s0, 1, H));
-  /* 当番室の窓口がある右の壁 */
-  const a = -5.7, b = -3.5; w.add(wallX(X, Z, a, -1, H)); w.add(wallX(X, b, 0, -1, H)); w.add(plane(b - a, .95, tiled(MAT.wain, 1, 1), X, .475, (a + b) / 2, -Math.PI / 2)); w.add(plane(b - a, .5, tiled(MAT.wall, 1.7, .4), X, 2.35, (a + b) / 2, -Math.PI / 2));
-  const room = ctex(1024, 536, (g, W0, H0) => {
-    const q = g.createRadialGradient(W0 * .34, H0 * .3, 20, W0 * .4, H0 * .5, W0 * .75); q.addColorStop(0, '#f2cd8c'); q.addColorStop(.45, '#a87a45'); q.addColorStop(1, '#3d2a18'); g.fillStyle = q; g.fillRect(0, 0, W0, H0);
-    g.fillStyle = '#4a3017'; g.fillRect(610, 70, 330, 466); for (let r = 0; r < 4; r++) for (let i = 0; i < 13; i++) { g.fillStyle = ['#6b2f22', '#2f4a3a', '#8a7a55', '#39415a', '#a58f63'][(i * 7 + r * 3) % 5]; g.fillRect(626 + i * 23, 90 + r * 108 + (i % 3) * 5, 19, 82 - (i % 3) * 5) } g.fillStyle = '#2b1a0c'; for (let r = 0; r < 5; r++) g.fillRect(610, 70 + r * 108, 330, 10);
-    g.fillStyle = '#e8dfc6'; g.fillRect(90, 60, 150, 190); g.fillStyle = '#8c2a1e'; g.fillRect(90, 60, 150, 34); g.fillStyle = '#4b443a'; g.font = `700 24px ${GOTH}`; g.textAlign = 'center'; g.fillText('十二月', 165, 132); for (let i = 0; i < 28; i++) g.fillRect(106 + i % 7 * 18, 150 + (i / 7 | 0) * 22, 9, 10);
-    g.fillStyle = '#3a2412'; g.fillRect(0, 440, 600, 96); g.fillStyle = '#16120e'; g.beginPath(); g.ellipse(170, 420, 62, 30, 0, 0, 7); g.fill(); g.fillRect(100, 384, 140, 22); g.fillStyle = '#d9d2bd'; g.fillRect(330, 408, 170, 34); g.fillStyle = 'rgba(30,18,8,.35)'; g.fillRect(0, 0, W0, 26)
-  }); w.add(plane(b - a, 1.15, new THREE.MeshBasicMaterial({ map: room, color: 0xb9b0a0 }), X + .01, 1.525, (a + b) / 2, -Math.PI / 2));
-  for (const [y, h] of [[.95, .06], [2.1, .06]]) w.add(box(.09, h, b - a + .1, MAT.frame, X - .02, y, (a + b) / 2)); for (const z of [a, (a + b) / 2, b]) w.add(box(.07, 1.15, .05, MAT.frame, X - .015, 1.525, z)); w.add(box(.34, .04, b - a + .1, MAT.wood, X - .16, .97, (a + b) / 2));
-  const sign = (t, x, y, z, ry, W0 = .7, bg = '#e9e3d0', fg = '#1d1a16') => w.add(plane(W0, .2, new THREE.MeshLambertMaterial({ map: textTex(420, 120, (g, p, q) => { g.fillStyle = bg; g.fillRect(0, 0, p, q); g.strokeStyle = fg; g.lineWidth = 4; g.strokeRect(6, 6, p - 12, q - 12); g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `800 62px ${MINCHO}`; g.fillText(t, p / 2, q / 2 + 4) }), ...DECAL }), x, y, z, ry));
-  sign('当番室', X - .012, 2.3, (a + b) / 2, -Math.PI / 2); sign('二階　居室', LB.s1 + .62, 2.05, Z + .012, 0, .78, '#1d4a35', '#f3efe0');
-  const d = makeDoor(0, 1, 0, { plate: '寮長', name: '' }); d.g.position.set(X, 0, -6.45); w.add(d.g); const d2 = makeDoor(0, 1, 0, { plate: '洗濯', name: '' }); d2.g.position.set(X, 0, -1.6); w.add(d2.g);
-  const n = wallNote('門限', '二十二時　厳守'); n.position.set(1.0, 1.55, Z + .01); w.add(n);
-  const ck = clockTex(); drawClock(ck, 10, 55); const cb = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .05, 32), MAT.dark); cb.rotation.x = Math.PI / 2; cb.position.set(2.2, 2.05, Z + .024); w.add(cb); w.add(plane(.37, .37, new THREE.MeshLambertMaterial({ map: ck, transparent: true, emissive: 0x222222, emissiveMap: ck, ...DECAL }), 2.2, 2.05, Z + .052));
-  /* 下駄箱 */
-  w.add(box(.42, 1.15, 3.3, MAT.wood, -X + .21, .575, -2.75)); for (let r = 0; r < 3; r++) for (let i = 0; i < 9; i++) { const z = -4.2 + i * .36, y = .22 + r * .36; w.add(plane(.31, .3, MAT.black, -X + .424, y, z, Math.PI / 2)); if ((i * 5 + r * 3) % 4) for (const o of [-.06, .06]) w.add(box(.05, .05, .09, (i + r) % 3 ? MAT.slip : MAT.dark, -X + .42, y - .12, z + o)) }
-  /* 玄関のガラス戸と、外の雪 */
-  const snow = ctex(512, 512, (g, p, q) => { const l = g.createLinearGradient(0, 0, 0, q); l.addColorStop(0, '#0a0f1a'); l.addColorStop(.62, '#1b2536'); l.addColorStop(.66, '#5b6880'); l.addColorStop(1, '#8792a6'); g.fillStyle = l; g.fillRect(0, 0, p, q); for (let i = 0; i < 260; i++) { g.fillStyle = `rgba(225,232,245,${rnd(.2, .9)})`; g.beginPath(); g.arc(rnd(0, p), rnd(0, q), rnd(.8, 3), 0, 7); g.fill() } });
-  w.add(wallZ(0, -X, -1.5, -1, H)); w.add(wallZ(0, 1.5, X, -1, H)); w.add(plane(3, .4, tiled(MAT.wall, 2.3, .3), 0, 2.4, 0, Math.PI)); w.add(plane(3, 2.2, new THREE.MeshBasicMaterial({ map: snow }), 0, 1.1, .02, Math.PI)); for (const x of [-1.5, -.75, 0, .75, 1.5]) w.add(box(.07, 2.2, .06, MAT.frame, x, 1.1, -.02)); for (const y of [.05, .8, 2.2]) w.add(box(3, y === .8 ? .05 : .09, .06, MAT.frame, 0, y, -.02)); w.add(box(2.4, .02, 1.1, MAT.dark, 0, .01, -.75));
-  /* 二階への階段 */
-  const s0 = LB.s0, s1 = LB.s1, sw = s1 - s0, sc = (s0 + s1) / 2, R = ST.run, U = ST.rise, zt = Z - ST.n * R, ze = zt - 1.5, T = 5;
-  for (let i = 0; i < ST.n; i++) { w.add(plane(sw, U, MAT.dark, sc, U * i + U / 2, Z - R * i, 0)); w.add(box(sw, .03, R + .03, MAT.wood, sc, U * (i + 1) - .015, Z - R * i - R / 2)); w.add(box(sw - .1, .008, .035, MAT.frameLight, sc, U * (i + 1) + .003, Z - R * i - .035)) }
-  const top = ST.n * U; w.add(plane(sw, 1.5, tiled(MAT.floor, 1.6, 1.2), sc, top, zt - .75, 0, -Math.PI / 2)); for (const [x, ry] of [[s0, Math.PI / 2], [s1, -Math.PI / 2]]) { w.add(plane(Z - ze, T, tiled(MAT.wall, (Z - ze) / 1.3, T / 1.3), x, T / 2, (Z + ze) / 2, ry)); const len = Math.hypot(ST.n * R, top), rl = new THREE.Mesh(new THREE.CapsuleGeometry(.026, len, 6, 12), MAT.wood); rl.rotation.x = -(Math.PI / 2 - Math.atan2(top, ST.n * R)); rl.position.set(x + (x < sc ? .09 : -.09), top / 2 + .85, (Z + zt) / 2); w.add(rl) }
-  w.add(plane(sw, T, tiled(MAT.wall, sw / 1.3, T / 1.3), sc, T / 2, ze, 0)); w.add(plane(sw, Z - ze, tiled(MAT.ceil, 1.6, 4), sc, T, (Z + ze) / 2, 0, Math.PI / 2)); w.add(plane(sw, .32, tiled(MAT.wall, 1.4, .25), sc, H - .16, Z + .003, 0)); for (const x of [s0, s1]) w.add(box(.07, H - .3, .1, MAT.frame, x, (H - .3) / 2, Z + .01)); w.add(box(sw + .07, .07, .1, MAT.frame, sc, H - .32, Z + .01));
-  { const f2 = textTex(256, 160, (g, p, q) => { g.fillStyle = '#1d4a35'; g.fillRect(0, 0, p, q); g.fillStyle = '#f3efe0'; g.font = `800 110px ${GOTH}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('2F', p / 2, q / 2 + 6) }); w.add(plane(.56, .35, new THREE.MeshLambertMaterial({ map: f2, ...DECAL }), sc, top + 1.6, ze + .01, 0)) }
+  const a = -5.7, b = -3.5, m = (a + b) / 2, dm = (map, o = {}) => new THREE.MeshLambertMaterial({ map, ...DECAL, ...o }), cm = c => new THREE.MeshLambertMaterial({ color: c }), PI = Math.PI;
+  /* 当番室の窓口がある右の壁。中は少し奥まっている */
+  w.add(wallX(X, Z, a, -1, H)); w.add(wallX(X, b, 0, -1, H)); w.add(plane(b - a, .95, tiled(MAT.wain, 1, 1), X, .475, m, -PI / 2)); w.add(plane(b - a, .5, tiled(MAT.wall, 1.7, .4), X, 2.35, m, -PI / 2));
+  if (IM.office) { const t = new THREE.Texture(IM.office); t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; w.add(plane(3.3, 1.86, new THREE.MeshBasicMaterial({ map: t, color: 0xd8cfc0 }), X + .48, 1.6, m, -PI / 2)) }
+  for (const [z, ry] of [[a, 0], [b, PI]]) w.add(plane(.5, 1.2, cm(0x3a3022), X + .25, 1.55, z, ry)); w.add(plane(.5, b - a, cm(0x2a231a), X + .25, 2.1, m, 0, PI / 2)); w.add(plane(.5, b - a, cm(0x4a3420), X + .25, .97, m, 0, -PI / 2));
+  w.add(plane(b - a, 1.15, new THREE.MeshStandardMaterial({ color: 0xbfd0d8, transparent: true, opacity: .1, roughness: .08, metalness: .2, depthWrite: false }), X - .004, 1.525, m, -PI / 2));
+  for (const y of [.95, 2.1]) w.add(box(.09, .06, b - a + .1, MAT.frame, X - .02, y, m)); for (const z of [a, m, b]) w.add(box(.07, 1.15, .05, MAT.frame, X - .015, 1.525, z)); w.add(box(.36, .04, b - a + .1, MAT.wood, X - .17, .97, m)); w.add(box(.3, .03, b - a, MAT.frame, X - .15, .935, m));
+  /* 窓口に置いた名簿と呼び鈴 */
+  w.add(plane(.3, .22, dm(textTex(300, 220, (g, p, h) => { g.fillStyle = '#e9e2cc'; g.fillRect(0, 0, p, h); g.fillStyle = '#5b2a20'; g.fillRect(0, 0, p, 34); g.strokeStyle = '#9b927c'; for (let i = 1; i < 7; i++) { g.beginPath(); g.moveTo(14, 34 + i * 26); g.lineTo(p - 14, 34 + i * 26); g.stroke() } })), X - .2, .993, -4.15, 0, -PI / 2)); { const bl = new THREE.Mesh(new THREE.SphereGeometry(.045, 16, 8, 0, 7, 0, 1.6), MAT.metal); bl.position.set(X - .2, .992, -3.8); w.add(bl) }
+  const sign = (t, x, y, z, ry, W0 = .7, bg = '#e9e3d0', fg = '#1d1a16') => w.add(plane(W0, .2, dm(textTex(420, 120, (g, p, q) => { g.fillStyle = bg; g.fillRect(0, 0, p, q); g.strokeStyle = fg; g.lineWidth = 4; g.strokeRect(6, 6, p - 12, q - 12); g.fillStyle = fg; g.textAlign = 'center'; g.textBaseline = 'middle'; let f = 62; do g.font = `800 ${f}px ${MINCHO}`; while (g.measureText(t).width > p - 40 && --f > 20); g.fillText(t, p / 2, q / 2 + 4) })), x, y, z, ry));
+  sign('当番室', X - .012, 2.3, m, -PI / 2); sign('二階　居室', LB.s1 + .62, 2.05, Z + .012, 0, .78, '#1d4a35', '#f3efe0');
+  const d = makeDoor(0, 1, 0, { plate: '寮長', name: '' }); d.g.position.set(X, 0, -6.45); w.add(d.g); const d2 = makeDoor(0, -1, 0, { plate: '洗濯', name: '' }); d2.g.position.set(-X, 0, -5.6); w.add(d2.g);
+  const n = wallNote('門限', '二十二時　厳守'); n.position.set(1.0, 1.55, Z + .01); w.add(n); const n2 = wallNote('火の用心', '見回り　毎時'); n2.position.set(-X + .01, 1.55, -4.35); n2.rotation.y = PI / 2; w.add(n2);
+  const ck = clockTex(); drawClock(ck, 10, 55); const cb = new THREE.Mesh(new THREE.CylinderGeometry(.2, .2, .05, 32), MAT.dark); cb.rotation.x = PI / 2; cb.position.set(2.2, 2.05, Z + .024); w.add(cb); w.add(plane(.37, .37, dm(ck, { transparent: true, emissive: 0x222222, emissiveMap: ck }), 2.2, 2.05, Z + .052));
+  const bd = makeBoard(-1.9, {}); bd.g.position.x = -X; w.add(bd.g);
+  /* 石油ストーブ */
+  { const s = new THREE.Group(); s.position.set(-2.75, 0, -3.3); const cy = (r0, r1, h, mt, y) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(r0, r1, h, 24), mt); c.position.y = y; s.add(c); return c };
+    cy(.25, .27, .05, MAT.dark, .03); cy(.21, .22, .22, MAT.binGray, .17); cy(.12, .12, .24, new THREE.MeshBasicMaterial({ color: 0xff7a2a }), .4); for (let i = 0; i < 12; i++) { const q = i / 12 * 6.283; s.add(box(.008, .27, .008, MAT.metal, Math.cos(q) * .16, .41, Math.sin(q) * .16)) }
+    cy(.2, .17, .03, MAT.metal, .55); cy(.13, .15, .17, MAT.metal, .65); cy(.05, .13, .05, MAT.metal, .755); cy(.018, .018, .03, MAT.dark, .79); const sp = cy(.013, .02, .13, MAT.metal, .69); sp.position.x = .17; sp.rotation.z = -.9;
+    const hl = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX.halo, color: 0xff7a30, blending: THREE.AdditiveBlending, depthWrite: false, opacity: .4 })); hl.scale.set(1, .8, 1); hl.position.y = .42; s.add(hl); const l = W.fire = new VLight(0xff8a3c, 1.6, 4, 1.6); l.position.set(.35, .5, .1); s.add(l); s.add(shadowBlob(0, 0, .8, .8, .5)); w.add(s) }
+  /* 下駄箱（玄関に向かって左） */
+  w.add(box(.44, 1.15, 2.7, MAT.wood, X - .22, .575, -1.7)); for (let r = 0; r < 3; r++) for (let i = 0; i < 7; i++) { const z = -2.82 + i * .37, y = .22 + r * .36; w.add(plane(.32, .3, MAT.black, X - .444, y, z, -PI / 2)); if ((i * 5 + r * 3) % 4) for (const o of [-.06, .06]) w.add(box(.05, .05, .09, (i + r) % 3 ? MAT.slip : MAT.dark, X - .44, y - .12, z + o)) }
+  /* 傘立て */
+  { const c = new THREE.Mesh(new THREE.CylinderGeometry(.15, .13, .5, 16, 1, true), MAT.binGray); c.position.set(-2.95, .25, -.45); w.add(c); for (const [x, t, mt] of [[-.05, .1, MAT.dark], [.05, -.12, MAT.binBlue], [0, .04, MAT.red]]) { const u = new THREE.Mesh(new THREE.CylinderGeometry(.028, .012, .8, 8), mt); u.position.set(-2.95 + x, .5, -.45); u.rotation.z = t; w.add(u) } }
+  /* 玄関：欄間つきの引き戸と、外の雪 */
+  const snow = ctex(768, 512, (g, p, q) => { const l = g.createLinearGradient(0, 0, 0, q); l.addColorStop(0, '#070b14'); l.addColorStop(.6, '#182233'); l.addColorStop(.64, '#4d5a70'); l.addColorStop(1, '#7d899e'); g.fillStyle = l; g.fillRect(0, 0, p, q); const o = g.createRadialGradient(p * .7, q * .3, 4, p * .7, q * .3, 170); o.addColorStop(0, 'rgba(255,214,150,.75)'); o.addColorStop(.12, 'rgba(255,200,130,.3)'); o.addColorStop(1, 'rgba(255,190,120,0)'); g.fillStyle = o; g.fillRect(0, 0, p, q); for (let i = 0; i < 340; i++) { g.fillStyle = `rgba(225,232,245,${rnd(.15, .8)})`; g.beginPath(); g.arc(rnd(0, p), rnd(0, q), rnd(.6, 2.4), 0, 7); g.fill() } });
+  const F = MAT.frameLight, DW = 1.7; w.add(wallZ(0, -X, -DW, -1, H)); w.add(wallZ(0, DW, X, -1, H)); w.add(plane(DW * 2, H, new THREE.MeshBasicMaterial({ map: snow, color: 0xc4ccd8 }), 0, H / 2, .06, PI));
+  w.add(plane(DW * 2, .8, new THREE.MeshLambertMaterial({ color: 0x9aa4ac, transparent: true, opacity: .82 }), 0, .55, -.012, PI)); for (const x of [-DW, -DW / 2, 0, DW / 2, DW]) w.add(box(.08, 2.55, .07, F, x, 1.28, -.03)); for (const [y, h] of [[.08, .16], [.97, .06], [1.98, .1], [2.56, .08]]) w.add(box(DW * 2, h, .07, F, 0, y, -.03)); for (const x of [-.09, .09]) w.add(box(.02, .18, .03, MAT.dark, x, 1.1, -.075));
+  /* すのこ */
+  for (let i = 0; i < 6; i++) w.add(box(3, .03, .11, MAT.wood, 0, .045, -.45 - i * .15)); for (const x of [-1.2, 0, 1.2]) w.add(box(.07, .03, .9, MAT.dark, x, .015, -.83));
+  /* 二階への階段：踊り場の窓まで */
+  const s0 = LB.s0, s1 = LB.s1, sw = s1 - s0, sc = (s0 + s1) / 2, R = ST.run, U = ST.rise, zt = Z - LB.n * R, ze = zt - 2, T = 4.6, top = LB.n * U;
+  for (let i = 0; i < LB.n; i++) { const z = Z - R * i, y = U * (i + 1); w.add(plane(sw, U, MAT.stR, sc, y - U / 2, z, 0)); w.add(plane(sw, R + .02, MAT.st, sc, y, z - R / 2, 0, -PI / 2)); w.add(box(sw - .16, .012, .035, MAT.slipY, sc, y + .003, z - .035)); w.add(box(sw, .026, .022, MAT.stR, sc, y - .012, z + .004)) }
+  w.add(plane(sw, 2, tiled(MAT.floor, sw / 1.2, 1.7), sc, top, zt - 1, 0, -PI / 2));
+  const Q = (p, u, v, mt) => { const q = quad(...p, mt, u, v); q.material.side = THREE.DoubleSide; w.add(q) }, len = Math.hypot(zt - Z, top), an = Math.atan2(top, Z - zt);
+  for (const [x, k] of [[s0, 1], [s1, -1]]) {
+    w.add(plane(Z - ze, T, tiled(MAT.wall, (Z - ze) / 1.3, T / 1.3), x, T / 2, (Z + ze) / 2, k * PI / 2)); const e = x + k * .006; Q([[e, -.05, Z], [e, top - .05, zt], [e, top + .9, zt], [e, .9, Z]], len / 2.3, 1, MAT.stG); Q([[e, top, zt], [e, top, ze], [e, top + .9, ze], [e, top + .9, zt]], .9, 1, MAT.stG);
+    const cp = box(.03, .035, len, MAT.frame, x + k * .015, top / 2 + .9, (Z + zt) / 2); cp.rotation.x = an; w.add(cp); w.add(box(.03, .035, zt - ze, MAT.frame, x + k * .015, top + .9, (zt + ze) / 2));
+    const rl = new THREE.Mesh(new THREE.CapsuleGeometry(.024, len, 6, 14), MAT.hand); rl.rotation.x = -(PI / 2 - an); rl.position.set(x + k * .085, top / 2 + .8, (Z + zt) / 2); w.add(rl); for (let i = 0; i < 4; i++) { const t = .08 + i * .28, p = new THREE.Mesh(new THREE.CylinderGeometry(.008, .008, .085, 8), MAT.metal); p.rotation.z = PI / 2; p.position.set(x + k * .042, top * t + .77, Z + (zt - Z) * t); w.add(p) }
+  }
+  w.add(plane(sw, T, tiled(MAT.wall, sw / 1.3, T / 1.3), sc, T / 2, ze, 0)); w.add(plane(sw, .9, tiled(MAT.stG, sw / 2.3, 1), sc, top + .45, ze + .006, 0)); w.add(plane(sw, Z - ze, tiled(MAT.ceil, 1.6, 4), sc, T, (Z + ze) / 2, 0, PI / 2)); for (const [z, ry] of [[Z + .003, 0], [Z - .003, PI]]) w.add(plane(sw, T - H + .32, tiled(MAT.wall, 1.4, 1.7), sc, (T + H - .32) / 2, z, ry));
+  { const wy = top + 1.65; w.add(plane(1.15, .95, new THREE.MeshBasicMaterial({ map: snow, color: 0xaab4c4 }), sc, wy, ze + .01, 0)); for (const y of [-.49, .49]) w.add(box(1.25, .05, .07, F, sc, wy + y, ze + .03)); for (const x of [-.6, 0, .6]) w.add(box(.045, 1, .07, F, sc + x, wy, ze + .03)) }
+  for (const x of [s0, s1]) w.add(box(.07, H - .3, .1, MAT.frame, x, (H - .3) / 2, Z + .01)); w.add(box(sw + .07, .07, .1, MAT.frame, sc, H - .32, Z + .01));
   /* 明かり */
   for (const [x, z] of [[0, -2.1], [.4, -5.6]]) { const li = makeLight(x, H - .03, z, true); w.add(li.g); W.lights.push(li) }
-  const lw = new VLight(0xffc684, 2.6, 5.5, 1.5); lw.position.set(X - .7, 1.5, (a + b) / 2); w.add(lw); const lu = new VLight(0xaebfda, 1.5, 6, 1.5); lu.position.set(sc, top + 2, zt - .3); w.add(lu);
+  const lw = new VLight(0xffc684, 2.2, 5, 1.5); lw.position.set(X - .7, 1.5, m); w.add(lw); const lu = new VLight(0x9fb4d6, 1.7, 6, 1.5); lu.position.set(sc, top + 1.7, ze + .8); w.add(lu); const ls = new VLight(0xdfe8f2, 1.1, 5, 1.6); ls.position.set(sc, 2.7, Z - .9); w.add(ls);
   /* 寮長 */
   const o = W.old = { x: 1.95, z: -4.9, y: 0, m: CAST.ok ? person('ryocho', .93) : null }; if (o.m) { o.m.position.set(o.x, 0, o.z); w.add(o.m); w.add(shadowBlob(o.x, o.z, .6, .5, .6)) } gatherLights()
 }
+/* 寮長のことば：[声の中の開始秒, 終わり, 字幕] */
+const RYT = [[.05, 1.05], [1.5, 3.95], [4.25, 4.4], [4.75, 8.7], [9.1, 9.4], [9.7, 10.2], [10.6, 11.6]];
+const RYO = [[0, 4.1, '寮長「おつかれさま。最近、膝が悪くてね」'], [4.1, 8.95, '寮長「わたしは二階へは上がれないから、<br>見回り、頼んだよ」'], [8.95, 11.8, '寮長「……今夜は、眠るんじゃないよ」']];
 function lobbyTick(dt) {
   const o = W.old, m = o.m, d = Math.hypot(P.x - o.x, P.z - o.z);
-  if (!o.said && (d < 3.3 || P.z < -4.4)) { o.said = 1; o.w = 0; const vo = VO.v16 ? playVoice('v16', { pan: spatial(o.x, o.z).pan * .5, wet: .15, vol: 1.25 }) : 0; tip('寮長「膝が悪くてね、<br>わたしは二階へは上がれないの。<br>……今夜は、眠るんじゃないよ」', Math.max(6, vo + .6)); o.len = Math.max(5, vo) }
-  if (o.said) { o.w += dt; if (o.w > o.len + .8 && !o.go) { o.go = 1; tip('左の階段から、二階へ。', 5) } }
-  if (m) { const want = clamp(Math.atan2(P.x - o.x, P.z - o.z), -1.7, 1.7); o.y += clamp(want * .75 - o.y, -dt * 1.3, dt * 1.3); m.rotation.y = o.y; m.updateMatrixWorld(true); m.tick(dt, { look: d < 6, jaw: o.said && o.w > .15 && o.w < o.len - .3 ? .03 + Math.abs(Math.sin(o.w * 8.3)) * .09 : 0 }) }
+  if (!o.said && (d < 3.3 || P.z < -4.4)) { o.said = 1; o.w = 0; o.i = 0; if (VO.v16) playVoice('v16', { pan: spatial(o.x, o.z).pan * .5, wet: .15, vol: 1.25 }) }
+  if (o.said) { o.w += dt; const q = RYO[o.i]; if (q && o.w >= q[0]) { tip(q[2], q[1] - q[0] + .3); o.i++ } if (o.w > 12.6 && !o.go) { o.go = 1; tip('左の階段から、二階へ。', 5) } }
+  if (W.fire) W.fire.intensity = 1.6 + Math.sin(performance.now() * .011) * .1 + Math.sin(performance.now() * .027) * .07;
+  if (m) { const want = clamp(Math.atan2(P.x - o.x, P.z - o.z), -1.7, 1.7); o.y += clamp(want * .75 - o.y, -dt * 1.3, dt * 1.3); m.rotation.y = o.y; m.updateMatrixWorld(true); m.tick(dt, { look: d < 6, jaw: o.said && RYT.some(q => o.w > q[0] && o.w < q[1]) ? .03 + Math.abs(Math.sin(o.w * 8.3)) * .09 : 0 }) }
   if (P.z < LB.z - 2.3) { G.state = 'trans'; fadeT = 1; for (let i = 0; i < 4; i++) setTimeout(() => AC && G.learn && SFX.step(.8 - i * .12, i % 2 * .2 - .1), i * 330); setTimeout(() => { if (!G.learn) return; newLoop(); G.first = true; fade = 1; fadeT = 0; awake() }, 1500) }
 }
 async function prologue() {
@@ -1679,8 +1705,8 @@ function toTitle() { if (G.learn) prologueStop(); titleScene(); G.state = 'title
 const dayOpen = () => G.clears > 0 || STORE.get('nk_best', 0) > 0;
 $('bStart').onclick = () => {
   initAudio(); titleMusic(false); loadCast(); show('story'); G.state = 'story'; storyRun('story', [
-    ['story1', ['雪の降る坂の上の学生寮、霜見坂寮。', '雪の夜。二階の廊下だけ、明かりがついている。']],
-    ['story2', ['夜間当番のアルバイト、本城さき。', '仕事は、一時間ごとの見回り。', '二十三時から、朝の六時まで。', '――今夜は、ひどく眠い。']]], prologue)
+    ['story1', ['雪の降る坂の上の学生寮、霜見坂寮。', '雪の夜。二階の廊下に、まだ明かりがついている。']],
+    ['story2', ['寮生の、本城さき。今夜は、夜間当番のアルバイト。', '仕事は、一時間ごとの見回り。', '二十三時から、朝の六時まで。', '――今夜は、ひどく眠い。']]], prologue)
 };
 function startRun(daily, endless) { G.learn = false; $('pSkip').style.display = 'none'; loadCast(); G.endless = !!endless; G.total = 0; G.letter = 0; G.missed = ''; show(null); $('hud').classList.add('show'); G.daily = daily || null; G.count = 0; G.loops = 0; G.first = true; G.fails = 0; G.deaths = 0; G.f0 = 0; G.lastCount = 0; G.time = 0; G.marks = ''; G.seen.clear(); fade = 1; newLoop(); awake(); if (!G.clears) ctlHint(); if (daily) tip(`今夜の二階　${daily.slice(5).replace('-', '/')}　全員、同じ廊下。`, 5); if (endless) tip('朝の来ない夜。間違えるまで、何時間でも。', 5) }
 const goSound = m => { SET.mute = m; try { if (navigator.audioSession) navigator.audioSession.type = m ? 'ambient' : 'playback' } catch (e) { } initAudio(); applySet(); startRun() };
