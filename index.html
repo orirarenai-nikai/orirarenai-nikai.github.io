@@ -94,12 +94,25 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
 #shr{background:rgba(0,0,0,.94);z-index:12;padding:calc(12px + env(safe-area-inset-top)) 16px calc(12px + env(safe-area-inset-bottom));gap:10px}#shrImg{max-width:min(92vw,560px);max-height:58vh;border-radius:6px;box-shadow:0 0 0 1px #333,0 10px 50px #000;-webkit-touch-callout:default;-webkit-user-select:auto;user-select:auto;pointer-events:auto}#shrImg:not([src]){display:none}#shrMsg{min-height:1.6em;font-size:13px;color:#c9b27a}#shr .bt{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}#shr .mbtn{min-width:0;margin:0;padding:12px 18px;font-size:15px;letter-spacing:.08em}#shrGo{background:#7a1d14;border-color:#b3392b}
 @media (max-height:520px){#shr{flex-direction:row;flex-wrap:wrap}#shrImg{max-height:84vh;max-width:46vw}#shr .side{max-width:46vw}}
 @media (max-width:480px){#title .foot{letter-spacing:.02em}}@media (max-height:480px){#title .foot .lnk{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:6px;z-index:2}#title .foot .lnk+br{display:none}}
+#tip{line-height:1.75;font-size:calc(clamp(13px,3vw,16px)*var(--sub,1))!important;color:#eee!important}#tip span{text-wrap:balance;display:inline-block;background:rgba(0,0,0,.6);padding:.35em .95em;border-radius:8px}
+#goal{position:fixed;left:50%;transform:translateX(-50%);top:calc(16px + env(safe-area-inset-top));z-index:5;pointer-events:none;font-size:calc(13px*var(--sub,1));color:#d9d2bd;background:rgba(0,0,0,.42);border-left:2px solid #b9964e;padding:.35em .9em;white-space:nowrap;opacity:0;transition:opacity .5s}#goal.on{opacity:1}#hud:not(.show)~#goal,body:not(:has(#hud.show)) #goal{opacity:0}
+#res{position:fixed;left:50%;top:36%;transform:translate(-50%,-50%);z-index:7;pointer-events:none;text-align:center;opacity:0;padding:20px 40px;background:radial-gradient(closest-side,rgba(0,0,0,.72),rgba(0,0,0,0));min-width:min(92vw,520px)}#res i{display:block;width:88px;height:88px;margin:0 auto 6px;border-radius:50%;border:4px double #c0392b;color:#d0473a;font:900 46px/80px "Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;transform:rotate(-9deg);text-shadow:none}#res b{display:block;font-size:clamp(28px,7vw,46px);letter-spacing:.12em;font-weight:600;color:#f4efe2;text-shadow:0 0 12px #000}#res small{display:block;margin-top:4px;font-size:clamp(13px,3.4vw,17px);color:#d9cda9;text-shadow:0 0 6px #000}#res.ng i{border-style:solid;border-width:3px;color:#fff;background:#7a1512}#res.ng b{color:#ff9d8c;font-size:clamp(24px,6vw,38px)}#res.ng small{color:#fff}
+#res.on{animation:rs 2.4s both}#res.ng.on{animation-duration:4.6s}#res.on i{animation:st .28s cubic-bezier(.2,1.6,.5,1) both}@keyframes rs{0%{opacity:0}8%,82%{opacity:1}100%{opacity:0}}@keyframes st{from{transform:rotate(-20deg) scale(2.1);opacity:0}to{transform:rotate(-9deg) scale(1);opacity:1}}
+@media (max-height:520px){#res{top:42%;padding:8px 30px}#res i{width:62px;height:62px;font-size:32px;line-height:54px}}
+.two{display:flex;gap:10px;justify-content:center;margin:0 0 8px}.two .mbtn{min-width:0;flex:1;margin:0;padding:11px 10px;letter-spacing:.12em;white-space:nowrap}.two .mbtn small{display:block;font-size:11px;letter-spacing:.06em;color:#a9a396;margin-top:3px}#bStart{border-color:#b9964e;background:rgba(58,40,12,.62);color:#fff}#title.again #bStart{border-color:#555;background:rgba(0,0,0,.6);color:#e3e3e3}#title.again #bQuick{border-color:#b9964e;background:rgba(58,40,12,.62);color:#fff}
+#bSkip.hot,#hud #pSkip.hot{border-color:#b9964e;color:#fff;background:rgba(58,40,12,.75);font-size:14px;padding:10px 18px}
+#lapL{display:flex;align-items:center;gap:12px;margin-top:12px;width:min(92%,520px);text-align:left;font-size:14.5px;color:#e8e0cc;border:1px solid #4a4230;border-radius:6px;padding:9px 14px;background:rgba(20,16,8,.7);cursor:pointer}#lapL input{width:24px;height:24px;flex:none;accent-color:#c9b27a}#lapL span{text-wrap:balance}#lapL small{display:block;font-size:12px;color:#a99f86}
+#noteBox{width:min(600px,98%);height:6px;background:#222;border-radius:3px;margin:0 auto 14px;overflow:hidden;flex:none}#noteBar{height:100%;background:#b9964e;width:0}#note li small{display:block;font-size:11px;color:#6d6552;margin-top:2px}#note li.no{color:#6a675f;position:relative;padding-left:40px;text-align:left}#note li.no i{position:absolute;left:12px;top:50%;width:18px;height:18px;margin-top:-9px;background:#4b463b}#note li.pl{grid-column:1/-1;border:0;border-bottom:1px solid #3a3020;border-radius:0;color:#c9b27a;text-align:left;font-size:15px;margin-top:10px;display:flex;justify-content:space-between;align-items:baseline}#note li.pl small{color:#a99f86;font-size:13px}#note li.pl.all{color:#f0dfae}
+.s-door{clip-path:polygon(18% 0,82% 0,82% 100%,18% 100%)}.s-ceil{clip-path:polygon(0 20%,100% 20%,82% 62%,18% 62%)}.s-floor{clip-path:polygon(26% 38%,74% 38%,100% 90%,0 90%)}.s-girl,.s-saki,.s-ryo{clip-path:polygon(38% 0,62% 0,70% 14%,64% 30%,84% 42%,92% 100%,8% 100%,16% 42%,36% 30%,30% 14%)}.s-ear{clip-path:polygon(0 34%,28% 34%,62% 6%,62% 94%,28% 66%,0 66%)}.s-clock,.s-card{border-radius:50%}.s-win,.s-photo,.s-board{clip-path:polygon(0 12%,100% 12%,100% 88%,0 88%)}.s-vend{clip-path:polygon(14% 0,86% 0,86% 100%,14% 100%)}.s-ext{clip-path:polygon(40% 0,60% 0,60% 20%,72% 30%,72% 100%,28% 100%,28% 30%,40% 20%)}.s-sign{clip-path:polygon(0 24%,100% 24%,100% 76%,0 76%)}.s-hall{clip-path:polygon(0 0,34% 34%,34% 66%,0 100%,100% 100%,66% 66%,66% 34%,100% 0)}
+body:has(.scr.show) #tip,body:has(.scr.show) #res{opacity:0!important;animation:none!important}@media (max-height:520px){#end{padding-bottom:3vh}#end #endStat{font-size:12px;line-height:1.5;margin-top:.2em}#endBtns{margin-top:6px;gap:8px}#endBtns .mbtn{padding:7px 14px;font-size:14px;letter-spacing:.06em;min-width:0}#endBtns .supn{margin:0}#lapL small{display:none!important}}
+.supn{margin:12px 0 4px;font-size:13.5px;color:#c9bd9c;flex-basis:100%;text-align:center}#set{overflow-y:auto;touch-action:pan-y;justify-content:safe center}#set label{flex:none}
+@media (max-height:660px) and (orientation:landscape){.two{margin:0}.two .mbtn{padding:7px 14px}#lapL{margin-top:6px;padding:4px 12px;font-size:13px}#lapL small{display:inline;margin-left:8px}#set label{padding:5px 0}#set h2{margin:0;font-size:18px}}
 </style>
 </head>
 <body>
 <canvas id="gl"></canvas>
 <canvas id="fx"></canvas>
-<div id="tip"></div>
+<div id="tip"></div><div id="goal"></div><div id="res"></div>
 <div id="hud"><div id="joy"><div id="knob"></div></div><button id="turn">振り<br>返る</button><button id="run">走る</button><button id="pSkip" style="display:none">スキップ ≫</button><button id="gear" aria-label="設定">≡</button><div id="ctl"></div><div id="stamBox"><div id="stam"></div></div></div>
 <div id="title" class="scr">
  <div class="shade"></div>
@@ -108,11 +121,11 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
   <h1>降りられない二階</h1>
   <div class="lead">曲がっても、曲がっても、同じ廊下。<br>七回見回るまで、朝は来ない。</div>
   <div id="best"></div>
-  <div class="main"><button class="mbtn" id="bStart">はじめる</button>
+  <div class="main"><div class="two"><button class="mbtn" id="bStart"><span>はじめから</span><small>物語あり</small></button><button class="mbtn" id="bQuick"><span>見回りから</span><small>すぐ本編へ</small></button></div>
   <div class="duo"><button class="mbtn day" id="bDaily"><span>今夜の二階</span><small></small></button><button class="mbtn day" id="bEndless"><span>終わらない夜</span><small></small></button></div></div>
   <div class="row"><button class="mbtn dim" id="bHow">遊び方</button><button class="mbtn dim" id="bNote">異変ノート</button><button class="mbtn dim" id="bSet">設定</button></div>
  </div>
- <div class="foot"><button class="sup lnk" style="display:none">ヨルマメにココアを1杯（制作者を応援する）</button><a class="lnk gd" href="https://orirarenai-nikai.github.io/guide.html" target="_blank" rel="noopener">攻略・実況OK</a><br>ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）</div>
+ <div class="foot"><button class="sup lnk" style="display:none">☕ OFUSEで応援する</button><a class="lnk gd" href="https://orirarenai-nikai.github.io/guide.html" target="_blank" rel="noopener">攻略・実況OK</a><br>ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）</div>
 </div>
 <div id="story" class="scr"><div class="txt" id="storyTxt"></div><button id="bSkip">スキップ ≫</button></div>
 <div id="memo" class="scr">
@@ -125,37 +138,41 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
    <li>正しく見回れたら、巡回カードに<b>判がひとつ</b>増える。間違えると、<b>二十三時</b>に戻る。</li>
    <li>七回見回って<b>朝の六時</b>になれば、下番してよい。</li>
    <li>間違えた者のカードは、<b>破られる</b>。</li>
-   <li>208号室の子とすれ違っても、<b>話しかけない</b>こと。</li>
+   <li>208号室の子は、<b>いつも廊下にいる</b>。すれ違っても、話しかけないこと。</li>
   </ol>
   <div class="sig">前の夜間当番より</div>
  </div>
+ <label id="lapL"><input type="checkbox" id="lap"><span>いつもの廊下を、先にひとまわりする<small>「ふつう」をおぼえる一周。七回には数えない</small></span></label>
  <div class="duo" style="margin-top:14px;width:min(92%,520px)"><button class="mbtn" id="bGo">🔊 音ありで始める</button><button class="mbtn dim" id="bGoMute">🔇 音なしで始める</button></div>
  <p id="sndNote">音ありだと、<b>聞いて気づく異変</b>も出ます。<br>音なしだと、見て分かる異変だけになります。</p>
 </div>
-<div id="note" class="scr"><h2>異変ノート</h2><div class="cnt" id="noteCnt"></div><div id="endings"></div><div id="letters"></div><div class="nh">見つけた異変</div><ul id="noteList"></ul><button class="mbtn" id="bNoteClose">もどる</button></div>
-<div id="over" class="scr"><div class="txt" id="overHead" style="font-size:22px;letter-spacing:.2em">見回り、失敗</div><div class="stat" id="overMsg"></div><button class="mbtn" id="bRetry" style="margin-top:24px">リトライ</button><button class="mbtn" id="bOverTitle" style="margin-top:12px">タイトルへ</button><button class="mbtn dim" id="bOverShare">結果をシェア</button><div class="olk"><button class="yt lnk">新しい異変と新作のおしらせ（YouTube）</button><button class="sup lnk" style="display:none">ヨルマメを応援する（ココア1杯）</button></div></div>
-<div id="end" class="scr"><button id="eSkip" style="display:none">スキップ ≫</button><div class="txt" id="endTxt"></div><div class="stat" id="endStat"></div><div id="endBtns"><button class="mbtn" id="bShare">結果をシェア</button><button class="mbtn sup" style="display:none">☕ ヨルマメにココアを1杯</button><button class="mbtn yt">新作のおしらせ（YouTube）</button><button class="mbtn" id="bEnd">タイトルへ</button></div></div>
+<div id="note" class="scr"><h2>異変ノート</h2><div class="cnt" id="noteCnt"></div><div id="endings"></div><div id="letters"></div><div class="nh">見つけた異変</div><div id="noteBox"><div id="noteBar"></div></div><ul id="noteList"></ul><p class="supn">気に入ったら応援してもらえると、次の異変とゲームになります。</p><button class="mbtn dim sup" style="display:none">☕ OFUSEで応援する</button><button class="mbtn" id="bNoteClose">もどる</button></div>
+<div id="over" class="scr"><div class="txt" id="overHead" style="font-size:22px;letter-spacing:.2em">見回り、失敗</div><div class="stat" id="overMsg"></div><button class="mbtn" id="bRetry" style="margin-top:24px">リトライ</button><button class="mbtn" id="bOverTitle" style="margin-top:12px">タイトルへ</button><button class="mbtn dim" id="bOverShare">結果をシェア</button><div class="olk"><button class="yt lnk">新しい異変と新作のおしらせ（YouTube）</button><button class="sup lnk" style="display:none">OFUSEで応援する</button></div></div>
+<div id="end" class="scr"><button id="eSkip" style="display:none">スキップ ≫</button><div class="txt" id="endTxt"></div><div class="stat" id="endStat"></div><div id="endBtns"><button class="mbtn" id="bShare">結果をシェア</button><button class="mbtn sup" style="display:none">☕ OFUSEで応援する</button><button class="mbtn yt">新作のおしらせ（YouTube）</button><button class="mbtn" id="bEnd">タイトルへ</button><p class="supn">気に入ったら応援してもらえると、次の異変とゲームになります。</p></div></div>
 <div id="how" class="scr"><h2>遊び方</h2><div class="hb">
  <p class="goal">いつもと<b>違うところ＝異変</b>を見つけて、<b>朝の六時</b>まで二階を見回る。</p>
  <div class="hc"><section><svg viewBox="0 0 200 96"><path d="M10 74H150V18" class="w"/><path d="M10 88H164V18" class="w"/><path d="M24 81H157V34" class="g"/><path d="M150 42l7-12 7 12z" class="gf"/><circle cx="24" cy="81" r="6" class="p"/></svg><h3>異変がない</h3><p>そのまま<b>奥の角を曲がる</b></p></section>
  <section><svg viewBox="0 0 200 96"><path d="M10 40H190M10 84H190" class="w"/><circle cx="150" cy="62" r="13" class="x"/><text x="150" y="68" class="q">？</text><path d="M118 72C92 86 66 82 44 64" class="r"/><path d="M50 58l-12 0 6 11z" class="rf"/><circle cx="122" cy="66" r="6" class="p"/></svg><h3>異変がある</h3><p>すぐに<b>引き返す</b></p></section></div>
- <ul><li><b>物語のはじめに歩く廊下が、「ふつう」の廊下</b>。よく見て覚える（この一周は、七回に数えない）。</li><li>正しければ、巡回カードに<b>判がひとつ</b>。一時間進む。</li><li>間違えると、カードは破られ、<b>二十三時</b>からやり直し（破れたカードは異変ではない）。</li><li>判が七つそろい、<b>朝の六時</b>になれば帰れる。</li><li>襲ってくる異変は<b>速い</b>。遠くで気づいて、すぐ走って引き返す。</li><li>音ありと音なしでは、出る異変が変わる。<b>音あり</b>だと、聞いて気づく異変も出る（「今夜の二階」は、どちらでも同じ）。</li><li>すれ違う208号室の子は、ふだんから廊下にいる。<b>様子が違えば異変</b>。</li><li><b>寮長は、一階の当番室にいる</b>。膝が悪く、二階へは上がれない。<b>二階で見かけたら異変</b>。</li></ul>
+ <ul><li><b>はじめの一周で歩く廊下が、「ふつう」の廊下</b>。よく見て覚える（この一周は、七回に数えない）。「見回りから」で始めても、先に一周できる。</li><li>正しければ、巡回カードに<b>判がひとつ</b>。一時間進む。</li><li>間違えると、カードは破られ、<b>二十三時</b>からやり直し（破れたカードは異変ではない）。</li><li>判が七つそろい、<b>朝の六時</b>になれば帰れる。</li><li>襲ってくる異変は<b>速い</b>。遠くで気づいて、すぐ走って引き返す。</li><li>音ありと音なしでは、出る異変が変わる。<b>音あり</b>だと、聞いて気づく異変も出る（「今夜の二階」は、どちらでも同じ）。</li><li>すれ違う208号室の子は、ふだんから廊下にいる。<b>様子が違えば異変</b>。</li><li><b>寮長は、一階の当番室にいる</b>。膝が悪く、二階へは上がれない。<b>二階で見かけたら異変</b>。</li></ul>
  <table><tr><th></th><th>スマホ・タブレット</th><th>パソコン</th></tr><tr><td>移動</td><td>左側をなぞる</td><td>W A S D</td></tr><tr><td>見回す</td><td>右側をなぞる</td><td>マウス・← →</td></tr><tr><td>走る</td><td>大きく倒す／「走る」</td><td>Shift</td></tr><tr><td>振り返る</td><td>「振り返る」</td><td>Q</td></tr><tr><td>設定</td><td>右上の ≡</td><td>P</td></tr></table>
  <p class="tipz"><b>今夜の二階</b>は、毎日0時に変わる日替わり。<b>一度クリアすると</b>入れるようになります。全員が同じ順番の異変に挑みます。<br><b>終わらない夜</b>は、一度でも間違えるまで続く耐久戦。これも、クリアすると入れます。<br>異変を集めると、異変ノートに<b>小夜の手紙</b>が届きます。<br>朝の迎え方は、ひとつではありません。<b>やり直した回数</b>と、<b>かかった時間</b>で、結末が変わります。<br>最速タイムと異変ノートは、この端末のブラウザに自動で残ります。</p></div><button class="mbtn" id="bHowClose">もどる</button></div>
-<div id="shr" class="scr"><img id="shrImg" alt="見回りの結果"><div class="side"><div id="shrMsg"></div><div class="bt"><button class="mbtn" id="shrGo">画像つきでシェア</button><button class="mbtn" id="shrX">Xに投稿</button><button class="mbtn" id="shrSave">画像を保存</button><button class="mbtn dim" id="shrClose">とじる</button></div></div></div>
+<div id="shr" class="scr"><img id="shrImg" alt="見回りの結果"><div class="side"><div id="shrMsg"></div><div class="bt"><button class="mbtn" id="shrGo">画像つきでシェア</button><button class="mbtn" id="shrX">Xに投稿</button><button class="mbtn" id="shrCp">文とリンクをコピー</button><button class="mbtn" id="shrSave">画像を保存</button><button class="mbtn dim" id="shrClose">とじる</button></div></div></div>
 <div id="set" class="scr"><h2>設定</h2>
  <label>見回す速さ<input type="range" id="sSens" min="0.4" max="2.4" step="0.1"></label>
  <label>音の大きさ<input type="range" id="sVol" min="0" max="1.4" step="0.1"></label>
+ <label>画面の明るさ<input type="range" id="sBri" min="0.7" max="1.8" step="0.1"></label>
+ <label>字幕の大きさ<input type="range" id="sSub" min="0.8" max="1.7" step="0.1"></label>
  <label>画面のゆれ<input type="range" id="sBob" min="0" max="1" step="0.1"></label>
  <label>大きく倒すと走る<input type="checkbox" id="sPush"></label>
  <label>移動を右側・ボタンを左側にする<input type="checkbox" id="sLeft"></label>
  <label>上下の見回しを逆にする<input type="checkbox" id="sInv"></label>
  <label>音なしで遊ぶ（音だけの異変は出ない）<input type="checkbox" id="sMute"></label>
+ <label>行き先の案内を出す<input type="checkbox" id="sHint"></label>
  <label>見落とした異変を教える<input type="checkbox" id="sTell"></label>
  <button class="mbtn dim" id="bFull" style="margin-top:16px">全画面 入／切</button><button class="mbtn" id="bResume" style="margin-top:8px">もどる</button><button class="mbtn dim" id="bQuit">タイトルへ</button></div>
 <a id="lang" href="en" style="position:fixed;left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));z-index:11;color:#cfcfcf;background:rgba(0,0,0,.55);border:1px solid #555;border-radius:18px;padding:8px 14px;font:14px sans-serif;text-decoration:none">English</a><script>(function(){var a=document.getElementById("lang"),t=document.getElementById("title");a.onclick=function(){try{localStorage.setItem("nk_lang",'"en"')}catch(e){}};new MutationObserver(function(){a.style.display=t.classList.contains("show")?"":"none"}).observe(t,{attributes:true,attributeFilter:["class"]});a.style.display="none"})()</script>
 <div id="load">読み込み中</div>
 <script>try{var m=/^#k=(.+)$/.exec(location.hash);if(m){history.replaceState(null,'',location.pathname);var k=JSON.parse(decodeURIComponent(m[1])),S=localStorage;if(!S.getItem('nk_best')&&!S.getItem('nk_found')){['nk_best','nk_clears','nk_true'].forEach(function(n){if(typeof k[n]==='number'&&isFinite(k[n])&&k[n]>0)S.setItem(n,JSON.stringify(k[n]))});if(Array.isArray(k.nk_found))S.setItem('nk_found',JSON.stringify(k.nk_found.filter(function(x){return typeof x==='string'&&/^[a-z0-9_]{1,24}$/.test(x)}).slice(0,200)))}}}catch(e){}addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')document.getElementById('load').innerHTML='ただいま混み合っています。<br>少し待ってから開き直してください。'},true);if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
-<script type="module" src="game.js?v=55e670b3"></script>
+<script type="module" src="game.js?v=d3abddbb"></script>
 </body>
 </html>
