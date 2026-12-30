@@ -1,4 +1,4 @@
-const VER={"i_c_ryo_b.webp": "f43f0eab", "i_c_ryo_bn.webp": "2a664288", "i_c_ryo_h.webp": "44824d19", "i_c_ryo_hn.webp": "d0f15ee8", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "7fa98582", "i_end10.webp": "156ee7bf", "i_end11.webp": "eb6715e6", "i_end12.webp": "d2f6c552", "i_end2.webp": "8c2f205e", "i_end3.webp": "ac87f8c5", "i_end4.webp": "e35a9a8f", "i_end5.webp": "eaa8ea82", "i_end6.webp": "2cd92842", "i_end7.webp": "670a59c5", "i_end8.webp": "78c3198e", "i_end9.webp": "bf78558f", "i_h_body.webp": "78ef0b7f", "i_h_bodyn.webp": "70e59231", "i_h_head.webp": "09ea7387", "i_h_head_m.webp": "b78d48ee", "i_h_head_s.webp": "820cc82f", "i_h_headn.webp": "4214b2b6", "i_h_lash.webp": "36bd54f5", "i_hand.webp": "90c36345", "i_m_desk.webp": "5328bd21", "i_m_land.webp": "560829e5", "i_m_ryo.webp": "f4bb6164", "i_m_sayo.webp": "7ade6d90", "i_m_spill.webp": "419748ed", "i_office.webp": "d174e6dc", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "8ee732a4", "i_story2.webp": "04213777", "i_story3.webp": "75d02bb3", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "d45b6aa2", "i_win_day.webp": "0d3ec58c", "i_win_face.webp": "c582f078", "i_win_night.webp": "317d16e3", "i_yard_night.webp": "8879b2f0", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "94a547ff", "s_v14.mp3": "63344a4e", "s_v15.mp3": "d8effdbe", "s_v16.mp3": "db3e4ae7", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "s_v19.mp3": "07b440dc", "s_v20.mp3": "f16f429b", "s_v21.mp3": "0854965e", "s_v22.mp3": "2bfcc66e", "s_v23.mp3": "efb34ad3", "s_v24.mp3": "14b0c667", "s_v25.mp3": "dcf3e6ad", "s_v26.mp3": "f71d9945", "s_v27.mp3": "7015a894", "s_v28.mp3": "b978b33a", "s_v29.mp3": "896ad518", "s_v30.mp3": "ec5bf45a", "s_v31.mp3": "f25ff421", "girl3d.bin": "37a1e2b1", "cast3d.bin": "ab90037a", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
+const VER={"i_c_ryo_b.webp": "f43f0eab", "i_c_ryo_bn.webp": "2a664288", "i_c_ryo_h.webp": "44824d19", "i_c_ryo_hn.webp": "d0f15ee8", "i_c_ryo_o.webp": "103f6cf8", "i_doll.webp": "5c240c66", "i_end1.webp": "7fa98582", "i_end10.webp": "156ee7bf", "i_end11.webp": "eb6715e6", "i_end12.webp": "d2f6c552", "i_end2.webp": "8c2f205e", "i_end3.webp": "ac87f8c5", "i_end4.webp": "e35a9a8f", "i_end5.webp": "eaa8ea82", "i_end6.webp": "2cd92842", "i_end7.webp": "670a59c5", "i_end8.webp": "78c3198e", "i_end9.webp": "bf78558f", "i_h_headn.webp": "4214b2b6", "i_hand.webp": "90c36345", "i_m_desk.webp": "5328bd21", "i_m_land.webp": "560829e5", "i_m_ryo.webp": "f4bb6164", "i_m_sayo.webp": "7ade6d90", "i_m_spill.webp": "419748ed", "i_n_eye_h.webp": "3354d65a", "i_n_eye_m.webp": "1cfc6aff", "i_n_eye_s.webp": "c224a404", "i_n_knit.webp": "fb476741", "i_n_knitn.webp": "c2efbf1b", "i_n_rib.webp": "09a588af", "i_n_ribn.webp": "42070f68", "i_n_skin_h.webp": "1479d705", "i_n_skin_m.webp": "76a0443e", "i_n_skin_s.webp": "bae83728", "i_n_strand.webp": "13f88055", "i_office.webp": "d174e6dc", "i_photo1.webp": "cf0e32e8", "i_photo_back.webp": "63c9ee48", "i_photo_dark.webp": "cc4e61ce", "i_photo_empty.webp": "a151b8de", "i_photo_gone.webp": "60aeaafd", "i_photo_two.webp": "965a7b04", "i_poster1.webp": "c6307aac", "i_poster1_x.webp": "db513974", "i_poster2.webp": "173b82bd", "i_poster2_x.webp": "b1026ad2", "i_poster3.webp": "dfd61e50", "i_poster3_x.webp": "5a3eff28", "i_story1.webp": "8ee732a4", "i_story2.webp": "04213777", "i_story3.webp": "75d02bb3", "i_story4.webp": "cf70117e", "i_tex_ceil.webp": "9bc883ca", "i_tex_door.webp": "63e64126", "i_tex_floor.webp": "49f8dc3f", "i_tex_wall.webp": "8f178596", "i_title.webp": "d45b6aa2", "i_win_day.webp": "0d3ec58c", "i_win_face.webp": "c582f078", "i_win_night.webp": "317d16e3", "i_yard_night.webp": "8879b2f0", "s_v02.mp3": "c561eb56", "s_v03.mp3": "e728a8b3", "s_v04.mp3": "d711ae6c", "s_v05.mp3": "a401f4b6", "s_v06.mp3": "127f0e1b", "s_v07.mp3": "26a40dc4", "s_v08.mp3": "755af0aa", "s_v09.mp3": "03a6f2a9", "s_v10.mp3": "9898d287", "s_v11.mp3": "7e6e3cc5", "s_v12.mp3": "b4599f89", "s_v13.mp3": "94a547ff", "s_v14.mp3": "63344a4e", "s_v15.mp3": "d8effdbe", "s_v16.mp3": "db3e4ae7", "s_v17.mp3": "a52351ec", "s_v18.mp3": "c33b0abe", "s_v19.mp3": "07b440dc", "s_v20.mp3": "f16f429b", "s_v21.mp3": "0854965e", "s_v22.mp3": "2bfcc66e", "s_v23.mp3": "efb34ad3", "s_v24.mp3": "14b0c667", "s_v25.mp3": "dcf3e6ad", "s_v26.mp3": "f71d9945", "s_v27.mp3": "7015a894", "s_v28.mp3": "b978b33a", "s_v29.mp3": "896ad518", "s_v30.mp3": "ec5bf45a", "s_v31.mp3": "f25ff421", "girl3d.bin": "c2a3e952", "cast3d.bin": "ab90037a", "people3d.bin": "da71def6", "three.module.min.js": "512c8b83", "LICENSE-rocketbox.md": "3adc53e2", "e_poster1.webp": "82667db3", "e_poster1_x.webp": "241f089b", "e_poster2.webp": "40895cc0", "e_poster2_x.webp": "c0239c41", "e_poster3.webp": "5e0c16e4", "e_poster3_x.webp": "64834120"};
 /* 降りられない二階 — 3D版 */
 const THREE = window.THREE_SRC
   ? await import(URL.createObjectURL(new Blob([window.THREE_SRC], { type: 'text/javascript' })))
@@ -16,7 +16,7 @@ const IM = {};
 const NEED = [];
 const PHV = ['photo_dark', 'photo_back', 'photo_gone', 'photo_two', 'photo_empty']; let PHP = null;
 const LATE = ['story1', 'story2', 'story3', 'story4', 'end1', 'end2', 'end3', 'end4', 'end5', 'end6', 'end7', 'end8', 'end9', 'end10', 'end11', 'end12', 'm_desk', 'm_spill', 'm_land', 'm_ryo', 'm_sayo', 'office'];
-const OPT = ['h_body', 'h_head', 'h_head_s', 'h_head_m', 'win_day', 'win_night', 'yard_night', 'h_bodyn', 'h_headn', 'h_lash', 'doll', 'photo1', 'hand', 'win_face', 'tex_wall', 'tex_floor', 'tex_ceil', 'tex_door', 'poster1', 'poster2', 'poster3', 'poster1_x', 'poster2_x', 'poster3_x', 'title'];
+const OPT = ['n_skin_h', 'n_skin_s', 'n_skin_m', 'n_eye_h', 'n_eye_s', 'n_eye_m', 'n_strand', 'n_knit', 'n_knitn', 'n_rib', 'n_ribn', 'win_day', 'win_night', 'yard_night', 'h_headn', 'doll', 'photo1', 'hand', 'win_face', 'tex_wall', 'tex_floor', 'tex_ceil', 'tex_door', 'poster1', 'poster2', 'poster3', 'poster1_x', 'poster2_x', 'poster3_x', 'title'];
 function loadImg(n) {
   return new Promise(r => {
     const src = IMGDATA ? IMGDATA[n] : ('i_' + n + '.webp?v=' + VER['i_' + n + '.webp']); if (!src) return r();
@@ -689,11 +689,51 @@ function doorList(L) {
   if (L < 30 && !right.some(r => r[0] === 208) && L >= 21) right.push([208, -20.6]);
   return [...left.map(a => [...a, -1]), ...right.map(a => [...a, 1])]
 }
+/* ---- 動かない部品を、同じ材質ごとに一つへまとめて描く。途中で動いた・隠れた・材質が変わった部品は、まとめから外して元どおり描く ---- */
+let BATCH = null;
+function batchWorld() {
+  BATCH = null; world.updateMatrixWorld(true); const inv = world.matrixWorld.clone().invert(), M4 = new THREE.Matrix4(), N3x = new THREE.Matrix3(), v = new THREE.Vector3(), by = new Map(), w0 = world;
+  (function walk(o, anc) { if (!o.visible || o instanceof Human) return; for (const c of o.children) walk(c, o === w0 ? anc : anc.concat(o)); if (!o.isMesh || o.isSkinnedMesh || o.isInstancedMesh || Array.isArray(o.material) || o.layers.mask !== 1 || o.renderOrder || o.userData.nb) return; const g = o.geometry, a = g.attributes, m = o.material; if (!g.index || !a.position || !a.normal || !a.uv || a.color || g.morphAttributes.position || a.position.count > 2600 || m.isShaderMaterial || (m.transparent && m !== MAT.ao) || g.drawRange.count !== Infinity) return; if (!by.has(m)) by.set(m, []); by.get(m).push([o, anc]) })(world, []);
+  const B = { w: world, items: [] };
+  for (const [m, l] of by) {
+    if (l.length < 3) continue; let nv = 0, ni = 0; for (const [o] of l) { nv += o.geometry.attributes.position.count; ni += o.geometry.index.count } if (nv > 65000) continue;
+    const P_ = new Float32Array(nv * 3), N_ = new Float32Array(nv * 3), U_ = new Float32Array(nv * 2), I_ = new Uint16Array(ni), g = new THREE.BufferGeometry(); let a = 0, b = 0; const idx = new THREE.BufferAttribute(I_, 1);
+    for (const [o, anc] of l) {
+      M4.multiplyMatrices(inv, o.matrixWorld); N3x.getNormalMatrix(M4); const G_ = o.geometry, p = G_.attributes.position, n = G_.attributes.normal, u = G_.attributes.uv, ix = G_.index, flip = M4.determinant() < 0;
+      for (let i = 0; i < p.count; i++) { v.fromBufferAttribute(p, i).applyMatrix4(M4); P_[(a + i) * 3] = v.x; P_[(a + i) * 3 + 1] = v.y; P_[(a + i) * 3 + 2] = v.z; v.fromBufferAttribute(n, i).applyMatrix3(N3x).normalize(); N_[(a + i) * 3] = v.x; N_[(a + i) * 3 + 1] = v.y; N_[(a + i) * 3 + 2] = v.z; U_[(a + i) * 2] = u.getX(i); U_[(a + i) * 2 + 1] = u.getY(i) }
+      for (let i = 0; i < ix.count; i += 3) { I_[b + i] = a + ix.getX(i); I_[b + i + 1] = a + ix.getX(i + (flip ? 2 : 1)); I_[b + i + 2] = a + ix.getX(i + (flip ? 1 : 2)) }
+      B.items.push({ o, m, g: G_, par: o.parent, anc, ap: anc.map(q => q.parent), e: Array.from(o.matrixWorld.elements), idx, b, n: ix.count, pv: p.version, uv: u.version }); o.layers.mask = 0; a += p.count; b += ix.count
+    }
+    g.setAttribute('position', new THREE.BufferAttribute(P_, 3)); g.setAttribute('normal', new THREE.BufferAttribute(N_, 3)); g.setAttribute('uv', new THREE.BufferAttribute(U_, 2)); g.setIndex(idx); const q = new THREE.Mesh(g, m); q.userData.batch = 1; q.matrixAutoUpdate = false; world.add(q)
+  }
+  BATCH = B
+}
+function batchCheck() {
+  const B = BATCH; if (!B || B.w !== world) return; let hit = false; const we = world.matrixWorld.elements; if (!B.we) B.we = Array.from(we);
+  for (const t of B.items) {
+    const o = t.o, e = o.matrixWorld.elements, f = t.e; let ok = o.visible && o.material === t.m && o.geometry === t.g && o.parent === t.par && o.renderOrder === 0 && t.g.attributes.position.version === t.pv && t.g.attributes.uv.version === t.uv;
+    if (ok) for (let i = 0; i < 15; i++) if (Math.abs(e[i] - f[i]) > 1e-5) { ok = false; break }
+    if (ok) for (let i = 0; i < t.anc.length; i++) if (!t.anc[i].visible || t.anc[i].parent !== t.ap[i]) { ok = false; break }
+    if (!ok) { hit = t.out = true; if (o.layers.mask === 0) o.layers.mask = 1; t.idx.array.fill(0, t.b, t.b + t.n); t.idx.needsUpdate = true }
+  }
+  if (hit) B.items = B.items.filter(t => !t.out)
+}
+/* 最初に人物が出たときに画面が止まらないよう、題名の画面のあいだに描画の準備をすませる */
+const WARM = []; let warmed = false;
+function warmUp() {
+  if (warmed || !world || !GIRL.mesh || G.state !== 'title') return; warmed = true;
+  try {
+    const sig = new Map(), add = m => { if (!m || m.isShaderMaterial) return; const k = [m.type, !!m.map, !!m.normalMap, !!m.bumpMap, !!m.emissiveMap, m.transparent, m.side, m.alphaTest > 0, m.vertexColors, m.fog, m.customProgramCacheKey()].join(); if (!sig.has(k)) { const c = m.clone(); c.onBeforeCompile = m.onBeforeCompile; c.customProgramCacheKey = m.customProgramCacheKey; sig.set(k, c) } };
+    world.traverse(o => o.material && [].concat(o.material).forEach(add)); const s = new THREE.Scene(); s.fog = scene.fog; s.background = scene.background; const g = new THREE.PlaneGeometry(.01, .01); for (const m of sig.values()) { const o = new THREE.Mesh(g, m); s.add(o); WARM.push(o) }
+    const h = person('girl'), k = person('girl_hollow'); s.add(h, k); WARM.push(h, k); (renderer.compileAsync ? renderer.compileAsync(s, camera, scene) : Promise.resolve(renderer.compile(s, camera, scene))).catch(() => { })
+  } catch (e) { }
+}
 function clearWorld() {
+  BATCH = null;
   if (world) {
     scene.remove(world); if (GIRL.mesh) world.remove(GIRL.mesh); if (GIRL.mesh2) world.remove(GIRL.mesh2);
     const keepT = new Set([...Object.values(TX), ...Object.values(GIRL.tex)]), keepM = new Set(Object.values(MAT));
-    world.traverse(o => { if (o.geometry && !o.userData.shared) o.geometry.dispose(); if (o instanceof Human) { o.skel.dispose(); if (o !== GIRL.mesh && o.mats) Object.values(o.mats).forEach(m => m.dispose()) } if (o.userData.shared) return; const m = o.material; if (m && !keepM.has(m)) { if (m.map && !keepT.has(m.map)) m.map.dispose(); m.dispose() } })
+    world.traverse(o => { if (o.geometry && !o.userData.shared) o.geometry.dispose(); if (o instanceof Human) { o.skel.dispose(); if (o !== GIRL.mesh) { if (o.mats) Object.values(o.mats).forEach(m => m.dispose()); n3off(o) } } if (o.userData.shared) return; const m = o.material; if (m && !keepM.has(m)) { if (m.map && !keepT.has(m.map)) m.map.dispose(); m.dispose() } })
   }
   /* 使い終わった怪異の画像を捨てる（iPadのメモリ節約） */
   for (const v in HU.tex) if (HU.tex[v] && HU.tex[v].body && v !== 'girl' && !(GIRL.mesh && GIRL.mesh.v === v)) { HU.tex[v].body.dispose(); HU.tex[v].head.dispose(); HU.tex[v].body.image.width = HU.tex[v].head.image.width = 0; delete HU.tex[v] }
@@ -813,11 +853,12 @@ function castTex(v) {
   if (!HU.tex.no) HU.tex.no = texFrom('c_ryo_o'); return HU.tex[v] = { body, head }
 }
 function castMats(v) {
+  if (!HU.tex.n) { const x = new THREE.Texture(IM.h_headn); x.flipY = false; x.needsUpdate = true; HU.tex.n = { h: x } }
   if (!HU.tex.rn) { const n = k => { const x = new THREE.Texture(IM[k]); x.flipY = false; x.needsUpdate = true; return x }; HU.tex.rn = { h: n('c_ryo_hn'), b: n('c_ryo_bn') } } const L = LOOKS[v], t = castTex(v), M = o => new THREE.MeshStandardMaterial({ metalness: 0, emissive: 0xffffff, ...o });
-  return { body: fx3(M({ side: THREE.DoubleSide, map: t.body, normalMap: HU.tex.rn.b, normalScale: new THREE.Vector2(.8, .8), roughness: .9, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ side: THREE.DoubleSide, map: t.head, normalMap: HU.tex.rn.h, roughness: .66, emissiveMap: t.head, emissiveIntensity: .06 }), 'skin'), lash: M({ map: HU.tex.no || null, alphaTest: .4, side: THREE.DoubleSide, roughness: .8, emissiveIntensity: 0 }), hair: new THREE.MeshBasicMaterial() }
+  return { body: fx3(M({ side: THREE.DoubleSide, map: t.body, normalMap: HU.tex.rn.b, normalScale: new THREE.Vector2(.8, .8), roughness: .9, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: skinMat({ map: t.head, normalMap: HU.tex.n.h, normalScale: new THREE.Vector2(.3, .3), side: THREE.DoubleSide }, L), lash: M({ map: HU.tex.no || null, alphaTest: .4, side: THREE.DoubleSide, roughness: .8, emissiveIntensity: 0 }), hair: new THREE.MeshBasicMaterial() }
 }
 async function loadHuman() {
-  let gz; if (window.HUMANDATA) { const s = atob(window.HUMANDATA); gz = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) gz[i] = s.charCodeAt(i) } else gz = new Uint8Array(await (await fetch('girl3d.bin?v=37a1e2b1')).arrayBuffer());
+  let gz; if (window.HUMANDATA) { const s = atob(window.HUMANDATA); gz = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) gz[i] = s.charCodeAt(i) } else gz = new Uint8Array(await (await fetch('girl3d.bin?v=c2a3e952')).arrayBuffer());
   const raw = gz[0] === 31 && gz[1] === 139 ? await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : gz.buffer;
   const ml = new DataView(raw).getUint32(0, true), M = JSON.parse(new TextDecoder().decode(new Uint8Array(raw, 4, ml))), o0 = 4 + ml + ((4 - (4 + ml) % 4) % 4);
   for (const k in M.parts) {
@@ -834,89 +875,17 @@ async function loadHuman() {
   for (const k in M.anim) { const a = M.anim[k]; HU.anim[k] = { n: a.n, d: a.d, r: a.r, q: new Int16Array(raw, o0 + a.q, a.n * M.body.length * 4) } }
   /* 1周で進む距離（足が滑らないように合わせる） */
   for (const k of ['walk', 'slow', 'run', 'hurt']) { const a = HU.anim[k]; a.len = a.r[a.n - 1][2] * a.n / (a.n - 1) }
-  loosen(HU.geo.body);
   HU.ok = true
 }
 /* 体に張りつく服を、ゆったりした上着に直す */
-function loosen(g) {
-  const p = g.attributes.position, n = g.attributes.normal, u = g.attributes.uv, sj = g.attributes.skinIndex, sw = g.attributes.skinWeight, arm = b => /Clavicle|UpperArm|Forearm|Hand|Finger/.test(HU.bones[b][0]);
-  const D = new Float32Array(p.count * 3), key0 = i => Math.round(p.getX(i) * 1500) + '_' + Math.round(p.getY(i) * 1500) + '_' + Math.round(p.getZ(i) * 1500), K0 = Array.from({ length: p.count }, (_, i) => key0(i)), AN = new Map(); for (let i = 0; i < p.count; i++) { const v = AN.get(K0[i]) || [0, 0, 0]; v[0] += n.getX(i); v[1] += n.getY(i); v[2] += n.getZ(i); AN.set(K0[i], v) } AN.forEach(v => { const l = Math.hypot(...v) || 1; v[0] /= l; v[1] /= l; v[2] /= l });
-  for (let i = 0; i < p.count; i++) {
-    const U = u.getX(i), V = u.getY(i), top = V > .235 && V < .522 || U > .33 && U < .67 && V < .235 || U > .345 && U < .655 && V >= .522 && V < .79, leg = !top && V > .53 && (U < .32 || U > .68);
-    let x = p.getX(i), y = p.getY(i), z = p.getZ(i), wa = 0; for (let k = 0; k < 4; k++) if (arm(sj.getComponent(i, k))) wa += sw.getComponent(i, k);
-    if (top) {
-      const e = lerp(.005, .013, wa); const A = AN.get(K0[i]); x += A[0] * e; y += A[1] * e * .4; z += A[2] * e;
-      if (wa < .5 && y > .82 && y < 1.36) { /* 胴：くびれと胸をならして、すとんと落とす */
-        const k = (1 - wa * 2) * smooth(1.36, 1.26, y), cz = -.012, a = Math.atan2(x, z - cz), r = Math.hypot(x, z - cz), rx = lerp(.178, .163, smooth(.86, 1.3, y)), rz = lerp(.134, .124, smooth(.86, 1.3, y)), fold = 1 + Math.sin(a * 7 + y * 9) * .012 * smooth(1.25, .95, y), R = fold / Math.hypot(Math.sin(a) / rx, Math.cos(a) / rz), q = lerp(r, r > R ? lerp(r, R, .85) : R, k); x = Math.sin(a) * q; z = cz + Math.cos(a) * q
-      }
-    } else if (leg && y < .8) { const e = .007 * smooth(.1, .4, y) + .004; const A = AN.get(K0[i]); x += A[0] * e; z += A[2] * e }
-    D[i * 3] = x - p.getX(i); D[i * 3 + 1] = y - p.getY(i); D[i * 3 + 2] = z - p.getZ(i)
-  }
-  { /* 首まわりは頭側の形につながるので動かさない */ const hp = HU.geo.head.attributes.position, near = []; for (let i = 0; i < hp.count; i++) if (hp.getY(i) < 1.5) near.push([hp.getX(i), hp.getY(i), hp.getZ(i)]); for (let i = 0; i < p.count; i++) { const y = p.getY(i); if (y < 1.2) continue; let m = 1; for (const q of near) { const d = Math.hypot(q[0] - p.getX(i), q[1] - y, q[2] - p.getZ(i)); if (d < m) m = d } const k = smooth(.002, .05, m); D[i * 3] *= k; D[i * 3 + 1] *= k; D[i * 3 + 2] *= k } }
-  const AV = new Map(); for (let i = 0; i < p.count; i++) { const v = AV.get(K0[i]) || [0, 0, 0, 0]; for (let c = 0; c < 3; c++) v[c] += D[i * 3 + c]; v[3]++; AV.set(K0[i], v) } for (let i = 0; i < p.count; i++) { const v = AV.get(K0[i]); p.setXYZ(i, p.getX(i) + v[0] / v[3], p.getY(i) + v[1] / v[3], p.getZ(i) + v[2] / v[3]) }
-  /* 縫い目で割れないよう、同じ位置の頂点どうしで法線をそろえる */
-  const o = n.array.slice(); g.computeVertexNormals(); const m = new Map(), N = g.attributes.normal; const key = i => Math.round(p.getX(i) * 2500) + '_' + Math.round(p.getY(i) * 2500) + '_' + Math.round(p.getZ(i) * 2500);
-  for (let i = 0; i < p.count; i++) { const k = key(i), v = m.get(k) || [0, 0, 0]; v[0] += N.getX(i); v[1] += N.getY(i); v[2] += N.getZ(i); m.set(k, v) }
-  for (let i = 0; i < p.count; i++) { const v = m.get(key(i)); let x = v[0], y = v[1], z = v[2]; const l = Math.hypot(x, y, z) || 1; if (x * o[i * 3] + y * o[i * 3 + 1] + z * o[i * 3 + 2] < 0) { N.setXYZ(i, o[i * 3], o[i * 3 + 1], o[i * 3 + 2]) } else N.setXYZ(i, x / l, y / l, z / l) }
-}
 const smooth = (a, b, x) => { const k = clamp((x - a) / (b - a), 0, 1); return k * k * (3 - 2 * k) };
 /* 肌・髪・布の質感 */
 const SKINFX = { skin: `float dotNL = saturate( ( dot( geometryNormal, directLight.direction ) + .3 ) / 1.3 );
 	vec3 irradiance = dotNL * directLight.color * mix( vec3( 1.0, .62, .5 ), vec3( 1.0 ), smoothstep( .05, .55, dotNL ) );`, cloth: `float dotNL = saturate( ( dot( geometryNormal, directLight.direction ) + .18 ) / 1.18 );
 	vec3 irradiance = dotNL * directLight.color;`, hair: `float dotNL = saturate( ( dot( geometryNormal, directLight.direction ) + .2 ) / 1.2 );
 	vec3 irradiance = dotNL * directLight.color; { vec3 hT = normalize( ( viewMatrix * vec4( 0.0, 1.0, 0.0, 0.0 ) ).xyz - geometryNormal * dot( geometryNormal, ( viewMatrix * vec4( 0.0, 1.0, 0.0, 0.0 ) ).xyz ) + geometryNormal * ( dot( material.diffuseColor, vec3( 3.0 ) ) - .12 ) ); float hs = dot( hT, normalize( directLight.direction + geometryViewDir ) ); hs = sqrt( max( 0.0, 1.0 - hs * hs ) ); reflectedLight.directSpecular += min( directLight.color, vec3( 6.0 ) ) * saturate( dotNL + .15 ) * ( pow( hs, 80.0 ) * .016 + pow( hs, 18.0 ) * .0035 ); }` };
-function fx3(m, kind) { m.onBeforeCompile = sh => { if (kind === 'hair') sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\n\tnormal *= faceDirection;'); sh.fragmentShader = sh.fragmentShader.replace('#include <lights_physical_pars_fragment>', THREE.ShaderChunk.lights_physical_pars_fragment.replace(/float dotNL = saturate\( dot\( geometryNormal, directLight\.direction \) \);\s*vec3 irradiance = dotNL \* directLight\.color;/, SKINFX[kind] + '\n\tvec3 irrS = saturate( dot( geometryNormal, directLight.direction ) ) * directLight.color;').replace(/directSpecular \+= irradiance \*/g, kind === 'hair' ? 'directSpecular += irrS * .22 *' : kind === 'skin' ? 'directSpecular += irrS * ( .06 + .94 * smoothstep( .012, .07, dot( material.diffuseColor, vec3( .3333 ) ) ) ) *' : 'directSpecular += irrS *')) }; m.customProgramCacheKey = () => 'fx' + kind; return m }
+function fx3(m, kind) { m.onBeforeCompile = sh => { if (kind === 'hair') sh.fragmentShader = sh.fragmentShader.replace('#include <normal_fragment_begin>', '#include <normal_fragment_begin>\n\tnormal *= faceDirection;'); sh.fragmentShader = sh.fragmentShader.replace('#include <lights_physical_pars_fragment>', THREE.ShaderChunk.lights_physical_pars_fragment.replace(/float dotNL = saturate\( dot\( geometryNormal, directLight\.direction \) \);\s*vec3 irradiance = dotNL \* directLight\.color;/, SKINFX[kind] + '\n\tvec3 irrS = saturate( dot( geometryNormal, directLight.direction ) ) * directLight.color;').replace(/directSpecular \+= irradiance \*/g, kind === 'hair' ? 'directSpecular += irrS * .22 *' : kind === 'skin' ? 'directSpecular += irrS * .4 * ( .06 + .94 * smoothstep( .012, .07, dot( material.diffuseColor, vec3( .3333 ) ) ) ) *' : 'directSpecular += irrS *')) }; m.customProgramCacheKey = () => 'fx' + kind; return m }
 /* ---- 髪：頭から垂れる束を並べる ---- */
-function hairTex() {
-  if (HU.tex.hair) return HU.tex.hair;
-  const t = ctex(256, 512, (g, w, h) => {
-    g.fillStyle = 'rgba(26,21,19,.012)'; g.fillRect(0, 0, w, h);
-    for (let i = 0; i < 520; i++) { const x = rnd(4, w - 4), l = h * rnd(.72, 1), v = (rnd(0, 1) < .18 ? rnd(58, 84) : rnd(24, 52)) | 0; g.strokeStyle = `rgb(${v + 7},${v + 2},${v})`; g.lineWidth = rnd(.7, 2.2); g.beginPath(); g.moveTo(x, 0); g.bezierCurveTo(x + rnd(-6, 6), l * .35, x + rnd(-9, 9), l * .7, clamp(x + rnd(-14, 14), 3, w - 3), l); g.stroke() }
-  }); t.anisotropy = 4; return HU.tex.hair = t
-}
-function hairGeo(style) { const bob = style === 'bob';
-  if (HU.hair[style]) return HU.hair[style];
-  const P_ = [], N_ = [], U_ = [], J_ = [], W_ = [], I_ = [], H_ = HU.bi['Head'], K_ = HU.bi['Neck'], S_ = HU.bi['Spine2'];
-  let seed = 7; const R = (a, b) => { seed = (seed * 16807) % 2147483647; return a + (b - a) * seed / 2147483647 };
-  const C = { x: 0, y: 1.628, z: -.052 }, rx = .088, ry = .119, rz = .118;
-  const sayo = style === 'normal' || style === 'curtain';
-  const strip = (phi, lay, endY, wd, front, tip = 0) => {
-    const n = 13, base = P_.length / 3, k = 1.02 + lay * .03 + R(-.006, .022), sp = Math.sin(phi), cp = Math.cos(phi), jx = R(-.012, .012), jz = R(-.008, .008), uo = R(0, .5), side = Math.sign(sp) || 1;
-    for (let i = 0; i <= n; i++) {
-      const s = i / n; let x, y, z, ce = 1, se = 0; const topArc = .42;
-      if (s < topArc) { const e = (1 - s / topArc) * Math.PI / 2 * .97; ce = Math.cos(e); se = Math.sin(e); x = sp * Math.cos(e) * rx * k; z = C.z + cp * Math.cos(e) * rz * k; y = C.y + Math.sin(e) * ry * k }
-      else {
-        const u = (s - topArc) / (1 - topArc); { const bl = bob ? 1 + .17 * Math.sin(u * 2.5) - .13 * smooth(.72, 1, u) : 1 + .1 * Math.sin(u * 2.2); x = sp * rx * k * bl; z = C.z + cp * rz * k * (bob && cp < 0 ? bl : 1) } y = lerp(C.y, endY, u);
-        if (style !== 'up') {
-          const d = clamp((1.5 - y) / .1, 0, 1); /* 肩から下は体の前か後ろへ逃がす */
-          if (front) { z = lerp(z, .1 + lay * .011, d); x = lerp(x, side * clamp(Math.abs(x) * (sayo ? 1.12 : 1), .045, sayo ? .142 : .1), d) } else { z = lerp(z, Math.min(z, -.142 - lay * .012), d); x *= 1 + d * .22 }
-          x += jx * u; z += jz * u
-        } else { x *= 1 - u * .35; z = C.z + (z - C.z) * (1 - u * .35); x += jx * u * 2; z += jz * u * 2 }
-      }
-      const tx = cp, tz = -sp, ww = wd * (s < .1 ? .35 + s * 6.5 : 1) * (tip ? 1 - Math.max(0, (s - .62) / .38) ** 1.5 * tip : 1 - Math.max(0, s - .75) * (sayo && !front ? 1.5 : sayo ? 2.4 : 1.3)) / 2;
-      for (const q of [-1, 1]) {
-        P_.push(x + tx * ww * q, y, z + tz * ww * q); { const a = sp * ce + tx * q * .3, b = se, c = cp * ce + tz * q * .3, nl = Math.hypot(a, b, c) || 1; N_.push(a / nl, b / nl, c / nl) }; U_.push(uo + (q > 0 ? .5 : 0), 1 - s);
-        const a = style === 'up' ? 1 : clamp((y - 1.42) / .12, 0, 1), b = clamp((y - 1.26) / .16, 0, 1); J_.push(H_, K_, S_, 0); W_.push(a, (1 - a) * b, (1 - a) * (1 - b), 0)
-      }
-      if (i < n) { const o = base + i * 2; I_.push(o, o + 1, o + 2, o + 1, o + 3, o + 2) }
-    }
-  };
-  if (style === 'up') for (let l = 0; l < 3; l++) for (let i = 0; i < 26; i++) strip(i / 26 * Math.PI * 2 + l * .1, l, R(1.98, 2.2), .05);
-  else {
-    for (let l = 0; l < 3; l++) for (let i = 0; i < 23; i++) { const f = .33 * Math.PI + i / 22 * 1.34 * Math.PI; const fr = bob ? i < 3 || i > 19 : i < 5 || i > 17; strip(f + R(-.05, .05), l, bob ? R(1.488, 1.506) : fr ? R(1.2, 1.3) : R(1.16, 1.25), fr ? bob ? .056 : .05 : .064, fr) }
-    if (style === 'curtain') for (let l = 0; l < 3; l++) for (let i = 0; i < 9; i++) strip((i / 8 - .5) * 2.2 + R(-.04, .04), l + .6, R(1.25, 1.36), .036, true);
-    else { /* 前髪：写真と同じ、すき間のある薄い前髪。まゆの下で不ぞろいに終わり、こめかみへ長くなる */
-      for (const q of [-1, 1]) for (let i = 0; i < 5; i++) strip(q * (.86 + i * .07), .4 + i * .1, bob ? R(1.505, 1.545) : R(1.42, 1.5), R(.012, .02), true, .9)
-    }
-    if (!bob) for (let i = 0; i < 26; i++) { const f = .3 * Math.PI + R(0, 1.4) * Math.PI; strip(f, 2.2 + R(0, .8), R(1.14, 1.34), R(.004, .009), false) }
-  }
-  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P_, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N_, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U_, 2)); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J_, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(W_, 4)); g.setIndex(I_); return HU.hair[style] = g
-}
-function skirtGeo() {
-  if (HU.skirt) return HU.skirt; const pts = [[.1, 1.0], [.128, .95], [.156, .89], [.18, .81], [.2, .68], [.222, .54], [.246, .4], [.25, .385], [.243, .386]].map(p => new THREE.Vector2(...p)), g = new THREE.LatheGeometry(pts, 96), p = g.attributes.position, J = [], Wt = [], P_ = HU.bi['Pelvis'], A = HU.bi['L Thigh'], B = HU.bi['R Thigh'];
-  for (let i = 0; i < p.count; i++) { const y = p.getY(i), t = clamp((1.0 - y) / .6, 0, 1), a = Math.atan2(p.getX(i), p.getZ(i)), k = 1 + (Math.abs(((a * 24 / 6.2832) % 1 + 1) % 1 - .5) * 2 - .5) * .085 * t; p.setXYZ(i, p.getX(i) * k * 1.12, y, p.getZ(i) * k * .92 - .012); const l = smooth(-.09, .09, p.getX(i)), w = t * .72; J.push(P_, A, B, 0); Wt.push(1 - w, w * l, w * (1 - l), 0) }
-  g.computeVertexNormals(); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(Wt, 4)); return HU.skirt = g
-}
 /* ---- 見た目の種類 ---- */
 const LOOKS = {
   ryocho: { rig: 'ryo', old: 1, smock: 1 }, ryobo_ghost: { rig: 'ryo', old: 1, smock: 1, tint: '#a9b0ae', eyes: 'white', look: 1 }, ryocho_rush: { rig: 'ryo', smock: 1, tint: '#a3abaa', eyes: 'black', jaw: .75, look: 1 }, ryocho_ceil: { rig: 'ryo', tint: '#a3abaa', eyes: 'white', jaw: .6, look: 1 },
@@ -930,131 +899,106 @@ const LOOKS = {
   girl_saki: { face: 's', hair: 'bob', top: '#5a6076', pants: '#474b58', look: 1 }, saki_back: { face: 's', hair: 'bob', top: '#5a6076', pants: '#474b58' }, saki_rush: { face: 's', hair: 'bob', top: '#5a6076', pants: '#474b58', eyes: 'black', jaw: .6, tint: '#b4bcbc', look: 1 }
 };
 function texFrom(name, paint) { const im = IM[name], c = document.createElement('canvas'); c.width = im.width; c.height = im.height; const g = c.getContext('2d'); g.drawImage(im, 0, 0); paint && paint(g, c.width, c.height); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 4; return t }
-function humanTex(v) {
-  if (HU.tex[v]) return HU.tex[v]; const L = LOOKS[v] || {};
-  const mul = (g, col, x, y, w, h, op = 'multiply') => { g.globalCompositeOperation = op; g.fillStyle = col; g.fillRect(x, y, w, h); g.globalCompositeOperation = 'source-over' };
-  const pale = (g, x, y, w, h, a) => { g.globalAlpha = a; mul(g, '#808080', x, y, w, h, 'saturation'); mul(g, '#8f9698', x, y, w, h, 'soft-light'); g.globalAlpha = 1 };
-  const body = texFrom('h_body', (g, w, h) => {
-    { /* 編み目と、裾・袖口のリブ */
-      const reg = [[0, h * .235, w, h * .287], [w * .335, 0, w * .33, h * .235], [w * .314, h * .522, w * .372, h * .298]]; for (const [x, y, a, b] of reg) { g.save(); g.beginPath(); g.rect(x, y, a, b); g.clip(); g.globalAlpha = .94; g.fillStyle = '#96999e'; g.fillRect(x, y, a, b); g.globalAlpha = 1; for (let q = 0; q < a * b / 90; q++) { const v = Math.random() < .5 ? 0 : 255; g.fillStyle = `rgba(${v},${v},${v},.05)`; g.fillRect(x + Math.random() * a, y + Math.random() * b, 2.4, 2.4) } g.restore() }
-    }
-    if (L.lift) mul(g, '#8d8d8d', 0, h * .52, w * .325, h * .48, 'screen'), mul(g, '#8d8d8d', w * .675, h * .52, w * .325, h * .48, 'screen'), mul(g, '#666', 0, h * .232, w, h * .293, 'screen'), mul(g, '#666', w * .33, 0, w * .34, h * .232, 'screen'), mul(g, '#666', w * .31, h * .525, w * .38, h * .32, 'screen');
-    if (L.top) mul(g, L.top, 0, h * .232, w, h * .293), mul(g, L.top, w * .33, 0, w * .34, h * .232), mul(g, L.top, w * .325, h * .525, w * .35, h * .32);
-    if (L.pants) mul(g, L.pants, 0, h * .525, w * .325, h * .475), mul(g, L.pants, w * .675, h * .525, w * .325, h * .475);
-    { /* すその下からのぞく腰まわりを、上着と同じ色に */ const c = L.pants ? .034 : .078; for (const x of [0, w * .675]) { g.fillStyle = '#8f9297'; g.fillRect(x, h * .52, w * .325, h * c); if (L.top) mul(g, L.top, x, h * .52, w * .325, h * c) } }
-    if (L.tint) pale(g, 0, 0, w * .24, h * .23, .75), pale(g, w * .76, 0, w * .24, h * .23, .75), mul(g, L.tint, 0, 0, w, h); if (L.wet) { mul(g, 'rgba(20,34,46,.45)', 0, 0, w, h) }
-  });
-  const fk = 'h_head_' + (L.face || ''), head = texFrom(IM[fk] ? fk : 'h_head', (g, w, h) => {
-    const X = x => x * w, Y = y => y * h, eye = [[.433, .283], [.567, .283]];
-    g.save();
-    { const col = L.bun ? '#5d5248' : L.top ? '#b9b2a2' : '#96999e', yy = x => .69 - Math.abs(x - .5) * .16; g.fillStyle = col; g.beginPath(); g.moveTo(0, Y(yy(0))); g.lineTo(X(.5), Y(yy(.5))); g.lineTo(w, Y(yy(1))); g.lineTo(w, Y(.6)); g.lineTo(X(1), Y(.84)); g.lineTo(X(.17), Y(.84)); g.lineTo(X(.17), Y(.615)); g.lineTo(0, Y(.615)); g.fill(); if (L.top && !L.bun) { /* 前は、白い襟だけを残して上着の色に */ g.save(); g.beginPath(); g.moveTo(X(.17), Y(yy(.17) + .012)); g.lineTo(X(.34), Y(yy(.34) + .03)); g.lineTo(X(.5), Y(yy(.5) + .07)); g.lineTo(X(.66), Y(yy(.66) + .03)); g.lineTo(X(.86), Y(yy(.86) + .012)); g.lineTo(X(.86), Y(.84)); g.lineTo(X(.17), Y(.84)); g.closePath(); g.fillStyle = '#a4a7ac'; g.fill(); g.globalCompositeOperation = 'multiply'; g.fillStyle = L.top; g.fill(); g.globalCompositeOperation = 'source-over'; g.strokeStyle = 'rgba(0,0,0,.35)'; g.lineWidth = X(.005); g.beginPath(); g.moveTo(X(.34), Y(yy(.34) + .03)); g.lineTo(X(.5), Y(yy(.5) + .07)); g.lineTo(X(.66), Y(yy(.66) + .03)); g.stroke(); g.restore() } if (L.top) for (const [q, r] of [[0, .165], [.86, 1]]) { /* 背中側は上着の色 */ g.save(); g.beginPath(); g.rect(X(q), Y(.6), X(r - q), Y(.12)); g.clip(); g.beginPath(); g.moveTo(X(q), Y(yy(q))); g.lineTo(X(r), Y(yy(r))); g.lineTo(X(r), Y(.72)); g.lineTo(X(q), Y(.72)); g.closePath(); g.fillStyle = '#a4a7ac'; g.fill(); g.globalCompositeOperation = 'multiply'; g.fillStyle = L.top; g.fill(); g.restore() } }
-    if (L.noface) { for (const [cx, cy, rx, ry] of [[.5, .285, .2, .07], [.5, .35, .1, .07], [.5, .41, .13, .05]]) for (let i = 16; i > 0; i--) { g.fillStyle = 'rgba(208,166,146,.22)'; g.beginPath(); g.ellipse(X(cx), Y(cy), X(rx) * i / 16, Y(ry) * i / 16, 0, 0, 7); g.fill() } }
-    if (!L.bun) { /* 若い肌：明るく、頬と唇にわずかな血色、黒目を大きく */
-      const soft = (x, y, rx, ry, c, a, op) => { g.save(); g.globalCompositeOperation = op; g.translate(X(x), Y(y)); g.scale(1, Y(ry) / X(rx)); const r = g.createRadialGradient(0, 0, 0, 0, 0, X(rx)); r.addColorStop(0, `rgba(${c},${a})`); r.addColorStop(.6, `rgba(${c},${a * .55})`); r.addColorStop(1, `rgba(${c},0)`); g.fillStyle = r; g.fillRect(-X(rx), -X(rx), X(rx) * 2, X(rx) * 2); g.restore() };
-      soft(.5, .37, .3, .17, '255,236,226', .5, 'soft-light'); soft(.5, .37, .32, .2, '120,104,98', .32, 'screen'); for (const q of [-1, 1]) { soft(.5 + q * .1, .345, .05, .035, '226,120,110', .2, 'multiply'); soft(.5 + q * .035, .355, .03, .05, '236,196,176', .1, 'lighten') } soft(.5, .405, .055, .022, '214,96,100', .3, 'multiply');
-      if (!L.eyes) { g.fillStyle = '#dcd8d2'; g.beginPath(); g.arc(X(.262), Y(.93), X(.034), 0, 7); g.fill(); const r = g.createRadialGradient(X(.262), Y(.93), 0, X(.262), Y(.93), X(.0225)); r.addColorStop(0, '#080504'); r.addColorStop(.42, '#0d0806'); r.addColorStop(.5, '#3a2114'); r.addColorStop(.85, '#2a170e'); r.addColorStop(1, '#100907'); g.fillStyle = r; g.beginPath(); g.arc(X(.262), Y(.93), X(.0225), 0, 7); g.fill(); g.fillStyle = 'rgba(255,255,255,.92)'; g.beginPath(); g.arc(X(.255), Y(.922), X(.0042), 0, 7); g.fill() }
-    }
-    /* 隈 */
-    if (L.tint && !L.noface) for (const [cx, cy] of eye) { const r = g.createRadialGradient(X(cx), Y(cy + .012), 2, X(cx), Y(cy + .012), X(.06)); r.addColorStop(0, 'rgba(40,14,24,.85)'); r.addColorStop(1, 'rgba(40,14,24,0)'); g.fillStyle = r; g.fillRect(X(cx - .07), Y(cy - .06), X(.14), Y(.14)) }
-    if (L.smile) { /* 線は描かない。目の下と口角に、うすい影だけ */ const sh = (x, y, rx, ry, a) => { g.save(); g.translate(X(x), Y(y)); g.scale(1, Y(ry) / X(rx)); const r = g.createRadialGradient(0, 0, 0, 0, 0, X(rx)); r.addColorStop(0, `rgba(58,22,24,${a})`); r.addColorStop(1, 'rgba(58,22,24,0)'); g.fillStyle = r; g.fillRect(-X(rx), -X(rx), X(rx) * 2, X(rx) * 2); g.restore() }; for (const q of [-1, 1]) { sh(.5 + q * .048, .403, .014, .012, .62); sh(.5 + q * .067, .312, .05, .016, .42) } }
-    if (L.eyes === 'black') { g.fillStyle = '#050304'; g.beginPath(); g.arc(X(.262), Y(.93), X(.075), 0, 7); g.fill(); for (const [cx, cy] of eye) { for (let i = 0; i < 9; i++) { const x = cx + (i - 4) * .005; g.strokeStyle = `rgba(8,3,4,${.75 - Math.abs(i - 4) * .12})`; g.lineWidth = X(.004); g.beginPath(); g.moveTo(X(x), Y(cy)); g.quadraticCurveTo(X(x + .004), Y(cy + .06), X(x + Math.sin(i * 7) * .008), Y(cy + .09 + (i % 3) * .035)); g.stroke() } } }
-    if (L.eyes === 'white') { g.fillStyle = '#cfcfc6'; g.beginPath(); g.arc(X(.262), Y(.93), X(.034), 0, 7); g.fill(); g.fillStyle = '#6b6f6a'; g.beginPath(); g.arc(X(.262), Y(.93), X(.004), 0, 7); g.fill() }
-    if (L.eyes === 'wide') { g.fillStyle = '#ddd8d0'; g.beginPath(); g.arc(X(.262), Y(.93), X(.026), 0, 7); g.fill(); g.fillStyle = '#0a0605'; g.beginPath(); g.arc(X(.262), Y(.93), X(.012), 0, 7); g.fill() }
-    if (L.tint) { pale(g, 0, 0, w, h * .85, .72); mul(g, L.tint, 0, 0, w, h * .85) } if (L.bun) { const d = g.getImageData(0, 0, w, h), p = d.data; for (let i = 0; i < p.length; i += 4) { const y = (i / 4 / w | 0) / h, x = (i / 4 % w) / w, l = (p[i] + p[i + 1] + p[i + 2]) / 3; if ((y < .23 || x < .36 || x > .64) && y < .6 && l < 74 || y > .84 && x > .37) { const v = Math.min(200, 78 + l * 1.7); p[i] = v; p[i + 1] = v * .98; p[i + 2] = v * .94 } } g.putImageData(d, 0, 0) }
-    if (L.wet) mul(g, 'rgba(30,60,80,.35)', 0, 0, w, h * .8); g.restore()
-  });
-  return HU.tex[v] = { body, head }
-}
-function humanMats(v) {
-  const L = LOOKS[v] || {}, S = THREE.SkinnedMesh; if (L.rig && CAST.ok) return castMats(v); if (L.black) { const b = new THREE.MeshBasicMaterial({ color: 0x010101 }); return { body: b, head: b, lash: b, hair: new THREE.MeshBasicMaterial({ color: 0, map: hairTex(), alphaTest: .4, side: THREE.DoubleSide }) } }
-  const t = humanTex(v); if (!HU.tex.n) { const n = k => { const x = new THREE.Texture(IM[k]); x.flipY = false; x.needsUpdate = true; return x }; HU.tex.n = { b: n('h_bodyn'), h: n('h_headn') }; const l = new THREE.Texture(IM.h_lash); l.flipY = false; l.colorSpace = THREE.SRGBColorSpace; l.needsUpdate = true; HU.tex.lash = l }
-  const M = o => new THREE.MeshStandardMaterial({ metalness: 0, ...o });
-  return { body: fx3(M({ side: THREE.DoubleSide, map: t.body, normalMap: HU.tex.n.b, normalScale: new THREE.Vector2(.42, .42), roughness: L.wet ? .35 : .85, emissive: 0xffffff, emissiveMap: t.body, emissiveIntensity: .06 }), 'cloth'), head: fx3(M({ side: THREE.DoubleSide, map: t.head, normalMap: HU.tex.n.h, roughness: L.wet ? .3 : .58, emissive: 0xffffff, emissiveMap: t.head, emissiveIntensity: .07 }), 'skin'), lash: M({ map: HU.tex.lash, alphaTest: .35, side: THREE.DoubleSide, roughness: .8 }), hair: fx3(M({ color: 0xc8beba, map: hairTex(), alphaTest: .42, alphaToCoverage: true, side: THREE.DoubleSide, roughness: L.wet ? .3 : .72 }), 'hair') }
-}
+/* 肌：テカりを抑え、廊下の暗さになじむ明るさ */
+function skinMat(o, L) { return fx3(new THREE.MeshStandardMaterial({ metalness: 0, color: 0xfbf3ec, roughness: L.wet ? .32 : .72, emissive: 0xffffff, emissiveMap: o.map, emissiveIntensity: .05, ...o }), 'skin') }
 /* ---- 首から胸の服：体と頭の継ぎ目をおおう、なめらかな面。座標で形を決めるので、絵の貼り合わせに左右されない ---- */
-const YOKE = { NT: 72, NS: 24, Z: [0.1068, 0.1118, 0.1125, 0.1131, 0.1137, 0.1146, 0.1155, 0.1166, 0.1179, 0.1191, 0.1204, 0.1216, 0.1226, 0.0907], R: 'HAvvCrAKdQpHCi8KLQpACmYKnArgCjALjAvvC1MMsAwLDVcNmg3WDRsOeA7xDm4PKgv5CrgKewpNCjUKMwpHCm0KowrnCjgLlAv3C1wMuQwSDVsNnA3XDRwOeQ7tDmYPTwsUC8wKjApeCkYKRgpbCoIKuQr+ClALrQsRDHUM0QwlDWoNpg3eDSMOfg7uDmEPgQs7C+kKpgp4CmIKYwp6CqMK3AoiC3YL1Qs7DJ8M+AxEDYINtg3rDS8Oig7/DnMPtAtkCwwLyAqbCocKiwqkCs8KCQtRC6cLCQxyDNkMLQ1sDaANyw36DT8Omw4YD5EP1wuHCzAL7grFCrQKuwrWCgMLPguIC98LRAyzDBwNaA2ZDcEN5Q0PDlEOrQ4rD6AP6QuiC1QLGQv0CucK8QoPCz0LeQvDCxoMgQzzDFsNnw3EDeINAA4jDmEOuw4yD5oP8gu5C3gLRwspCyELLgtOC30LuQsBDFYMuQwnDYkNxw3oDf8NGA41Dm0Owg4wD48P/AvRC58LeAtiC2ALcAuSC8IL/AtBDJAM6gxLDaMN3g3/DRMOJw5ADmsOqw4ND2oPCwztC8kLrguhC6QLuAvcCwwMRAyDDMoMGQ1qDbUN6w0LDh4OKQ44DkwObw6zDgIPHwwMDPcL6AvjC+wLBQwsDF0MkgzLDAkNSw2ODcwN+Q0RDhwOHg4eDhoOJA5EDm8OOgwxDCcMIwwoDDgMVwyEDLcM6AwZDU4Nhg2+DfMNFQ4gDhwOEA78DeQN1g3bDe0NXgxbDFoMXwxtDIUMqwzhDBsNRg1vDZwNzA38DSoORg5JDjgOHA7zDcgNpA2UDZgNhwyJDI4MmwyxDNEMAA0+DX0Npg3KDfMNHg5JDnMOjg6TDoQOZQ43DgQOzw2qDZ8NtQy5DMMM1gzzDBwNUQ2SDdMNAg4pDlIOew6jDssO6Q74DvsO8A7YDrQOgA5YDkYO5AzqDPgMEQ02DWgNow3mDScOXg6NDrkO4Q4IDzAPUw9vD4cPlw+fD5kPiA99D34PFA0cDS0NTA16DbUN+A0/DoQOwQ71DiIPTA9zD5wPxQ/uDxUQOBBVEGkQexCSEKkQQw1MDWENhg2+DQUOUQ6aDuEOHw9TD4MPrg/WDwAQMRBjEJEQuxDiEAQRJRFJEWkRbw15DZENvA3/DVIOog7oDisPZw+aD8kP9g8fEEsQgBC2EOQQDhE3EV4RhxGyEdYRlw2jDb0N6w0zDooO1w4ZD1kPkg/BD+4PGhBFEHIQpRDYEAcRMxFdEYYRshHgEQYSuw3IDeMNEA5TDqQO7Q4uD20PoA/LD/QPHhBKEHgQqBDXEAURMhFfEYwRuBHjEQYS2w3oDQMOLg5pDq4O8w41D28PnA/AD+UPDRA5EGcQlBC/EOgQERE8EWwRmBG1EckR9g0EDh8OSA58DrcO9w40D2cPiw+nD8cP7A8UED8QZRCGEKIQuxDWEPYQEhEQEQgRDA4cDjgOYA6ODr8O9Q4oD08PaA99D5YPsQ/OD+kP/A8DEAEQ+A/oD9EPtA+DD1gPHg4vDk0Ocg6WDrgO3w4DDxsPKA8zDz4PRQ9HD0UPOQ8bD+gOpg5WDvANhw0mDeEMKg4+DlwOdQ6FDpUOqg65Dr4OvQ65Dq4OmA58DlsOLg7qDYgNDQ2CDOoLWgvnCp4KMQ5DDlkOXQ5WDlQOUg5KDjkOJg4PDu0Nvw2NDVYNEA2tDCsMkAvqCkcKtAlICQUJMQ48DkAOLg4UDv0N5A3EDZ8NeQ1ODRoN3gyeDFsMBAyQC/8KXAq1CRoJlgg7CAcILQ4vDhwO9A3IDZ0Nbg07DQUNzQyTDFIMDAzDC3cLGAucCgoKbQnTCEkI2weWB3cHJg4hDvYNuA16DT0N/Ay6DHYMMAzpC54LUQsBC7AKTQrRCUUJtQgtCLcHXQcrBx4HFg4GDssNfA0vDeIMlAxFDPYLpgtVCwMLsApcCggKpAktCawIKwi0B1AHBgfiBt4GAg7jDZwNRA3qDJIMOAzfC4cLLwvYCoEKKgrUCX8JHQmtCDcIxAddBwYHyQawBrEG+A3FDXINEg2vDE0M6wuLCywLzwpzChkKwAlpCRMJtQhMCOAHeQcdB9IGoQaQBpIG/Q20DVIN6Qx/DBYMrgtIC+UKhAomCsoJcAkZCcQIaAgFCKIHRAfxBrAGigZ+BoAGAw6sDT0NzAxcDO0LgQsYC7IKTwrwCZMJOQniCI4INQjXB3kHIwfYBqAGggZ5BnsGAQ6kDTANugxHDNULZgv7CpMKMArPCXMJGAnCCG4IFwi8B2QHEgfNBp8GhgZ+BoAG/Q2hDSsNtQw/DM0LXQvxCokKJQrFCWgJDgm3CGQIDQi0B10HDgfMBqEGiwaEBoYGAQ6kDTANugxHDNULZgv7CpMKMArPCXMJGAnCCG4IFwi8B2QHEgfNBp8GhgZ+BoAGAw6sDT0NzAxcDO0LgQsYC7IKTwrwCZMJOQniCI4INQjXB3kHIwfYBqAGggZ5BnsG/Q20DVIN6Qx/DBYMrgtIC+UKhAomCsoJcAkZCcQIaAgFCKIHRAfxBrAGigZ+BoAG+A3FDXINEg2vDE0M6wuLCywLzwpzChkKwAlpCRMJtQhMCOAHeQcdB9IGoQaQBpIGAg7jDZwNRA3qDJIMOAzfC4cLLwvYCoEKKgrUCX8JHQmtCDcIxAddBwYHyQawBrEGFg4GDssNfA0vDeIMlAxFDPYLpgtVCwMLsApcCggKpAktCawIKwi0B1AHBgfiBt4GJg4hDvYNuA16DT0N/Ay6DHYMMAzpC54LUQsBC7AKTQrRCUUJtQgtCLcHXQcrBx4HLQ4vDhwO9A3IDZ0Nbg07DQUNzQyTDFIMDAzDC3cLGAucCgoKbQnTCEkI2weWB3cHMQ48DkAOLg4UDv0N5A3EDZ8NeQ1ODRoN3gyeDFsMBAyQC/8KXAq1CRoJlgg7CAcIMQ5DDlkOXQ5WDlQOUg5KDjkOJg4PDu0Nvw2NDVYNEA2tDCsMkAvqCkcKtAlICQUJKg4+DlwOdQ6FDpUOqg65Dr4OvQ65Dq4OmA58DlsOLg7qDYgNDQ2CDOoLWgvnCp4KHg4vDk0Ocg6WDrgO3w4DDxsPKA8zDz4PRQ9HD0UPOQ8bD+gOpg5WDvANhw0mDeEMDA4cDjgOYA6ODr8O9Q4oD08PaA99D5YPsQ/OD+kP/A8DEAEQ+A/oD9EPtA+DD1gP9g0EDh8OSA58DrcO9w40D2cPiw+nD8cP7A8UED8QZRCGEKIQuxDWEPYQEhEQEQgR2w3oDQMOLg5pDq4O8w41D28PnA/AD+UPDRA5EGcQlBC/EOgQERE8EWwRmBG1EckRuw3IDeMNEA5TDqQO7Q4uD20PoA/LD/QPHhBKEHgQqBDXEAURMhFfEYwRuBHjEQYSlw2jDb0N6w0zDooO1w4ZD1kPkg/BD+4PGhBFEHIQpRDYEAcRMxFdEYYRshHgEQYSbw15DZENvA3/DVIOog7oDisPZw+aD8kP9g8fEEsQgBC2EOQQDhE3EV4RhxGyEdYRQw1MDWENhg2+DQUOUQ6aDuEOHw9TD4MPrg/WDwAQMRBjEJEQuxDiEAQRJRFJEWkRFA0cDS0NTA16DbUN+A0/DoQOwQ71DiIPTA9zD5wPxQ/uDxUQOBBVEGkQexCSEKkQ5AzqDPgMEQ02DWgNow3mDScOXg6NDrkO4Q4IDzAPUw9vD4cPlw+fD5kPiA99D34PtQy5DMMM1gzzDBwNUQ2SDdMNAg4pDlIOew6jDssO6Q74DvsO8A7YDrQOgA5YDkYOhwyJDI4MmwyxDNEMAA0+DX0Npg3KDfMNHg5JDnMOjg6TDoQOZQ43DgQOzw2qDZ8NXgxbDFoMXwxtDIUMqwzhDBsNRg1vDZwNzA38DSoORg5JDjgOHA7zDcgNpA2UDZgNOgwxDCcMIwwoDDgMVwyEDLcM6AwZDU4Nhg2+DfMNFQ4gDhwOEA78DeQN1g3bDe0NHwwMDPcL6AvjC+wLBQwsDF0MkgzLDAkNSw2ODcwN+Q0RDhwOHg4eDhoOJA5EDm8OCwztC8kLrguhC6QLuAvcCwwMRAyDDMoMGQ1qDbUN6w0LDh4OKQ44DkwObw6zDgIP/AvRC58LeAtiC2ALcAuSC8IL/AtBDJAM6gxLDaMN3g3/DRMOJw5ADmsOqw4ND2oP8gu5C3gLRwspCyELLgtOC30LuQsBDFYMuQwnDYkNxw3oDf8NGA41Dm0Owg4wD48P6QuiC1QLGQv0CucK8QoPCz0LeQvDCxoMgQzzDFsNnw3EDeINAA4jDmEOuw4yD5oP1wuHCzAL7grFCrQKuwrWCgMLPguIC98LRAyzDBwNaA2ZDcEN5Q0PDlEOrQ4rD6APtAtkCwwLyAqbCocKiwqkCs8KCQtRC6cLCQxyDNkMLQ1sDaANyw36DT8Omw4YD5EPgQs7C+kKpgp4CmIKYwp6CqMK3AoiC3YL1Qs7DJ8M+AxEDYINtg3rDS8Oig7/DnMPTwsUC8wKjApeCkYKRgpbCoIKuQr+ClALrQsRDHUM0QwlDWoNpg3eDSMOfg7uDmEPKgv5CrgKewpNCjUKMwpHCm0KowrnCjgLlAv3C1wMuQwSDVsNnA3XDRwOeQ7tDmYP' };
-function yokeAt(t, s) { /* t=0 が正面。s=0 が首もと、1 がすそ側 */
-  const A = YOKE.A || (YOKE.A = new Uint16Array(Uint8Array.from(atob(YOKE.R), c => c.charCodeAt(0)).buffer)), n = YOKE.NT, m = YOKE.NS, D = Math.PI / 180;
-  t = ((t % 6.283185) + 6.283185) % 6.283185; const a = Math.abs(t > Math.PI ? t - 6.283185 : t) / D, b0 = a < 90 ? -30 : -12, ed = b0 + (33 - b0) * Math.exp(-(((a - 90) / 36) ** 4)), rg = 69 + 3 * Math.cos(a * D), e = (rg + (ed - rg) * s) * D;
-  const x = t / 6.283185 * n, i = Math.floor(x) % n, fx = x - Math.floor(x), y = clamp(s * (m - 1), 0, m - 1.001), j = y | 0, fy = y - j, q = (u, v) => A[(u % n) * m + v] / 20000, r = (q(i, j) * (1 - fx) + q(i + 1, j) * fx) * (1 - fy) + (q(i, j + 1) * (1 - fx) + q(i + 1, j + 1) * fx) * fy;
-  return new THREE.Vector3(Math.sin(t) * Math.cos(e) * r, 1.3 + Math.sin(e) * r, -.06 + Math.cos(t) * Math.cos(e) * r)
-}
-function yokeN(t, s) { const h = .012, u = yokeAt(t + h, s).sub(yokeAt(t - h, s)), v = yokeAt(t, Math.min(1, s + h * 2)).sub(yokeAt(t, Math.max(0, s - h * 2))); return v.cross(u).normalize() }
-function skinNear(P) { /* いちばん近い体の点と同じ動きにする */
-  const src = YOKE.src || (YOKE.src = ['body', 'head'].map(k => { const g = HU.geo[k], p = g.attributes.position, l = []; for (let i = 0; i < p.count; i++) { const y = p.getY(i); if (y > .84 && y < (k === 'head' ? 1.475 : 2) && Math.abs(p.getX(i)) < .3) l.push(i) } return { g, l } })), J = [], Wt = [];
-  for (let v = 0; v < P.length; v += 3) { const best = []; for (const { g, l } of src) { const a = g.attributes.position.array; for (const i of l) { const x = a[i * 3] - P[v], y = a[i * 3 + 1] - P[v + 1], z = a[i * 3 + 2] - P[v + 2], d = x * x + y * y + z * z; if (best.length < 5 || d < best[4][0]) { best.push([d, g, i]); best.sort((p, q) => p[0] - q[0]); if (best.length > 5) best.pop() } } }
-    const W0 = {}; for (const [d, g, i] of best) { const f = 1 / (d + 1e-4), si = g.attributes.skinIndex, sw = g.attributes.skinWeight; for (let k = 0; k < 4; k++) { const w = sw.getComponent(i, k); if (w > 0) { const b = si.getComponent(i, k); W0[b] = (W0[b] || 0) + w * f } } }
-    const e = Object.entries(W0).sort((a, b) => b[1] - a[1]).slice(0, 4), t = e.reduce((a, b) => a + b[1], 0); for (let k = 0; k < 4; k++) { J.push(e[k] ? +e[k][0] : 0); Wt.push(e[k] ? e[k][1] / t : 0) } }
-  return [J, Wt]
-}
 /* すその境目では、下の体と同じ向きの陰影にして線を消す */
-function blendN(g) { const b = HU.geo.body, bp = b.attributes.position, bn = b.attributes.normal, p = g.attributes.position, n = g.attributes.normal, u = g.attributes.uv; for (let i = 0; i < p.count; i++) { const f = smooth(.55, .92, u.getY(i) / 6); if (!f) continue; let x = 0, y = 0, z = 0; for (let j = 0; j < bp.count; j++) { const d = (bp.getX(j) - p.getX(i)) ** 2 + (bp.getY(j) - p.getY(i)) ** 2 + (bp.getZ(j) - p.getZ(i)) ** 2; if (d < .0016) { const w = 1 / (d + 6e-5); x += bn.getX(j) * w; y += bn.getY(j) * w; z += bn.getZ(j) * w } } const l = Math.hypot(x, y, z) || 1; n.setXYZ(i, lerp(n.getX(i), x / l, f), lerp(n.getY(i), y / l, f), lerp(n.getZ(i), z / l, f)) } }
-/* ---- 顔立ち：同じ骨組みのまま、目・鼻・あごの形を人ごとに少し変える ---- */
-const FACE = { s: { nose: .2, tip: .0035, ex: .07, ey: .2, jaw: .05, chin: .0055 }, h: { nose: .22, tip: .0025, ex: .06, ey: .14, jaw: .1, chin: .001 }, m: { nose: .12, tip: .002, ex: .03, ey: .08, jaw: .03, chin: .002 } };
-function faceGeo(src, key, f) { const K = 'fg_' + key + f; if (HU[K]) return HU[K]; const g = new THREE.BufferGeometry(); for (const k in src.attributes) g.setAttribute(k, src.attributes[k]); g.setIndex(src.index); const p = src.attributes.position.clone(), c = FACE[f] || FACE.h, bell = (d, r) => { const q = clamp(1 - d / r, 0, 1); return q * q * (3 - 2 * q) };
-  for (let i = 0; i < p.count; i++) { let x = p.getX(i), y = p.getY(i), z = p.getZ(i); if (y < 1.47) continue; const sg = Math.sign(x), X0 = x, Y0 = y;
-    if (z > .02) { const w = bell(Math.hypot(x / .9, (Y0 - 1.579) * 1.05), .034) * smooth(.036, .05, z); x -= x * c.nose * w; z -= c.tip * w; const e = bell(Math.hypot(Math.abs(X0) - .0303, Y0 - 1.6125), .03) * smooth(.012, .026, z); x += (Math.abs(X0) - .0303) * sg * c.ex * e; y += (Y0 - 1.6125) * c.ey * e }
-    const j = smooth(1.585, 1.525, Y0) * smooth(1.485, 1.505, Y0) * smooth(-.06, .0, z); x *= 1 - c.jaw * j; const h = smooth(1.54, 1.512, Y0) * smooth(1.488, 1.504, Y0) * smooth(.01, .035, z); y += c.chin * h; p.setXYZ(i, x, y, z) }
-  g.setAttribute('position', p); return HU[K] = g }
+/* ---- 顔：添付写真2枚から。形の差は、写真と立体の実測差だけ（上限2.1mm、顔幅の約3%）---- */
+/* 目：写真の目元をそのまま載せる面。0=ひらいた目 1=とじた目 */
 /* スカートの下は、ズボンではなく細い脚（黒いタイツ） */
-function slimGeo() { if (HU.slim) return HU.slim; const src = HU.geo.body, g = new THREE.BufferGeometry(); for (const k in src.attributes) g.setAttribute(k, src.attributes[k]); g.setIndex(src.index); const p = src.attributes.position.clone(), bin = {}, key = (x, y) => Math.sign(x) * (1 + Math.round(y * 25)); for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i); if (y > .7 || Math.abs(x) > .3) continue; const b = bin[key(x, y)] || (bin[key(x, y)] = [9, -9, 9, -9]); b[0] = Math.min(b[0], x); b[1] = Math.max(b[1], x); b[2] = Math.min(b[2], p.getZ(i)); b[3] = Math.max(b[3], p.getZ(i)) }
-  for (let i = 0; i < p.count; i++) { const x = p.getX(i), y = p.getY(i), z = p.getZ(i); if (y > .68 || y < .085 || Math.abs(x) > .3) continue; const b = bin[key(x, y)], cx = (b[0] + b[1]) / 2, cz = (b[2] + b[3]) / 2, r = lerp(.033, .05, smooth(.12, .32, y)), k = Math.min(1, r * 2 / Math.max(.02, b[1] - b[0])), kz = Math.min(1, r * 2.15 / Math.max(.02, b[3] - b[2])), w = smooth(.085, .115, y) * (1 - smooth(.5, .68, y)); p.setX(i, lerp(x, cx + (x - cx) * k, w)); p.setZ(i, lerp(z, cz + (z - cz) * kz, w)) }
-  g.setAttribute('position', p); return HU.slim = g }
-/* ---- 前髪：根もとは濃く、毛先は細くとがって透ける ---- */
-function fringeTex() { return HU.tex.fringe || (HU.tex.fringe = (() => { const t = ctex(1024, 512, (g, w, h) => { let sd = 11; const R = (a, b) => { sd = (sd * 16807) % 2147483647; return a + (b - a) * sd / 2147483647 }; const lock = (x, x2, len, wd, v, a) => { const n = 14, L = [], Q = []; for (let i = 0; i <= n; i++) { const k = i / n, cx = lerp(x, x2, k * k), ww = wd * (k < .5 ? 1 : 1 - ((k - .5) / .5) ** 1.35) + .15; L.push([cx - ww, k * len]); Q.unshift([cx + ww, k * len]) } const gr = g.createLinearGradient(0, 0, 0, len); gr.addColorStop(0, `rgba(${v + 6},${v + 2},${v},${a})`); gr.addColorStop(.72, `rgba(${v + 6},${v + 2},${v},${a})`); gr.addColorStop(1, `rgba(${v + 6},${v + 2},${v},${a * .35})`); g.fillStyle = gr; g.beginPath(); [...L, ...Q].forEach((p, i) => i ? g.lineTo(...p) : g.moveTo(...p)); g.fill() };
-    const cl = []; for (let x = -10; x < w + 20;) { const s = R(16, 40); cl.push([x, s, R(.7, .99)]); x += s }
-    for (const [x, s, l] of cl) { const c = x + s / 2 + R(-9, 9); for (let i = 0; i < 26; i++) { const o = R(-.62, .62) * s; lock(x + s / 2 + o, c + o * R(.12, .55), h * l * R(.84, 1), R(1.1, 2.9), R(0, 1) < .2 ? R(60, 88) | 0 : R(26, 54) | 0, R(.8, 1)) } }
-    for (let i = 0; i < 150; i++) { const x = R(0, w); lock(x, x + R(-26, 26), h * R(.7, 1), R(.5, .95), R(24, 60) | 0, .8) } }); t.anisotropy = 8; t.wrapS = THREE.RepeatWrapping; return t })()) }
-function fringeGeo(bob) { const K = 'fr' + (bob ? 1 : 0); if (HU[K]) return HU[K]; const P = [], N = [], U = [], A4 = [], J = [], W0 = [], I = [], H_ = HU.bi['Head'], C = { y: 1.628, z: -.052 }, rx = .088, ry = .119, rz = .118;
-  [.35, .8, 1.25].forEach((lay, l) => { const nu = 48, nv = 22, b = P.length / 3; for (let i = 0; i <= nu; i++) { const q = i / nu * 2 - 1, f = q * 1.02, a = Math.abs(f), k = 1.02 + lay * .03 + Math.sin(q * 23 + l * 2) * .0025, end = lerp(1.6175 + l * .003, bob ? 1.566 : 1.557, smooth(.62, 1, a)); for (let j = 0; j <= nv; j++) { const s = j / nv, sp = Math.sin(f), cp = Math.cos(f); let x, y, z, ce = 1, se = 0; if (s < .5) { const e = (1 - s / .5) * 1.5; ce = Math.cos(e); se = Math.sin(e); x = sp * ce * rx * k; z = C.z + cp * ce * rz * k; y = C.y + se * ry * k } else { const u = (s - .5) / .5; x = sp * rx * k * (1 + .05 * u * a); z = C.z + cp * rz * k - .006 * u * u; y = lerp(C.y, end, u) } P.push(x, y, z); const n = Math.hypot(sp * ce, se, cp * ce) || 1; N.push(sp * ce / n, se / n, cp * ce / n); U.push(i / nu * (.9 + l * .07) + l * .37, 1 - s); A4.push(1, 1, 1, (1 - smooth(.8, 1, Math.abs(q)) * (.55 + .45 * (1 - s))) * smooth(0, .12, s + .04)); J.push(H_, 0, 0, 0); W0.push(1, 0, 0, 0); if (i < nu && j < nv) { const v = b + i * (nv + 1) + j; I.push(v, v + 1, v + nv + 1, v + 1, v + nv + 2, v + nv + 1) } } } });
-  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2)); g.setAttribute('color', new THREE.Float32BufferAttribute(A4, 4)); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(W0, 4)); g.setIndex(I); return HU[K] = g }
-function garmentGeo(kind) {
-  const K = 'gar_' + kind; if (HU[K]) return HU[K]; const parts = {}, V3 = THREE.Vector3;
-  const grid = (m, nu, nv, f) => { const o = parts[m] || (parts[m] = { P: [], U: [], C: [], I: [] }), b = o.P.length / 3; for (let i = 0; i <= nu; i++) for (let j = 0; j <= nv; j++) { const [p, u, v, c] = f(i / nu, j / nv); o.P.push(p.x, p.y, p.z); o.U.push(u, v); o.C.push(c, c, c); if (i < nu && j < nv) { const q = b + i * (nv + 1) + j; o.I.push(q, q + 1, q + nv + 1, q + 1, q + nv + 2, q + nv + 1) } } };
-  const lift = (t, s, d) => yokeAt(t, s).addScaledVector(yokeN(t, s), d), warp = u => { const q = u * 2 - 1; return Math.sign(q) * Math.pow(Math.abs(q), 1.5) * Math.PI }, fall = s => .0042 - .0026 * smooth(.6, .97, s) - .006 * smooth(.985, 1, s);
-  const cr = t => 1 - .28 * Math.exp(-((Math.abs(t) - 1.5) ** 2) / .2);
-  if (kind === 'crew') {
-    grid('cloth', 96, 26, (u, v) => { const t = warp(u), s = .02 + v * .98; return [lift(t, s, fall(s)), t * 2.6, s * 6, 1 - .4 * Math.exp(-(((s - .1) / .05) ** 2))] });
-    /* 丸首：リブ編みの、厚みのある輪 */
-    grid('rib', 120, 14, (u, v) => { const t = warp(u), a = v * 6.283185, c = lift(t, .05, .0045), n = yokeN(t, .05), g = yokeAt(t, .1).sub(yokeAt(t, .02)).normalize(); return [c.addScaledVector(g, Math.cos(a) * .008).addScaledVector(n, Math.sin(a) * .0036), t * 22, v, .8 + .2 * Math.max(0, Math.sin(a))] })
-  } else {
-    const tipY = 1.262, topY = 1.452, vx = y => .066 * clamp((y - tipY) / (topY - tipY), 0, 1) ** .92;
-    const cut = t => { t = Math.abs(t); if (t > 1.45) return .1; let s = .1; for (; s < .985; s += .004) { const p = yokeAt(t, s); if (p.x >= vx(p.y) - 1e-4 && (p.y < topY || t > .3)) break } return s }, memo = {}, ct = t => { const k = Math.abs(t).toFixed(4); return memo[k] ?? (memo[k] = cut(t)) };
-    /* 白いブラウス */
-    grid('white', 90, 26, (u, v) => { const t = (u * 2 - 1) * 1.5, s = .02 + v * .93; const p0 = yokeAt(t, s), e = Math.abs(p0.x) / Math.max(.004, vx(p0.y)), p = lift(t, s, .0026 - .02 * smooth(1.4, 2, p0.y > topY ? 0 : e)); return [p, p.x * 20, p.y * 20, 1 - .42 * smooth(.45, 1.02, e) - .2 * smooth(1.36, 1.42, p.y)] });
-    grid('white', 2, 16, (u, v) => { const s = .16 + v * .6, p = lift(0, s, .0038); p.x = (u - .5) * .016; return [p, u, v * 4, u === .5 ? 1 : .8] });
-    for (const s of [.36, .56]) { const c = lift(0, s, .005), n = yokeN(0, s); grid('btn', 12, 2, (u, v) => { const a = u * 6.283185, p = c.clone().add(new V3(Math.cos(a) * .0042 * v, Math.sin(a) * .0042 * v, 0)).addScaledVector(n, v < 1 ? .0014 : 0); p.z -= Math.sin(a) * v * .0042 * n.y / Math.max(.3, n.z); return [p, 0, 0, 1.5] }) }
-    /* カーディガン */
-    grid('cloth', 128, 22, (u, v) => { const t = warp(u), a = ct(t), s = a + (1 - a) * v; return [lift(t, s, fall(s) + .0028 * (1 - smooth(.6, .95, s))), t * 2.6, s * 6, 1 - .45 * Math.exp(-(((s - .27) / .1) ** 2)) * smooth(.2, .5, Math.abs(t))] });
-    /* 前立て：Vの縁から、まっすぐすそへ */
-    const edge = []; for (let i = 0; i <= 40; i++) { const y = lerp(topY - .01, tipY, i / 40), x = vx(y); let lo = null, bd = 9; for (let t = 0; t < 1.6; t += .02) for (let s = .06; s < .99; s += .02) { const p = yokeAt(t, s), d = (p.x - x) ** 2 + (p.y - y) ** 2 + (p.z < -.05 ? .01 : 0); if (d < bd) { bd = d; lo = [t, s] } } edge.push(lift(lo[0], lo[1], .0085).setX(x).setY(y)) }
-    for (let q = 0; q < 2; q++) for (let i = 1; i < 40; i++) edge[i].z = (edge[i - 1].z + edge[i].z * 2 + edge[i + 1].z) / 4;
-    for (const q of [1, -1]) grid('rib', 40, 4, (u, v) => { const p = edge[Math.round(u * 40)].clone(), k = v - .28; p.x = Math.max(0, p.x + k * .017) * q; p.y += k * .006; p.z -= Math.abs(v - .5) ** 2 * .014 + (k > 0 ? k * .004 : 0); return [p, v * 5, u * 8, v === 0 ? .6 : 1] });
-    const zf = y => { const x = clamp((1.3 - y) / .4 * 13, 0, 12.99), i = x | 0; return lerp(YOKE.Z[i], YOKE.Z[i + 1], x - i) };
-    grid('rib', 4, 36, (u, v) => { const y = lerp(tipY + .008, .925, v), k = u - .5; return [new V3(k * .026, y, zf(y) + .0075 - k * k * .016), u * 5, v * 14, Math.abs(k) > .4 ? .6 : 1] });
-    for (let i = 0; i < 5; i++) { const y = lerp(tipY - .012, .95, i / 4), z = zf(y) + .009; grid('btn', 16, 3, (u, v) => { const a = u * 6.283185, r = .0068 * v; return [new V3(Math.cos(a) * r, y + Math.sin(a) * r, z + (v < 1 ? .0022 - (v < .5 ? .0008 : 0) : -.001)), 0, 0, v < .5 ? .6 : 1] }) }
-    /* 丸襟：左右一枚ずつ、先はまるく。首もとで立ち、胸に寝る */
-    for (const q of [1, -1]) {
-      const W0 = t => { const a = .5, e = t < a ? Math.sqrt(Math.max(0, 1 - ((a - t) / a) ** 2)) : 1; return .055 + .225 * e * (1 - .12 * smooth(1.5, 3, t)) }, F = (u, v, d) => { const t = .035 + u ** 1.4 * (Math.PI - .035), w = W0(t), s = .02 + (w - .02) * v; return [lift(q * t, s, .0045 + .024 * smooth(1.6, 2.6, t) + d + .0085 * Math.sin(Math.min(1, v * 1.25) * Math.PI * .9) * .75), s, t] };
-      grid('white', 56, 12, (u, v) => { const [p] = F(u, v, .0035); return [p, p.x * 20, p.y * 20, 1.0 - .16 * Math.exp(-(((v - .9) / .035) ** 2)) - .2 * (1 - smooth(0, .22, v))] });
-      grid('white', 56, 1, (u, v) => { const [p] = F(u, 1, .0035 - v * .006); return [p, p.x * 20, p.y * 20, .72] })
-    }
+/* ================= さき・小夜・寮生（体：MPFB2 / CC0。顔：自作の写真。髪と服：自作） ================= */
+const N3 = { ok: false, geo: {}, tex: {} };
+const N3PHONE = /iPhone|iPad|Android|Mobile/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && Math.min(screen.width, screen.height) < 1100);
+async function loadN3() {
+  const gz = new Uint8Array(await (await fetch('people3d.bin?v=da71def6')).arrayBuffer()), raw = gz[0] === 31 && gz[1] === 139 ? await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : gz.buffer;
+  const ml = new DataView(raw).getUint32(0, true), M = JSON.parse(new TextDecoder().decode(new Uint8Array(raw, 4, ml))), o0 = 4 + ml, f16 = (o, n, c, lo, sz, mx) => { const q = new Uint16Array(raw, o0 + o, n * c), a = new Float32Array(n * c); for (let k = 0; k < c; k++) for (let i = 0, v = 0; i < n; i++) { v = v + q[k * n + i] & 65535; a[i * c + k] = lo[k] + v / mx * sz[k] } return a }, by = (T, o, n, c, C, dl) => { const q = new T(raw, o0 + o, n * c), a = new T(n * C); for (let k = 0; k < c; k++) for (let i = 0; i < n; i++) a[i * C + k] = q[k * n + i] + (dl && i ? a[(i - 1) * C + k] : 0); return a };
+  for (const k in M) {
+    const p = M[k], n = p.n, g = new THREE.BufferGeometry(), A = (s, a, c, z) => g.setAttribute(s, new THREE.BufferAttribute(a, c, z));
+    A('position', f16(p.P, n, 3, p.lo, p.sz, 16383), 3); A('normal', by(Int8Array, p.N, n, 3, 4, 1), 4, true); if (p.U !== undefined) A('uv', f16(p.U, n, 2, p.ul, p.us, 4095), 2); A('skinIndex', by(Uint8Array, p.J, n, 4, 4), 4); A('skinWeight', by(Uint8Array, p.W, n, 4, 4), 4, true);
+    { const c = by(Uint8Array, p.C, n, 3, 4, 1); for (let i = 0; i < c.length; i++) c[i] = i % 4 === 3 ? 255 : Math.round(c[i] / 63 * 255); if (/^low/.test(k)) A('color', Float32Array.from(c, v => (v / 255) ** 2.2), 4); else A(/^skin/.test(k) ? 'ao3' : 'color', c, 4, true) } if (p.T !== undefined) A('tan0', by(Int8Array, p.T, n, 3, 4, 1), 4, true);
+    const ix = (o, c) => { const x = new Uint16Array(raw, o0 + o, c).slice(); for (let i = 1; i < x.length; i++) x[i] += x[i - 1]; return new THREE.BufferAttribute(x, 1) }; g.setIndex(ix(p.F, p.f));
+    if (p.M) { g.morphTargetsRelative = true; g.morphAttributes.position = ['blink', 'wide', 'smile', 'jaw', 'flat'].map(z => { const [m, io, d, s] = p.M[z], ix = new Uint16Array(raw, o0 + io, m), q = new Int16Array(raw, o0 + d, m * 3), a = new Float32Array(n * 3); for (let i = 0; i < m; i++) for (let c = 0; c < 3; c++) a[ix[i] * 3 + c] = q[c * m + i] / 32767 * s; return new THREE.BufferAttribute(a, 3) }) }
+    N3.geo[k] = g; if (/^hair_[a-z]+$/.test(k)) { const h = new THREE.BufferGeometry(); for (const a in g.attributes) h.setAttribute(a, g.attributes[a]); const c = g.index.count * (N3PHONE ? .42 : .8) / 3 | 0; h.setIndex(new THREE.BufferAttribute(g.index.array.slice(0, c * 3), 1)); N3.geo[k + '_t'] = h } if (p.L) p.L.forEach(([c, o], i) => { const h = new THREE.BufferGeometry(); for (const a in g.attributes) h.setAttribute(a, g.attributes[a]); if (p.M) { h.morphTargetsRelative = true; h.morphAttributes.position = g.morphAttributes.position } h.setIndex(ix(o, c)); N3.geo[k + '_' + (i + 1)] = h })
   }
-  const out = {}; for (const k in parts) { const o = parts[k], g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(o.P, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(o.U, 2)); g.setAttribute('color', new THREE.Float32BufferAttribute(o.C, 3)); { /* 裏返った面を表へ：左右で陰影が変わらないように */ const c = new V3(0, 1.3, -.06), A = new V3(), B = new V3(), C = new V3(), n = new V3(); if (k !== 'rib') for (let i = 0; i < o.I.length; i += 3) { A.fromArray(o.P, o.I[i] * 3); B.fromArray(o.P, o.I[i + 1] * 3); C.fromArray(o.P, o.I[i + 2] * 3); n.copy(B).sub(A).cross(C.clone().sub(A)); A.sub(c); if (B.fromArray(o.P, o.I[i] * 3).y < 1.3) A.set(0, 0, 1); if (n.dot(A) < 0) { const q = o.I[i + 1]; o.I[i + 1] = o.I[i + 2]; o.I[i + 2] = q } } }
-    g.setIndex(o.I); g.computeVertexNormals();
-    if (k === 'cloth') blendN(g);
-    const [J, w] = skinNear(o.P); g.setAttribute('skinIndex', new THREE.Uint8BufferAttribute(J, 4)); g.setAttribute('skinWeight', new THREE.Float32BufferAttribute(w, 4)); out[k] = g }
-  return HU[K] = out
+  N3.ok = N3IMG.every(n => IM[n])
 }
-function knitTex(rib) { const k = 'knit' + (rib ? 1 : 0); return HU.tex[k] || (HU.tex[k] = (() => { const t = ctex(128, 128, (g, w, h) => { g.fillStyle = '#e9e9e9'; g.fillRect(0, 0, w, h); for (let i = 0; i < 2600; i++) { const v = Math.random() < .5 ? 0 : 255; g.fillStyle = `rgba(${v},${v},${v},.07)`; g.fillRect(Math.random() * w, Math.random() * h, 1.6, 1.6) } if (rib) for (let x = 0; x < w; x += 32) { const r = g.createLinearGradient(x, 0, x + 32, 0); r.addColorStop(0, 'rgba(0,0,0,.5)'); r.addColorStop(.35, 'rgba(0,0,0,0)'); r.addColorStop(.7, 'rgba(0,0,0,0)'); r.addColorStop(1, 'rgba(0,0,0,.5)'); g.fillStyle = r; g.fillRect(x, 0, 32, h) } }); t.wrapS = t.wrapT = THREE.RepeatWrapping; return t })()) }
-/* 服の色：体の絵と同じ計算でそろえる */
-function clothCol(L, base = [150, 153, 158], top = true) { const hx = s => s.length === 4 ? [1, 2, 3].map(i => parseInt(s[i] + s[i], 16)) : [1, 3, 5].map(i => parseInt(s.slice(i, i + 2), 16)); let c = base.slice(); if (top && L.lift) c = c.map(v => 255 - (255 - v) * (255 - 102) / 255); if (top && L.top) { const m = hx(L.top); c = c.map((v, i) => v * m[i] / 255) } if (L.tint) { const m = hx(L.tint); c = c.map((v, i) => v * m[i] / 255) } if (L.wet) c = c.map((v, i) => v * (.55 + .45 * [20, 34, 46][i] / 255)); return new THREE.Color().setRGB(c[0] / 255, c[1] / 255, c[2] / 255, THREE.SRGBColorSpace) }
-function garment(v, H) {
-  const L = LOOKS[v] || {}, kind = L.face === 's' ? 'blouse' : 'crew', geo = garmentGeo(kind), g = new THREE.Group();
-  for (const k in geo) { const c = k === 'white' ? clothCol(L, [226, 226, 222], false) : k === 'btn' ? clothCol(L, [44, 46, 58], false) : clothCol(L); if (k === 'rib') c.multiplyScalar(.93);
-    const m = new THREE.SkinnedMesh(geo[k], fx3(new THREE.MeshStandardMaterial({ color: c, map: k === 'btn' ? null : knitTex(k === 'rib'), vertexColors: true, metalness: 0, roughness: k === 'btn' ? .35 : L.wet ? .35 : .88, emissive: c, emissiveIntensity: .06, side: THREE.DoubleSide }), 'cloth')); m.bind(H.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; g.add(m) }
-  return g
+const N3IMG = ['n_skin_h', 'n_skin_s', 'n_skin_m', 'n_eye_h', 'n_eye_s', 'n_eye_m', 'n_strand', 'n_knit', 'n_knitn', 'n_rib', 'n_ribn'];
+/* 絵はスマホでは半分の大きさで使う（メモリを4分の1に） */
+function n3tex(n, o = {}) {
+  if (N3.tex[n]) return N3.tex[n]; let im = IM[n]; if (N3PHONE && !o.full && im.width > 512) { const c = document.createElement('canvas'); c.width = im.width / 2; c.height = im.height / 2; const g = c.getContext('2d'); g.imageSmoothingQuality = 'high'; g.drawImage(im, 0, 0, c.width, c.height); im = c }
+  const t = new THREE.Texture(im); if (!o.raw) t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = N3PHONE ? 2 : 8; if (o.rep) t.wrapS = t.wrapT = THREE.RepeatWrapping; t.needsUpdate = true; return N3.tex[n] = t
 }
+/* 眼球：普段は写真の瞳。異変は、つやのない黒・白・小さく縮んだ瞳 */
+function n3eye(f, kind) {
+  const K = 'e_' + f + kind; if (N3.tex[K]) return N3.tex[K]; const im = IM['n_eye_' + f], c = document.createElement('canvas'); c.width = 512; c.height = 256; const g = c.getContext('2d'); g.drawImage(im, 0, 0, 512, 256);
+  for (const x of [128, 384]) {
+    if (kind === 'black') { const r = g.createRadialGradient(x, 128, 10, x, 128, 128); r.addColorStop(0, '#040303'); r.addColorStop(.72, '#060404'); r.addColorStop(1, '#140b0a'); g.fillStyle = r; g.fillRect(x - 128, 0, 256, 256) }
+    if (kind === 'white') { g.fillStyle = '#b9bab3'; g.fillRect(x - 128, 0, 256, 256); const r = g.createRadialGradient(x, 128, 0, x, 128, 128); r.addColorStop(0, 'rgba(120,124,122,.75)'); r.addColorStop(.36, 'rgba(142,146,142,.5)'); r.addColorStop(.46, 'rgba(170,170,164,0)'); r.addColorStop(1, 'rgba(120,70,60,.5)'); g.fillStyle = r; g.fillRect(x - 128, 0, 256, 256) }
+    if (kind === 'wide') { const s = c.width; g.save(); g.beginPath(); g.rect(x - 128, 0, 256, 256); g.clip(); g.fillStyle = '#b5aea6'; g.fillRect(x - 128, 0, 256, 256); const r = g.createRadialGradient(x, 128, 0, x, 128, 52); r.addColorStop(0, '#050404'); r.addColorStop(.62, '#080505'); r.addColorStop(.92, '#170e0b'); r.addColorStop(1, 'rgba(60,45,40,0)'); g.fillStyle = r; g.fillRect(x - 128, 0, 256, 256); g.restore() }
+  }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; return N3.tex[K] = t
+}
+/* 顔のない顔：目鼻口を、まわりの肌でうめる */
+function n3blank(f) {
+  const K = 'blank_' + f; if (N3.tex[K]) return N3.tex[K]; const im = IM['n_skin_' + f], c = document.createElement('canvas'), w = c.width = c.height = 1024, g = c.getContext('2d'); g.drawImage(im, 0, 0, w, w); const X = x => (x + .08) / .16 * w / 2, Y = y => (1.68 - y) / .28 * w * .875, d = g.getImageData(X(-.036), Y(1.578), X(.036) - X(-.036), 8).data; let r = 0, q = 0, b = 0, n = 0; for (let i = 0; i < d.length; i += 4) { const l = d[i] + d[i + 1] + d[i + 2]; if (l > 330) { r += d[i]; q += d[i + 1]; b += d[i + 2]; n++ } } if (n) { r /= n; q /= n; b /= n } else { r = 196; q = 160; b = 138 }
+  for (let k = 0; k < 26; k++) { const t = 1 - k / 26; g.fillStyle = `rgba(${r | 0},${q | 0},${b | 0},.2)`; g.beginPath(); g.ellipse(X(0), Y(1.588), (X(.074) - X(0)) * (.82 + t * .18), (Y(1.588) - Y(1.690)) * (.82 + t * .18), 0, 0, 7); g.fill() }
+  { const D = g.getImageData(0, 0, w / 2, w), p = D.data; for (let i = 0; i < p.length; i += 4) { const z = (Math.random() - .5) * 9; p[i] += z; p[i + 1] += z; p[i + 2] += z } g.putImageData(D, 0, 0) }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.flipY = false; t.anisotropy = 4; return N3.tex[K] = t
+}
+/* 見た目の設定。色は絵を作り直さず、計算で変える（読み込みもメモリも増えない） */
+const N3BASE = { h: { hair: 'sayo', o: 'h', knit: 0xffffff, rib: 0xffffff, low: 0xffffff }, s: { hair: 'saki', o: 's', knit: 0x39435e, rib: 0x343d55, low: 0xffffff } };
+function n3kit(L, v) {
+  const f = L.face || 'h', b = N3BASE[f === 'm' ? (L.hair === 'bob' ? 's' : 'h') : f] || N3BASE.h, K = { f, hair: L.hair === 'up' || L.hair === 'curtain' ? L.hair : b.hair, o: b.o, knit: b.knit, rib: b.rib, low: b.low };
+  if (f === 'm') { K.o = 'h'; const c = v === 'mate_a' ? [0xb58f92, 0x6d6670] : [0x93a88f, 0x7b7466]; K.knit = K.rib = c[0]; K.low = c[1] }
+  if (L.gown) { K.knit = K.rib = 0xf2f0e4; } if (L.kid) { K.knit = K.rib = 0xffe9bd; K.low = 0xc79a80 } return K
+}
+const N3U = `uniform vec3 uTint; uniform float uPale; uniform float uShade; uniform float uWet;`, N3TINT = `diffuseColor.rgb = mix( diffuseColor.rgb, vec3( dot( diffuseColor.rgb, vec3( .3, .59, .11 ) ) ), uPale ) * uTint;`;
+function n3fx(m, kind, U) {
+  m.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, U); let F = sh.fragmentShader, V = sh.vertexShader;
+    if (kind === 'skin') {
+      V = V.replace('#include <common>', '#include <common>\nattribute vec4 ao3; varying vec3 vA3;').replace('#include <begin_vertex>', '#include <begin_vertex>\n vA3 = ao3.rgb;');
+      F = F.replace('#include <common>', '#include <common>\n' + N3U + ' varying vec3 vA3;').replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\n totalEmissiveRadiance *= ( 1.0 - vA3.b * .95 ) * vA3.r;').replace('#include <color_fragment>', N3TINT + `\n diffuseColor.rgb *= mix( vec3( vA3.r ), vec3( 1.0 ), vec3( .16, .04, 0. ) ) * ( 1.0 - uShade * vA3.g * vec3( .62, .72, .70 ) ) * mix( vec3( 1.0 ), vec3( .06, .025, .025 ), vA3.b );`)
+    } else F = F.replace('#include <common>', '#include <common>\n' + N3U).replace('#include <color_fragment>', '#include <color_fragment>\n' + N3TINT);
+    if (kind === 'hair' && m.transparent) F = F.replace('#include <map_fragment>', '#include <map_fragment>\n if ( diffuseColor.a > .55 || diffuseColor.a < .03 ) discard;');
+    if (kind === 'hair') {
+      V = V.replace('#include <common>', '#include <common>\nattribute vec4 tan0; varying vec3 vTan;').replace('#include <skinnormal_vertex>', '#include <skinnormal_vertex>\n vec4 tt = vec4( tan0.xyz, 0. );\n #ifdef USE_SKINNING\n tt = skinMatrix * tt;\n #endif\n vTan = normalMatrix * tt.xyz;');
+      F = F.replace('#include <common>', '#include <common>\nvarying vec3 vTan;').replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\n { vec3 T = normalize( vTan ), Vw = normalize( vViewPosition ); normal *= faceDirection; if ( ! gl_FrontFacing ) diffuseColor.rgb *= .45; T = normalize( T + normal * ( diffuseColor.g - .012 ) * 6. ); vec3 K = normalize( Vw - T * dot( Vw, T ) ); normal = normalize( mix( normal, K, .45 ) ); }').replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\nreflectedLight.directSpecular *= mix( .30, .42, uWet );')
+    } else if (kind === 'eye') F = F.replace('#include <lights_fragment_end>', '#include <lights_fragment_end>\nreflectedLight.directSpecular *= ( 1.0 - uShade ) * .2;');
+    else F = F.replace('#include <lights_physical_pars_fragment>', THREE.ShaderChunk.lights_physical_pars_fragment.replace(/float dotNL = saturate\( dot\( geometryNormal, directLight\.direction \) \);\s*vec3 irradiance = dotNL \* directLight\.color;/, SKINFX[kind] + '\n\tvec3 irrS = saturate( dot( geometryNormal, directLight.direction ) ) * directLight.color;').replace(/directSpecular \+= irradiance \*/g, kind === 'skin' ? 'directSpecular += irrS * .4 *' : 'directSpecular += irrS *'));
+    sh.vertexShader = V; sh.fragmentShader = F
+  }; m.customProgramCacheKey = () => 'n3' + kind + m.transparent; return m
+}
+function n3mats(L, K) {
+  const S = o => new THREE.MeshStandardMaterial({ metalness: 0, ...o }), col = h => new THREE.Color(h), t = L.tint ? col(L.tint).lerp(col(0xffffff), .3) : col(0xffffff), wet = L.wet ? 1 : 0, an = L.eyes || L.smile || L.jaw ? 1 : 0;
+  const U = (a, p) => ({ uTint: { value: a }, uPale: { value: p }, uShade: { value: an * (L.smile ? .75 : .9) }, uWet: { value: wet } }), sk = new THREE.Color(1.66, 1.64, 1.64).multiply(t).multiplyScalar(wet ? .8 : 1), cl = t.clone().multiplyScalar(wet ? .5 : 1), hr = new THREE.Color(1, 1, 1).multiplyScalar(wet ? .55 : 1), DS = THREE.DoubleSide;
+  if (L.black) { const b = new THREE.MeshBasicMaterial({ color: 0x010101 }), h = new THREE.MeshBasicMaterial({ color: 0, map: n3tex('n_strand'), alphaTest: .4, side: DS }); return { skin: b, eyes: b, knit: b, rib: b, low: b, hair: h, all: [b, h] } }
+  const X = L.noface ? n3blank(K.f) : n3tex('n_skin_' + K.f), kn = n3tex('n_knit', { rep: 1 }), kN = n3tex('n_knitn', { rep: 1, raw: 1 }), rb = n3tex('n_rib', { rep: 1 }), rN = n3tex('n_ribn', { rep: 1, raw: 1 }), V2 = (a) => new THREE.Vector2(a, a);
+  const M = {
+    skin: n3fx(S({ map: X, roughness: wet ? .32 : .68, bumpMap: N3PHONE ? null : X, bumpScale: .5, emissive: 0xffffff, emissiveMap: X, emissiveIntensity: .035 }), 'skin', U(sk, L.tint ? .55 : 0)),
+    eyes: n3fx(S({ map: n3eye(K.f, L.eyes || ''), roughness: L.eyes ? .8 : .16, vertexColors: true }), 'eye', U(new THREE.Color(1.12, 1.12, 1.12), 0)),
+    knit: n3fx(S({ map: kn, normalMap: kN, normalScale: V2(.8), roughness: wet ? .5 : .95, side: DS, vertexColors: true, color: K.knit }), 'cloth', U(cl, L.tint ? .4 : 0)),
+    rib: n3fx(S({ map: rb, normalMap: rN, roughness: wet ? .5 : .95, side: DS, vertexColors: true, color: K.rib }), 'cloth', U(cl, L.tint ? .4 : 0)),
+    low: n3fx(S({ roughness: wet ? .45 : .88, side: DS, vertexColors: true, color: K.low }), 'cloth', U(cl, L.tint ? .4 : 0)),
+    hair: n3fx(S({ map: n3tex('n_strand'), alphaTest: .4, alphaToCoverage: true, roughness: wet ? .42 : .64, side: DS, vertexColors: true }), 'hair', U(hr, 0)),
+    hair2: n3fx(S({ map: n3tex('n_strand'), alphaTest: .02, transparent: true, depthWrite: false, roughness: wet ? .42 : .64, side: DS, vertexColors: true, forceSinglePass: true }), 'hair', U(hr, 0))
+  }; M.all = Object.values(M); return M
+}
+function n3off(H) { if (!H.n3) return; H.remove(H.n3); H.n3.userData.M.all.forEach(m => m.dispose()); H.n3 = null }
+function n3on(H, v) {
+  n3off(H); const L = H.L; if (H.R !== HU || !N3.ok) return false;
+  const K = n3kit(L, v), M = n3mats(L, K), g = H.n3 = new THREE.Group(), add = (geo, m, r = 0) => { const o = new THREE.SkinnedMesh(N3.geo[geo], m); o.bind(H.skel, new THREE.Matrix4()); o.frustumCulled = false; o.userData.shared = true; o.renderOrder = r; o.userData.g = geo; if (N3.geo[geo + '_1']) lods.push(o); g.add(o); return o }, lods = [], w = { h: 'sayo', s: 'saki', m: 'mate' }[K.f];
+  const s = add('skin_' + w, M.skin); if (!L.noface) add('eyes_' + w, M.eyes); else add('skinblank', M.skin); add('knit_' + K.o, M.knit); add('rib_' + K.o, M.rib); if (!L.gown) add('low_' + K.o, M.low);
+  const h = add('hair_' + K.hair, M.hair), h2 = M.hair2 && add('hair_' + K.hair + '_t', M.hair2, 2); g.userData = { M, K, skin: s, h, h2, far: null, lv: 0, lods }; H.add(g); return true
+}
+/* 表情と、離れたときの軽い髪 */
+function n3tick(H, o, jaw) {
+  const g = H.n3, u = g.userData, L = H.L, q = u.skin.morphTargetInfluences, bl = H.blinkT < 0 && !L.eyes && !L.smile ? Math.sin(Math.min(1, -H.blinkT / .12) * Math.PI) ** .5 : 0;
+  q[0] = bl; q[1] = L.eyes === 'wide' ? .85 : L.eyes === 'white' || L.eyes === 'black' ? .6 : L.smile ? .45 : 0; q[2] = (L.smile || 0) * .5; q[3] = jaw * 1.15; q[4] = L.noface ? 1 : 0; if (L.noface) q[0] = 0;
+  camera.getWorldPosition(_v); H.getWorldPosition(_v2); const d = _v.distanceTo(_v2), f0 = N3PHONE ? 3 : 4.4, far = u.far ? d > f0 - .3 : d > f0 + .3; if (far !== u.far) { u.far = far; u.h.geometry = N3.geo['hair_' + u.K.hair + (far ? '_f' : '')]; if (u.h2) u.h2.visible = !far }
+  const D = N3PHONE ? [1.35, 3.6] : [2.6, 5.5], k = u.lv, lv = d > D[1] + (k > 1 ? -.3 : .3) ? 2 : d > D[0] + (k > 0 ? -.2 : .2) ? 1 : 0; if (lv !== k) { u.lv = lv; for (const m of u.lods) m.geometry = N3.geo[m.userData.g + (lv ? '_' + lv : '')] }
+}
+
 /* ---- 1体つくる。原点は足もと、正面は +Z ---- */
 const _q = new THREE.Quaternion(), _q2 = new THREE.Quaternion(), _q3 = new THREE.Quaternion(), _v = new THREE.Vector3(), _v2 = new THREE.Vector3();
 class Human extends THREE.Group {
@@ -1063,16 +1007,12 @@ class Human extends THREE.Group {
     this.hip = new THREE.Group(); const r = R.root; this.hip.position.set(r[0], r[1], r[2]); this.hip.quaternion.set(r[3], r[4], r[5], r[6]); this.hip.scale.setScalar(.01); this.add(this.hip);
     R.bones.forEach((b, i) => (b[1] < 0 ? this.hip : this.bones[b[1]]).add(this.bones[i])); this.B = {}; this.bones.forEach(b => this.B[b.name] = b);
     this.updateMatrixWorld(true); this.skel = new THREE.Skeleton(this.bones); this.parts = {};
-    for (const k of ['body', 'head', 'lash', 'hair']) { const m = new THREE.SkinnedMesh(k === 'hair' ? hairGeo('normal') : k === 'lash' ? R.geo.opacity || HU.geo.opacity : R.geo[k], null); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m); this.parts[k] = m }
+    if (R !== HU) for (const k of ['body', 'head', 'lash', 'hair']) { const m = new THREE.SkinnedMesh(k === 'hair' ? R.geo.head : k === 'lash' ? R.geo.opacity || R.geo.head : R.geo[k], null); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m); this.parts[k] = m }
     this.phase = 0; this.clip = 'idle'; this.t = Math.random() * 3; this.pose = null; this.lookAtP = null; this.blinkT = 2; this.setLook(v)
   }
   setLook(v) {
-    if (this.v === v) return; this.v = v; const L = this.L = LOOKS[v] || {}; if (this.mats) Object.values(this.mats).forEach(m => m.dispose()); this.mats = humanMats(v); for (const k in this.parts) this.parts[k].material = this.mats[k];
-    this.parts.hair.geometry = hairGeo(L.hair || 'normal'); const cs = this.R !== HU; this.parts.hair.visible = !L.bun && !cs; this.parts.lash.visible = !L.noface && (!cs || !!this.R.geo.opacity); const sk = !(cs || L.top || L.black || L.gown); if (sk && !this.skirt) { const m = this.skirt = new THREE.SkinnedMesh(skirtGeo(), MAT.skirt || (MAT.skirt = new THREE.MeshStandardMaterial({ color: 0x151b30, roughness: .95, side: THREE.DoubleSide, emissive: 0x070a14, emissiveIntensity: .35 }))); m.bind(this.skel, new THREE.Matrix4()); m.frustumCulled = false; m.userData.shared = true; this.add(m) } if (this.skirt) this.skirt.visible = sk; if (this.R === HU) this.parts.body.geometry = sk ? slimGeo() : HU.geo.body;
-    if (this.hs) { this.remove(this.hs); this.hs.traverse(o => o.material && o.material.dispose()); this.hs = null } if (this.R === HU) { const f = L.face || 'h'; this.parts.head.geometry = faceGeo(HU.geo.head, 'head', f); this.parts.lash.geometry = faceGeo(HU.geo.opacity, 'lash', f);
-      if (!L.bun) { const st = L.hair || 'normal', G = this.hs = new THREE.Group(), bs = this.mats.hair, add = (g, m, r) => { const o = new THREE.SkinnedMesh(g, m); o.bind(this.skel, new THREE.Matrix4()); o.frustumCulled = false; o.userData.shared = true; o.renderOrder = r; G.add(o) }, sm = map => { const o = { color: bs.color.clone(), map, transparent: true, depthWrite: false, alphaTest: .03, side: THREE.DoubleSide }; return L.black ? new THREE.MeshBasicMaterial(o) : fx3(new THREE.MeshStandardMaterial({ ...o, roughness: bs.roughness, metalness: 0 }), 'hair') };
-        if (st !== 'up') add(this.parts.hair.geometry, sm(hairTex()), 1); if (st === 'normal' || st === 'bob') { const c = sm(fringeTex()); c.vertexColors = true; add(fringeGeo(st === 'bob'), c, 2) } this.add(G) } }
-    if (this.gar) { this.remove(this.gar); this.gar.traverse(o => o.material && o.material.dispose()); this.gar = null } if (!L.black && this.R === HU) this.add(this.gar = garment(v, this));
+    if (this.v === v) return; this.v = v; const L = this.L = LOOKS[v] || {}; if (this.R === HU) n3on(this, v);
+    else { if (this.mats) Object.values(this.mats).forEach(m => m.dispose()); this.mats = castMats(v); for (const k in this.parts) this.parts[k].material = this.mats[k]; this.parts.hair.visible = false; this.parts.lash.visible = !!this.R.geo.opacity }
     if (this.gown) { this.remove(this.gown); this.gown = null }
     if (L.gown || L.smock) { const pts = (L.smock ? [[.185, 1.03], [.215, .9], [.235, .7], [.25, .5]] : [[.15, 1.2], [.175, 1.08], [.215, .95], [.235, .7], [.27, .4], [.3, .1]]).map(p => new THREE.Vector2(...p)); const g = new THREE.LatheGeometry(pts, 60); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const a = Math.atan2(p.getX(i), p.getZ(i)), k = 1 + Math.sin(a * 9) * .05 * (1.15 - p.getY(i)); p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k * .9 - .01) } g.computeVertexNormals(); this.gown = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: L.smock ? L.tint ? 0x6f716b : 0xa39b88 : 0x8f938c, roughness: .95, side: THREE.DoubleSide })); this.add(this.gown) }
     for (const s of ['L', 'R']) this.B[s + 'Eye'].scale.setScalar(L.noface ? .01 : 1)
@@ -1111,8 +1051,8 @@ class Human extends THREE.Group {
     if (o.look || (L.look && this.lookAtP)) this.lookTo(this.lookAtP, o.lookMax || 1.25);
     /* 表情 */
     this.updateMatrixWorld(true); const jaw = Math.max(L.jaw || 0, o.jaw || 0); if (jaw) { this.turn('MJaw', [1, 0, 0], jaw); }
-    if (L.smile) { /* 笑いすぎている顔：口角だけが高く、目は笑わない */ const q = L.smile * (1 + Math.sin(this.t * .7) * .06); this.shift('LMouthCorner', .009 * q, .0125 * q, -.0045 * q); this.shift('RMouthCorner', -.0085 * q, .0105 * q, -.0045 * q); this.shift('LCheek', .001 * q, .004 * q, .003 * q); this.shift('RCheek', -.001 * q, .004 * q, .003 * q); this.shift('LEyeBlinkTop', 0, .0022, 0); this.shift('REyeBlinkTop', 0, .0022, 0); this.shift('LEyeBlinkBottom', 0, -.0012, 0); this.shift('REyeBlinkBottom', 0, -.0012, 0) }
-    const wide = L.eyes === 'wide' || L.eyes === 'white' || o.jaw; this.blinkT -= dt; if (this.blinkT < -.12) this.blinkT = rnd(2, 5); if (wide) { this.shift('LEyeBlinkTop', 0, .0025, 0); this.shift('REyeBlinkTop', 0, .0025, 0) } else if (this.blinkT < 0 && !L.eyes && !L.noface) { this.shift('LEyeBlinkTop', 0, -.008, .002); this.shift('REyeBlinkTop', 0, -.008, .002) }
+    if (L.smile) { /* 笑いすぎている顔：口角だけが高く、目は笑わない */ const q = L.smile; this.shift('LMouthCorner', .0035 * q, .0052 * q, -.0015 * q); this.shift('RMouthCorner', -.0022 * q, .0018 * q, -.001 * q) }
+    if (this.n3) { this.blinkT -= dt; if (this.blinkT < -.12) this.blinkT = rnd(2, 5); n3tick(this, o, jaw); return } const wide = L.eyes === 'wide' || L.eyes === 'white' || o.jaw; this.blinkT -= dt; if (this.blinkT < -.12) this.blinkT = rnd(2, 5); if (wide) { this.shift('LEyeBlinkTop', 0, .0025, 0); this.shift('REyeBlinkTop', 0, .0025, 0) } else if (this.blinkT < 0 && !L.eyes && !L.noface) { this.shift('LEyeBlinkTop', 0, -.008, .002); this.shift('REyeBlinkTop', 0, -.008, .002) }
   }
   /* お辞儀：腰から曲げ、首はまっすぐ。両手は体の前で重ねたまま */
   bow(b) {
@@ -1404,7 +1344,7 @@ function newLoop(mode = 'start') {
   else { IN.ty = IN.tp = 0; P.x = 7.1; P.z = HW; P.yaw = Math.PI / 2; P.pitch = 0; P.stamina = SMAX; P.tired = false; P.gaspN = 0 }
   P.entered = false; P.warned = 0;
   ambOn(true, an && an.id === 'dim' ? .4 : 1); if (AC) droneG.gain.setTargetAtTime(G.final ? 0 : Math.min(.045, G.count * .006), AC.currentTime, 2);
-  G.state = 'play'; if (mode === 'start') fadeT = 0;
+  batchWorld(); G.state = 'play'; if (mode === 'start') fadeT = 0;
   if (G.first && !learn) tip('二十三時。――また、同じ廊下。<br>いつもと違えば、引き返す。<br>同じなら、奥の角を曲がる。', 7);
   else if (G.endless && mode !== 'start') tip(`${G.total}時間め`, 2.6);
   else if (G.count > 0 && mode !== 'start') tip(`午前${HRS[G.count]}時`, 2.6);
@@ -1445,7 +1385,7 @@ function die(kind) {
   /* 襲ってくる方向：寮生ならその位置、それ以外は正面 */
   let tx, tz; if (['girl', 'follow', 'ceiling'].includes(kind)) { tx = GIRL.x; tz = GIRL.z } else { tx = P.x - Math.sin(P.yaw) * 2; tz = P.z - Math.cos(P.yaw) * 2 }
   const want = Math.atan2(-(tx - P.x), -(tz - P.z));
-  const rk = RUSH[kind] || 'girl_run', rm = person(rk, rk === 'kid' ? .8 : 1); rm.traverse(o => o.layers.set(1)); for (const k of ['body', 'head']) rm.mats[k].emissiveIntensity = .16; rm.visible = false; world.add(rm); if (S.m && S.m instanceof Human) S.m.visible = false;
+  const rk = RUSH[kind] || 'girl_run', rm = person(rk, rk === 'kid' ? .8 : 1); rm.traverse(o => o.layers.set(1)); if (rm.n3) rm.n3.userData.M.skin.emissiveIntensity = .13; else for (const k of ['body', 'head']) rm.mats[k].emissiveIntensity = .16; rm.visible = false; world.add(rm); if (S.m && S.m instanceof Human) S.m.visible = false;
   if (GIRL.mesh) GIRL.mesh.visible = false;
   DA = { t: 0, kind, yaw0: P.yaw, want, rm, rk, msg: d[1], dir: { x: tx - P.x, z: tz - P.z } };
   if (AC) { SFX.sting(.9); SFX.bang(.6) }
@@ -1805,23 +1745,26 @@ function render(t) {
   if (W && G.state === 'title' && !IM.title) { camera.position.set(P.x + Math.sin(t * .23) * .08, 1.56, P.z); camera.rotation.set(.02 + Math.sin(t * .31) * .01, Math.sin(t * .17) * .04, 0); renderer.render(scene, camera); fc.clearRect(0, 0, fx.width, fx.height); return }
   if (W && (G.state === 'play' || G.state === 'pause' || G.state === 'trans' || G.state === 'death' || G.state === 'ending')) {
     const sk = shake * .05; camera.position.set(P.x + (Math.random() - .5) * sk, 1.56 + stairY(P.x, P.z) + P.bob + (P.heave || 0) + (Math.random() - .5) * sk, P.z); camera.rotation.set(P.pitch + (Math.random() - .5) * sk * .5, P.yaw + (Math.random() - .5) * sk * .5, P.roll || 0);
-    assignLights(); renderer.autoClear = true; camera.layers.set(0); renderer.render(scene, camera);
+    assignLights(); batchCheck(); renderer.autoClear = true; camera.layers.set(0); renderer.render(scene, camera);
     if (DA && DA.rm.visible) { const bg = scene.background; scene.background = null; renderer.autoClear = false; renderer.clearDepth(); camera.layers.set(1); renderer.render(scene, camera); scene.background = bg; renderer.autoClear = true; camera.layers.set(0) }
   } else { renderer.setClearColor(0, 1); renderer.clear() }
   drawFX(t);
 }
 /* 画面効果：粒子・周辺減光・暗転・驚かし */
 const GRAIN = [0, 1, 2].map(() => { const c = document.createElement('canvas'); c.width = 256; c.height = 256; const g = c.getContext('2d'), d = g.createImageData(256, 256); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255 | 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = Math.random() < .5 ? 14 : 0 } g.putImageData(d, 0, 0); return c });
+/* 周辺の暗がりとざらつきは、ブラウザの重ね合わせに任せる（毎回かき直さないので、スマホでも軽い） */
+const OVV = document.createElement('div'), OVG = document.createElement('div'); OVV.style.cssText = 'position:fixed;inset:0;pointer-events:none;display:none;will-change:opacity'; OVG.style.cssText = `position:fixed;left:-256px;top:-256px;right:-256px;bottom:-256px;pointer-events:none;display:none;will-change:transform;background:url(${GRAIN[0].toDataURL()})`; fx.before(OVV, OVG);
+const OV = { on: null, w: 0, h: 0, o: -1, g: -1, clean: false };
 function drawFX(t) {
-  const w = fx.width, h = fx.height; fc.clearRect(0, 0, w, h);
-  if (JS.t >= 0) { drawScare(t, w, h); return }
-  if (G.state === 'play' || G.state === 'pause' || G.state === 'trans' || G.state === 'ending' || G.state === 'death') {
-    const r = fc.createRadialGradient(w / 2, h / 2, Math.min(w, h) * .25, w / 2, h / 2, Math.max(w, h) * .75);
-    const lv = G.state === 'play' && G.an && G.an.danger ? dangerLevel() : 0;
-    r.addColorStop(0, 'rgba(0,0,0,0)'); r.addColorStop(1, `rgba(0,0,0,${.75 + lv * .2})`); fc.fillStyle = r; fc.fillRect(0, 0, w, h);
-    const gp = fc.createPattern(GRAIN[(t * 24 | 0) % 3], 'repeat'); fc.fillStyle = gp; fc.fillRect(0, 0, w, h);
+  const w = innerWidth, h = innerHeight, on = JS.t < 0 && (G.state === 'play' || G.state === 'pause' || G.state === 'trans' || G.state === 'ending' || G.state === 'death');
+  if (on !== OV.on) { OV.on = on; OVV.style.display = OVG.style.display = on ? '' : 'none' }
+  if (on) {
+    if (OV.w !== w || OV.h !== h) { OV.w = w; OV.h = h; const a = Math.min(w, h) * .25, b = Math.max(w, h) * .75; OVV.style.background = `radial-gradient(circle ${b.toFixed(0)}px at 50% 50%,rgba(0,0,0,0) ${(a / b * 100).toFixed(1)}%,rgba(0,0,0,.95) 100%)` }
+    const o = Math.round((.75 + (G.an && G.an.danger && G.state === 'play' ? dangerLevel() : 0) * .2) / .95 * 50) / 50; if (o !== OV.o) OVV.style.opacity = OV.o = o;
+    const g = t * 24 | 0; if (g !== OV.g) { OV.g = g; OVG.style.transform = `translate(${Math.random() * 255 | 0}px,${Math.random() * 255 | 0}px)` }
   }
-  if (fade > .003) { fc.fillStyle = `rgba(${fadeCol},${fade})`; fc.fillRect(0, 0, w, h) }
+  if (JS.t >= 0) { fc.clearRect(0, 0, w, h); drawScare(t, w, h); OV.clean = false; return }
+  if (fade > .003) { fc.clearRect(0, 0, w, h); fc.fillStyle = `rgba(${fadeCol},${fade})`; fc.fillRect(0, 0, w, h); OV.clean = false } else if (!OV.clean) { fc.clearRect(0, 0, w, h); OV.clean = true }
 }
 function drawScare(t, w, h) {
   const j = JS.t, now = performance.now(); JS.t += Math.min(.05, (now - (JS.l || now)) / 1000); JS.l = now;
@@ -1936,7 +1879,7 @@ function show(id) { ['title', 'story', 'memo', 'note', 'end', 'over', 'set', 'ho
 let musicT = null;
 function titleMusic(on) { if (musicT) { clearInterval(musicT); musicT = null } if (!on || !AC) return; const mel = [76, 72, 74, 67, 0, 69, 72, 71, 64, 0, 76, 79, 77, 74, 0, 72, 71, 69, 0, 0]; let i = 0; const play = () => { const n = mel[i % mel.length]; i++; if (!n) return; const f = 440 * Math.pow(2, (n - 69) / 12), t = AC.currentTime; tone(t, 1.6, { f, vol: .05, a: .002, wet: .7 }); tone(t, .9, { f: f * 2.01, vol: .012, a: .002, wet: .7 }) }; play(); musicT = setInterval(play, 520) }
 function titleScene() { buildWorld({ L: 22, count: 0, side: -1 }); world.add(GIRL.mesh); setGirl('girl_stare', 1.6); GIRL.mesh.position.set(.1, 0, -15); gatherLights(); P.x = .15; P.z = 1.0; P.yaw = 0; P.pitch = .02; P.bob = 0 }
-function toTitle() { if (G.learn) prologueStop(); titleScene(); setTimeout(() => { try { HU.geo && garmentGeo('blouse') } catch (e) { } }, 1200); G.state = 'title'; if (IM.title) { $('title').style.background = `#000 url(${IM.title.src}) center/cover no-repeat` } show('title'); $('hud').classList.remove('show'); ambOn(false); titleMusic(true); fade = 0; fadeT = 0; fadeCol = '0,0,0'; const L = ANOM; $('bNote').textContent = `異変ノート ${L.filter(a => G.found.has(a.id)).length}/${ANOM.length}`;
+function toTitle() { if (G.learn) prologueStop(); titleScene(); setTimeout(warmUp, 60); G.state = 'title'; if (IM.title) { $('title').style.background = `#000 url(${IM.title.src}) center/cover no-repeat` } show('title'); $('hud').classList.remove('show'); ambOn(false); titleMusic(true); fade = 0; fadeT = 0; fadeCol = '0,0,0'; const L = ANOM; $('bNote').textContent = `異変ノート ${L.filter(a => G.found.has(a.id)).length}/${ANOM.length}`;
   const b = STORE.get('nk_best', 0), d = STORE.get('nk_day_' + jst(), 0); $('best').innerHTML = [b ? `最速クリア　<b>${fmtT(b)}</b>` : '', d ? `今夜の最速　<b>${fmtT(d)}</b>` : '', endSeen().length ? `結末　<b>${endSeen().length} / ${ENDKEYS.length}</b>` : ''].filter(Boolean).join('<i>／</i>'); const open = dayOpen(); $('bDaily').classList.toggle('lock', !open); $('bDaily').querySelector('small').innerHTML = open ? `${jst().slice(5).replace('-', '/')}　全員おなじ廊下` : '🔒 一度クリアで解放'; const eb = STORE.get('nk_endless', 0); $('bEndless').classList.toggle('lock', !open); $('bEndless').querySelector('small').innerHTML = open ? (eb ? `最長　${eb}時間` : '間違えるまで続く') : '🔒 一度クリアで解放' }
 const dayOpen = () => G.clears > 0 || STORE.get('nk_best', 0) > 0;
 $('bStart').onclick = () => {
@@ -1960,7 +1903,7 @@ $('bEnd').onclick = () => { $('endBtns').style.display = 'none'; $('endStat').te
 
 /* ================= 起動 ================= */
 const nImg = OPT.length; let nDone = 0; await Promise.all(NEED.concat(OPT).map(n => loadImg(n).then(() => { $('load').textContent = `読み込み中　${++nDone / nImg * 100 | 0}%` })));
-makeTextures(); useAITextures(); makeMats(); await loadHuman(); GIRL.mesh = person('girl');
+makeTextures(); useAITextures(); makeMats(); await loadHuman(); await loadN3(); GIRL.mesh = person('girl');
 if (IM.title) $('title').style.backgroundImage = `url(${IM.title.src})`;
 $('load').style.display = 'none'; toTitle(); requestAnimationFrame(frame); (async () => { for (const n of LATE.slice(0, 4)) await loadImg(n) })(); PHP = Promise.all(PHV.map(loadImg)); setTimeout(loadCast, 2500);
 let endReq = false; function loadEnd() { if (endReq) return; endReq = true; LATE.slice(4).forEach(loadImg) }
