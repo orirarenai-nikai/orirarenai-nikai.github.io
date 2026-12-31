@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8"><script>try{var L=localStorage.getItem("nk_lang");if(!L&&!/^ja/i.test(navigator.language||"ja")&&!/bot|crawl|spider|preview|facebookexternalhit/i.test(navigator.userAgent)&&!location.hash)location.replace("en")}catch(e){}</script>
+<meta charset="utf-8"><script>try{var L=localStorage.getItem("nk_lang");if(!L&&!/^ja/i.test(navigator.language||"ja")&&!/bot|crawl|spider|preview|facebookexternalhit/i.test(navigator.userAgent)&&!location.hash)location.replace("en"+(location.search||(document.referrer?"?from="+encodeURIComponent(new URL(document.referrer).hostname):"")))}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#000">
 <title>降りられない二階｜無料ブラウザ異変探しホラー</title>
@@ -110,6 +110,7 @@ body:has(.scr.show) #tip,body:has(.scr.show) #res{opacity:0!important;animation:
 #title .rule{font-size:clamp(14px,3.8vw,19px);line-height:1.6;color:#efe6cf;letter-spacing:.04em;margin:0 0 .6em;text-shadow:0 0 8px #000}#title .rule span{display:inline-block}#title .rule b{color:#f0cf86;font-weight:600}#title .tag{display:flex;gap:6px;justify-content:center;margin:0 0 .5em}#title .tag span{font-size:12px;color:#d8c48a;border:1px solid #6b5a34;border-radius:99px;padding:2px 10px;background:rgba(0,0,0,.45);white-space:nowrap}#title .lead{margin-bottom:.7em}
 @media (max-height:660px) and (orientation:landscape){#title h1{font-size:32px;margin:0 0 .1em}#title .lead{font-size:12px;margin-bottom:.2em;line-height:1.4}#title .lead br{display:none}#title .rule{font-size:14.5px;line-height:1.4;margin-bottom:.35em}#title .tag{margin-bottom:.6em}#title .tag span{font-size:11.5px;padding:1px 9px}#best:empty{display:none}}
 @media (max-height:660px) and (orientation:portrait){#title .rule{line-height:1.45;margin-bottom:.4em}#title .tag{margin-bottom:.9em}#best:empty{display:none}}
+@media (max-width:480px){#title .foot{letter-spacing:0}}@media (max-width:480px) and (min-height:661px){#title .foot{font-size:9.8px}}@media (max-width:340px){#title .foot{line-height:1.35;font-size:8px;bottom:1%}}
 </style>
 </head>
 <body>
@@ -130,7 +131,7 @@ body:has(.scr.show) #tip,body:has(.scr.show) #res{opacity:0!important;animation:
   <div class="duo"><button class="mbtn day" id="bDaily"><span>今夜の二階</span><small></small></button><button class="mbtn day" id="bEndless"><span>終わらない夜</span><small></small></button></div></div>
   <div class="row"><button class="mbtn dim" id="bHow">遊び方</button><button class="mbtn dim" id="bNote">異変ノート</button><button class="mbtn dim" id="bSet">設定</button></div>
  </div>
- <div class="foot"><button class="sup lnk" style="display:none">☕ OFUSEで応援する</button><a class="lnk gd" href="https://orirarenai-nikai.github.io/guide.html" target="_blank" rel="noopener">攻略・実況OK</a><br>ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）</div>
+ <div class="foot"><button class="sup lnk" style="display:none">☕ OFUSEで応援する</button><a class="lnk gd" href="https://orirarenai-nikai.github.io/guide.html" target="_blank" rel="noopener">攻略・実況OK</a><br>ヘッドホン推奨　／　大きな音と驚かせる演出があります<br>この物語はフィクションです。実在の人物・団体・建物とは関係ありません。<br>3D人体モデル：Microsoft Rocketbox（MIT License）<span class=cnt1>　／　遊ばれた回数を匿名で計測中</span></div>
 </div>
 <div id="story" class="scr"><div class="txt" id="storyTxt"></div><button id="bSkip">スキップ ≫</button></div>
 <div id="memo" class="scr">
@@ -178,6 +179,6 @@ body:has(.scr.show) #tip,body:has(.scr.show) #res{opacity:0!important;animation:
 <a id="lang" href="en" style="position:fixed;left:calc(12px + env(safe-area-inset-left));top:calc(12px + env(safe-area-inset-top));z-index:11;color:#cfcfcf;background:rgba(0,0,0,.55);border:1px solid #555;border-radius:18px;padding:8px 14px;font:14px sans-serif;text-decoration:none">English</a><script>(function(){var a=document.getElementById("lang"),t=document.getElementById("title");a.onclick=function(){try{localStorage.setItem("nk_lang",'"en"')}catch(e){}};new MutationObserver(function(){a.style.display=t.classList.contains("show")?"":"none"}).observe(t,{attributes:true,attributeFilter:["class"]});a.style.display="none"})()</script>
 <div id="load">読み込み中</div>
 <script>try{var m=/^#k=(.+)$/.exec(location.hash);if(m){history.replaceState(null,'',location.pathname);var k=JSON.parse(decodeURIComponent(m[1])),S=localStorage;if(!S.getItem('nk_best')&&!S.getItem('nk_found')){['nk_best','nk_clears','nk_true'].forEach(function(n){if(typeof k[n]==='number'&&isFinite(k[n])&&k[n]>0)S.setItem(n,JSON.stringify(k[n]))});if(Array.isArray(k.nk_found))S.setItem('nk_found',JSON.stringify(k.nk_found.filter(function(x){return typeof x==='string'&&/^[a-z0-9_]{1,24}$/.test(x)}).slice(0,200)))}}}catch(e){}addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT')document.getElementById('load').innerHTML='ただいま混み合っています。<br>少し待ってから開き直してください。'},true);if('serviceWorker'in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})</script>
-<script type="module" src="game.js?v=7b64f546"></script>
+<script type="module" src="game.js?v=b5f0f840"></script>
 </body>
 </html>
