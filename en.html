@@ -107,6 +107,9 @@ body.kb #joy,body.kb #turn,body.kb #run{display:none}body.kb #gear{width:40px;he
 body:has(.scr.show) #tip,body:has(.scr.show) #res{opacity:0!important;animation:none!important}@media (max-height:520px){#end{padding-bottom:3vh}#end #endStat{font-size:12px;line-height:1.5;margin-top:.2em}#endBtns{margin-top:6px;gap:8px}#endBtns .mbtn{padding:7px 14px;font-size:14px;letter-spacing:.06em;min-width:0}#endBtns .supn{margin:0}#lapL small{display:none!important}}
 .supn{margin:12px 0 4px;font-size:13.5px;color:#c9bd9c;flex-basis:100%;text-align:center}#set{overflow-y:auto;touch-action:pan-y;justify-content:safe center}#set label{flex:none}
 @media (max-height:660px) and (orientation:landscape){.two{margin:0}.two .mbtn{padding:7px 14px}#lapL{margin-top:6px;padding:4px 12px;font-size:13px}#lapL small{display:inline;margin-left:8px}#set label{padding:5px 0}#set h2{margin:0;font-size:18px}}
+#title .rule{font-size:clamp(14px,3.8vw,19px);line-height:1.6;color:#efe6cf;letter-spacing:.04em;margin:0 0 .6em;text-shadow:0 0 8px #000}#title .rule span{display:inline-block}#title .rule b{color:#f0cf86;font-weight:600}#title .tag{display:flex;gap:6px;justify-content:center;margin:0 0 .5em}#title .tag span{font-size:12px;color:#d8c48a;border:1px solid #6b5a34;border-radius:99px;padding:2px 10px;background:rgba(0,0,0,.45);white-space:nowrap}#title .lead{margin-bottom:.7em}
+@media (max-height:660px) and (orientation:landscape){#title h1{font-size:32px;margin:0 0 .1em}#title .lead{font-size:12px;margin-bottom:.2em;line-height:1.4}#title .lead br{display:none}#title .rule{font-size:14.5px;line-height:1.4;margin-bottom:.35em}#title .tag{margin-bottom:.6em}#title .tag span{font-size:11.5px;padding:1px 9px}#best:empty{display:none}}
+@media (max-height:660px) and (orientation:portrait){#title .rule{line-height:1.45;margin-bottom:.4em}#title .tag{margin-bottom:.9em}#best:empty{display:none}}
 </style>
 <style>.mbtn{letter-spacing:.06em}.two .mbtn{letter-spacing:.01em;padding-left:4px;padding-right:4px}.two .mbtn span{font-size:.84em;letter-spacing:0}.row .mbtn{letter-spacing:.02em}#title h1{letter-spacing:.06em}#title .sub{letter-spacing:.12em}#title .foot{letter-spacing:.03em}#how h2,#set h2,#note h2{letter-spacing:.12em}#overHead{letter-spacing:.1em!important}.paper{font-family:"Segoe Print","Bradley Hand","Comic Sans MS",cursive;line-height:1.6}#story .txt,#end .txt{line-height:1.75}#load{letter-spacing:.15em}#endBtns .mbtn{min-width:0;padding:11px 16px;font-size:15px}@media (max-width:480px){#title .foot{font-size:9.5px;line-height:1.45}}</style>
 </head>
@@ -120,7 +123,9 @@ body:has(.scr.show) #tip,body:has(.scr.show) #res{opacity:0!important;animation:
  <div class="in">
   <div class="sub">降りられない二階 · Shimomizaka Girls’ Dormitory</div>
   <h1>No Way Down</h1>
-  <div class="lead">Every corner leads to the same hallway.<br>Seven rounds until morning.</div>
+  <div class="lead">Every corner leads to the same hallway. <br>Seven rounds until morning.</div>
+  <div class="rule"><span>See something <b>different</b>? <b>Turn back</b>.</span> <span>All the same? <b>Keep going</b>.</span></div>
+  <div class="tag"><span>Free</span><span>No install</span><span>Mobile OK</span><span>146 anomalies</span></div>
   <div id="best"></div>
   <div class="main"><div class="two"><button class="mbtn" id="bStart"><span>Start</span><small>with the story</small></button><button class="mbtn" id="bQuick"><span>Go on patrol</span><small>skip the story</small></button></div>
   <div class="duo"><button class="mbtn day" id="bDaily"><span>Tonight’s Floor</span><small></small></button><button class="mbtn day" id="bEndless"><span>Endless Night</span><small></small></button></div></div>
